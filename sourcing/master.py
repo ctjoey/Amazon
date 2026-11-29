@@ -56,6 +56,16 @@ def add_to_master(master: str | Path, new_file: str | Path, search: str,
     return counts
 
 
+SKIP_CATEGORIES = ("health", "beauty")  # owner doesn't sell these
+APPLY_TAB = "Apply To Sell"
+APPLY_COLS = [("Rank", "0"), ("Brand", None), ("Applied?", None),
+              ("Products Needing Approval", "0"), ("Your Est. Sales/Mo", "0"),
+              ("Median Price", "$"), ("Median Max Pay %", "%"), ("Categories", None),
+              ("Best ASIN to Apply With", None), ("Its Sell Price", "$"),
+              ("Its Max You Can Pay", "$"), ("Apply Link", None)]
+APPLY_URL = "https://sellercentral.amazon.com/product-search/search?q={}"
+CAP_SALES_PER_PRODUCT = 500  # one huge listing shouldn't decide the ranking
+MIN_MAX_PAY_PCT = 0.25       # skip products where you'd have to buy below 25% of price
 NOT_REAL_BRANDS = {"", "(no brand)", "generic", "new", "unbranded", "unknown", "nan"}
 
 
@@ -79,6 +89,62 @@ def approved_brands(master: str | Path, exclude_categories: tuple[str, ...] = ()
     brands = p["Brand"].astype(str).str.strip()
     brands = brands[~brands.str.lower().isin(NOT_REAL_BRANDS)]
     return list(brands.value_counts().index)
+
+
+def apply_list(tabs: dict[str, pd.DataFrame]) -> pd.DataFrame:
+    """Brands worth asking Amazon to approve you for, best first. Uses products Amazon says
+    need approval (not "not eligible", not brands closed to applications), skips health and
+    beauty and brands you're already approved for. Keeps the owner's "Applied?" answers."""
+    p = tabs.get("Products", pd.DataFrame())
+    cols = [c for c, _ in APPLY_COLS]
+    need = {"Brand", "ASIN", "Can You Sell?", "Your Est. Sales/Mo", "Sell Price", "Max You Can Pay"}
+    if p.empty or not need <= set(p.columns):
+        return pd.DataFrame(columns=cols)
+    cs = p["Can You Sell?"].astype(str)
+    asks = cs.eq("No - approval required") | (
+        cs.str.startswith("Restricted - brand approval")
+        & ~cs.str.contains("not accepting|owner-only|other", case=False))
+    brand = p["Brand"].astype(str).str.strip()
+    approved = set(_key(pd.Series(approved_brands_from(p))))
+    cat = p["Category"].astype(str) if "Category" in p else pd.Series("", index=p.index)
+    price = pd.to_numeric(p["Sell Price"], errors="coerce")
+    pay = pd.to_numeric(p["Max You Can Pay"], errors="coerce")
+    keep = (asks & ~cat.isin(SKIP_CATEGORIES) & ~brand.str.lower().isin(NOT_REAL_BRANDS)
+            & ~_key(brand).isin(approved) & (pay / price >= MIN_MAX_PAY_PCT))
+    d = p[keep].assign(_brand=brand[keep], _price=price[keep], _pay=pay[keep],
+                       _sales=pd.to_numeric(p.loc[keep, "Your Est. Sales/Mo"], errors="coerce")
+                       .fillna(0).clip(upper=CAP_SALES_PER_PRODUCT), _cat=cat[keep])
+    if d.empty:
+        return pd.DataFrame(columns=cols)
+    d = d.sort_values("_sales", ascending=False)
+    g = d.groupby(_key(d["_brand"]), sort=False)
+    best = g.head(1).set_index(_key(g.head(1)["_brand"]))
+    out = pd.DataFrame({
+        "Brand": best["_brand"],
+        "Products Needing Approval": g.size(),
+        "Your Est. Sales/Mo": g["_sales"].sum(),
+        "Median Price": g["_price"].median(),
+        "Median Max Pay %": (g["_pay"].median() / g["_price"].median()),
+        "Categories": g["_cat"].agg(lambda c: ", ".join(sorted(set(c)))),
+        "Best ASIN to Apply With": best["ASIN"].astype(str).str.strip(),
+        "Its Sell Price": best["_price"],
+        "Its Max You Can Pay": best["_pay"],
+    })
+    out["Apply Link"] = out["Best ASIN to Apply With"].map(APPLY_URL.format)
+    out = out.sort_values("Your Est. Sales/Mo", ascending=False).reset_index(drop=True)
+    old = tabs.get(APPLY_TAB)
+    applied = (dict(zip(_key(old["Brand"]), old["Applied?"]))
+               if old is not None and {"Brand", "Applied?"} <= set(old.columns) else {})
+    out["Applied?"] = _key(out["Brand"]).map(applied).where(lambda x: x.notna(), "")
+    out["Rank"] = range(1, len(out) + 1)
+    return out[cols]
+
+
+def approved_brands_from(p: pd.DataFrame) -> list[str]:
+    yes = p["Can You Sell?"].astype(str).str.startswith(YES)
+    if "Approved" in p:
+        yes = yes | p["Approved"].astype(str).str.strip().str.lower().eq("yes")
+    return list(p.loc[yes, "Brand"].astype(str).str.strip().unique())
 
 
 def _blank(s: pd.Series) -> pd.Series:
@@ -148,9 +214,14 @@ def add_tracking_columns(master: str | Path) -> None:
 
 
 def _write(path: Path, tabs: dict[str, pd.DataFrame]) -> None:
+    if "Products" in tabs:
+        tabs = {k: v for k, v in tabs.items() if k != APPLY_TAB}
+        tabs[APPLY_TAB] = apply_list({**tabs, APPLY_TAB: _old_apply(path)})
     with pd.ExcelWriter(path, engine="openpyxl") as w:
         for name, df in tabs.items():
             df.to_excel(w, sheet_name=name, index=False)
+            if name == APPLY_TAB:
+                _format_apply(w.sheets[name], df)
             if name not in TABS:
                 continue
             fmt = {h: f for _, h, f in TABS[name][1]}
@@ -175,3 +246,31 @@ def _write(path: Path, tabs: dict[str, pd.DataFrame]) -> None:
                     ws.add_data_validation(dv)
                     ws.column_dimensions[col].width = 12
             ws.auto_filter.ref = ws.dimensions
+
+
+def _old_apply(path: Path) -> pd.DataFrame | None:
+    try:
+        return pd.read_excel(path, sheet_name=APPLY_TAB)
+    except (FileNotFoundError, ValueError):
+        return None
+
+
+def _format_apply(ws, df: pd.DataFrame) -> None:
+    fmt = dict(APPLY_COLS)
+    ws.freeze_panes = "C2"
+    for i, h in enumerate(df.columns, start=1):
+        cell = ws.cell(row=1, column=i)
+        cell.font = Font(bold=True, color="FFFFFF")
+        cell.fill = _HEADER_FILL
+        cell.alignment = Alignment(wrap_text=True, vertical="center")
+        col = get_column_letter(i)
+        ws.column_dimensions[col].width = {"Brand": 26, "Apply Link": 60, "Categories": 18,
+                                           "Rank": 6}.get(h, 13)
+        if fmt.get(h) in _FMT:
+            for row in range(2, ws.max_row + 1):
+                ws.cell(row=row, column=i).number_format = _FMT[fmt[h]]
+        if h == "Applied?":
+            dv = DataValidation(type="list", formula1='"Yes,No,Approved,Denied"', allow_blank=True)
+            dv.add(f"{col}2:{col}{ws.max_row + 500}")
+            ws.add_data_validation(dv)
+    ws.auto_filter.ref = ws.dimensions

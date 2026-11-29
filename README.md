@@ -124,6 +124,13 @@ Searches only brands that already have a "Yes" (you can sell it) product in the 
 in every category. This finds far more sellable products than a category search.
 `--brands Keurig EcoSmart` searches brands you name.
 
+### Which brands to ask Amazon to approve you for
+The master workbook has an **Apply To Sell** tab, rebuilt every time it's saved. It lists
+brands whose products need approval (not health/beauty, not brands you're already approved
+for, and only products where you could pay at least 25% of the price), ranked by your
+estimated sales (each product counts at most 500/month). Each row has an **Apply Link** to
+that product in Seller Central. Mark **Applied?** as you go; your answers are kept.
+
 ## 3. Coming next (needs Amazon SP-API keys)
 - **Approval check**: fill in "Can You Sell?" for every product, so the brand list
   only shows what your account can list right now.

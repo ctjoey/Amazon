@@ -70,3 +70,36 @@ def test_approved_brands_and_known_asins(tmp_path):
     }).to_excel(m, sheet_name="Products", index=False)
     assert approved_brands(m, ("health", "beauty")) == ["Keurig", "YETI"]
     assert known_asins(m) == {"B1", "B2", "B3", "B4", "B5", "B6"}
+
+
+def test_apply_tab_ranks_brands_and_keeps_applied(tmp_path):
+    from sourcing.master import APPLY_TAB, add_tracking_columns
+    m = tmp_path / "master.xlsx"
+    pd.DataFrame({
+        "Brand": ["Tonies", "Tonies", "3M", "Olay", "Keurig", "Keurig", "Cheap"],
+        "ASIN": ["T1", "T2", "M1", "O1", "K1", "K2", "C1"],
+        "Category": ["toys", "toys", "tools", "beauty", "home", "home", "home"],
+        "Sell Price": [20.0, 20.0, 18.0, 20.0, 20.0, 20.0, 20.0],
+        "Max You Can Pay": [9.0, 9.0, 7.0, 9.0, 9.0, 9.0, 2.0],
+        "Your Est. Sales/Mo": [9000, 100, 50, 999, 500, 500, 999],
+        "Can You Sell?": ["No - approval required", "No - approval required",
+                          "No - approval required", "No - approval required",
+                          "Yes", "No - approval required", "No - approval required"],
+    }).to_excel(m, sheet_name="Products", index=False)
+    add_tracking_columns(m)
+    a = pd.read_excel(m, sheet_name=APPLY_TAB)
+    # Olay = beauty, Keurig already approved, Cheap pays under 25% of price
+    assert list(a["Brand"]) == ["Tonies", "3M"]
+    assert a.loc[0, "Your Est. Sales/Mo"] == 600  # 9000 capped at 500, plus 100
+    assert a.loc[0, "Best ASIN to Apply With"] == "T1"
+    assert a.loc[0, "Apply Link"].endswith("q=T1")
+
+    tabs = pd.read_excel(m, sheet_name=None)
+    tabs[APPLY_TAB]["Applied?"] = tabs[APPLY_TAB]["Applied?"].astype(object)
+    tabs[APPLY_TAB].loc[1, "Applied?"] = "Yes"
+    with pd.ExcelWriter(m) as w:
+        for k, v in tabs.items():
+            v.to_excel(w, sheet_name=k, index=False)
+    add_tracking_columns(m)
+    a = pd.read_excel(m, sheet_name=APPLY_TAB)
+    assert a.set_index("Brand").loc["3M", "Applied?"] == "Yes"

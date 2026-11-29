@@ -260,7 +260,7 @@ def main(argv: list[str] | None = None) -> int:
                     metavar="MASTER",
                     help="Only brands you're approved for: ones with a 'Yes' product in the "
                          "master (default master_brand_leads.xlsx)")
-    fd.add_argument("--exclude-categories", nargs="*", default=["health", "beauty"],
+    fd.add_argument("--exclude-categories", nargs="*", default=["health", "beauty"],  # SKIP_CATEGORIES
                     help="Never include these categories (default: health beauty)")
     fd.add_argument("--include-known", action="store_true",
                     help="Also look up products already in the master (costs more tokens)")

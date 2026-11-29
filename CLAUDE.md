@@ -40,6 +40,10 @@
 - Category search pets, grocery, toys ($12-100, 30+ sold/mo, 2-20 FBA, 600 products) on
   2026-11-29: 0 Yes of 468 (toys mostly "not eligible", likely holiday toy rules). Don't
   repeat plain category searches; they cost tokens and find almost nothing sellable.
+- The master has an "Apply To Sell" tab (rebuilt every time the master is saved): brands
+  to ask Amazon for approval, best first, with an Apply Link per brand. The owner fills
+  "Applied?" (Yes/No/Approved/Denied); it's kept. After they get approved, run `check`
+  (or `check --recheck`) then `find --approved-brands`.
 
 ## Keep it to one of everything (owner's request, 2026-11-29)
 - ONE session for this project, ONE GitHub branch: `main`. Commit and push straight to `main`
@@ -60,8 +64,8 @@
   with "Date Added" and "Search" columns plus Approved / Restricted / Contacted (Yes/No,
   filled in by the owner; Products has Approved / Restricted). Brands/ASINs already in it
   are not re-added.
-- Current Drive copy: "Master Brand Leads", file ID `1dDK-FmwZ-KNudfFWrWs3XEujIzx-WXu9zW6fjZv1T2E`,
-  modifiedTime after last upload `2026-11-29T16:50:24.405Z`.
+- Current Drive copy: "Master Brand Leads", file ID `1K8Hp9kqMReCpDcYHivsjXi6QI3IXVj8P05Y5SXsq1Ac`,
+  modifiedTime after last upload `2026-11-29T16:53:52.932Z`.
 - The Drive tool can't edit a sheet in place, so after every `find` or `check` run:
   1. BEFORE running `find`: look up the Drive master's modifiedTime (search_files). If it's
      newer than the time above, the owner edited it: download it (download_file_content,

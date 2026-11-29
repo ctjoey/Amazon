@@ -22,11 +22,16 @@
   automatically when it's set up. `python -m sourcing check` checks master products that
   weren't checked yet and fills blank Approved/Restricted cells (never overwrites the owner's).
 - Hosts api.amazon.com and sellingpartnerapi-na.amazon.com are allowed in the environment.
-- STATUS (2026-11-29): not set up yet. Develop Apps showed "Access Required" (permission
-  "Services > Premium Services") while the account waits on FBA re-verification. Resume at
-  step 1 (Seller Central > Develop Apps > Developer Profile, Private Developer, Product
-  Listing role) when the owner says they're re-verified. If it's still blocked, check
-  they're on the Professional plan and logged in as the main account owner.
+- STATUS (2026-11-29): developer profile was approved Jun 2026 but needed re-registration
+  (Production app type was greyed out). Owner resubmitted it today as Private developer
+  with roles Product Listing + Pricing; now "under review". Old app "FBA Opportunity
+  Finder" is Suppressed; ignore it. NEXT when owner says "approved": Developer Central >
+  + Add new app client > name "Ace Sourcing Check", SP API, Production, roles Product
+  Listing + Pricing > Save. Then LWA credentials "View" (client ID + secret) and
+  Authorize (refresh token); Merchant Token from Seller Central > Settings > Account Info
+  > Business Information. Owner saves the 4 values as SPAPI_* env vars in the cloud
+  environment settings (not in chat), starts a new session, then run
+  `python -m sourcing amazon` and `python -m sourcing check`.
 
 ## Results go to Google Drive automatically
 - Every time you run a tool that saves an .xlsx (`find`, `score`), upload it to

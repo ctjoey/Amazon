@@ -17,6 +17,8 @@
   Aura Cacia, and distributes other natural brands; a direct-from-maker invoice is the kind
   Amazon accepts). Idea: get their price lists (with UPCs) and run `score`; check approval for
   Simply Organic / Frontier Co-op spices (grocery). Skip Aura Cacia/health/beauty items.
+- SALES RULE (owner, 2026-11-29): products must sell 300-3,000 a month (whole listing). This is
+  the default for `find`, `sellers` and `sections`.
 - NO health or beauty products (owner's rule, 2026-11-29). Don't search the `health` or
   `beauty` categories, and leave those products out of suggestions.
 - Tools live in `sourcing/` (see README.md; `python -m sourcing --help`). Keepa key is in the `KEEPA_API_KEY`
@@ -52,7 +54,7 @@
   Coin Supply (BCW, Whitman, Capital Plastics, Guardhouse). Next: `find --brands` on those.
 - SECTION SEARCH (started 2026-11-29): `python -m sourcing sections --run 4` searches the next
   sub-categories in `sourcing/sections.py` (45 sections: tools, office, crafts, sports, pets,
-  auto) for products selling 30-500/mo, $12-100, 2-20 FBA, smaller brands. It stops when Keepa
+  auto) for products selling 300-3,000/mo (owner's rule), $12-100, 2-20 FBA. It stops when Keepa
   tokens run low. Results wait in `results_pending/` (committed, one xlsx per section +
   status.json) until `python -m sourcing sections --merge` adds them to the master (deletes
   the files). Scheduled task "Hourly section search" (trig_01M8WLYXANsfhLHVJgSD45PS, :14 past each

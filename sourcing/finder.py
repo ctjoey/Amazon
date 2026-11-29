@@ -109,7 +109,8 @@ def find_brands(client: KeepaClient, selection: dict, max_products: int,
 def lookup_products(client: KeepaClient, asins: list[str], s: Settings, buybox: bool = False,
                     amazon=None, exclude_categories: tuple[str, ...] = (),
                     min_price: float | None = None, max_price: float | None = None,
-                    min_monthly_sold: float | None = None, drop=None) -> pd.DataFrame:
+                    min_monthly_sold: float | None = None, max_monthly_sold: float | None = None,
+                    drop=None) -> pd.DataFrame:
     """Look up ASINs on Keepa, drop ones you shouldn't buy (Amazon sells it, hazmat, generic
     brand, skipped category, outside the price/sales limits) and ask Amazon about the rest."""
     if not asins:
@@ -127,6 +128,8 @@ def lookup_products(client: KeepaClient, asins: list[str], s: Settings, buybox: 
         keep &= products["sell_price"] <= max_price
     if min_monthly_sold is not None:
         keep &= products["monthly_sales"].fillna(0) >= min_monthly_sold
+    if max_monthly_sold is not None:
+        keep &= products["monthly_sales"].fillna(0) <= max_monthly_sold
     if drop is not None:  # extra rule from the caller: True = leave the product out
         keep &= ~drop(products).astype(bool)
     products = products[keep].sort_values("monthly_sales", ascending=False).reset_index(drop=True)

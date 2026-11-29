@@ -1,8 +1,7 @@
 """Search Amazon one section (sub-category) at a time, aiming at smaller brands.
 
-Whole-category searches only reach the very top sellers, which are mostly big brands that
-are gated. Searching each section for products selling 30-500 a month finds smaller brands,
-which are more often open to new sellers.
+Whole-category searches only reach the very top sellers. Searching each section separately
+reaches far more products. Default range: 300-3,000 sold a month (owner's rule, 2026-11-29).
 
 Results wait in results_pending/ (one workbook per section, plus status.json) until they
 are added to the master with `python -m sourcing sections --merge`, because the owner may be

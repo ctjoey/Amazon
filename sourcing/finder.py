@@ -20,7 +20,8 @@ SKIP_BRANDS = ("amazon", "generic", "unbranded", "unknown")
 
 
 def build_selection(categories: list[str], min_price: float, max_price: float,
-                    min_monthly_sold: int, min_fba: int, max_fba: int) -> dict:
+                    min_monthly_sold: int, min_fba: int, max_fba: int,
+                    max_monthly_sold: int | None = None) -> dict:
     cats = []
     for c in categories:
         if c.isdigit():
@@ -30,7 +31,7 @@ def build_selection(categories: list[str], min_price: float, max_price: float,
         else:
             raise ValueError(f"Unknown category '{c}'. Use one of: {', '.join(CATEGORIES)} "
                              "or a numeric Keepa category id.")
-    return {
+    sel = {
         "rootCategory": cats,
         "current_BUY_BOX_SHIPPING_gte": int(min_price * 100),
         "current_BUY_BOX_SHIPPING_lte": int(max_price * 100),
@@ -42,6 +43,9 @@ def build_selection(categories: list[str], min_price: float, max_price: float,
         "singleVariation": True,
         "sort": [["monthlySold", "desc"]],
     }
+    if max_monthly_sold:
+        sel["monthlySold_lte"] = int(max_monthly_sold)
+    return sel
 
 
 def max_buy_cost(price: float, referral_pct: float, fba_fee: float, weight_g: float,

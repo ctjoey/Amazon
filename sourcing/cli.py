@@ -117,10 +117,12 @@ def cmd_find(a) -> int:
     from .finder import build_selection, find_brands
     s = _settings(a)
     sel = build_selection(a.categories, a.min_price, a.max_price, a.min_monthly_sold,
-                          a.min_fba, a.max_fba)
+                          a.min_fba, a.max_fba, a.max_monthly_sold)
     per = 3 if a.buybox else 1
+    sold = (f"{a.min_monthly_sold}-{a.max_monthly_sold}" if a.max_monthly_sold
+            else f"{a.min_monthly_sold}+")
     print(f"Searching Keepa: {', '.join(a.categories)}; ${a.min_price:.0f}-${a.max_price:.0f}; "
-          f"{a.min_monthly_sold}+ sold/mo; {a.min_fba}-{a.max_fba} FBA sellers; no Amazon offer.")
+          f"{sold} sold/mo; {a.min_fba}-{a.max_fba} FBA sellers; no Amazon offer.")
     print(f"Up to {a.max_products} products, about {a.max_products * per + 10} tokens.")
     products, brands = find_brands(_client(), sel, a.max_products, s, buybox=a.buybox)
     if products.empty:
@@ -129,7 +131,7 @@ def cmd_find(a) -> int:
         return 0
     criteria = pd.DataFrame(
         [("categories", ", ".join(a.categories)), ("price", f"${a.min_price}-${a.max_price}"),
-         ("min monthly sold", a.min_monthly_sold), ("FBA sellers", f"{a.min_fba}-{a.max_fba}"),
+         ("monthly sold", sold), ("FBA sellers", f"{a.min_fba}-{a.max_fba}"),
          ("target ROI for 'Max You Can Pay'", f"{s.min_roi:.0%}"),
          ("min profit for 'Max You Can Pay'", f"${s.min_profit:.2f}")],
         columns=["criteria", "value"])
@@ -179,6 +181,8 @@ def main(argv: list[str] | None = None) -> int:
     fd.add_argument("--max-price", type=float, default=75)
     fd.add_argument("--min-monthly-sold", type=int, default=100,
                     help="Whole-listing sales per month (default 100)")
+    fd.add_argument("--max-monthly-sold", type=int, default=None,
+                    help="Skip listings selling more than this per month, to find smaller brands")
     fd.add_argument("--min-fba", type=int, default=3,
                     help="At least this many FBA sellers, a sign the brand sells wholesale")
     fd.add_argument("--max-fba", type=int, default=15)

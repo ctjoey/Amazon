@@ -27,16 +27,20 @@
   in Seller Central ("Restricted - ... (Seller Central, ...)" in Can You Sell?); `check` skips those.
 - SAS Buy Sheets (SellerAmp saved products, 3 files in Drive, 268 unique ASINs) were Keepa-looked-up,
   Amazon-checked and added to the master on 2026-11-29 with Search "SAS Buy Sheets (Google Drive)".
-- Run `check` like `find`: download the Drive master first if newer, then upload + trash old.
 
-## Results go to Google Drive automatically
-- Every time you run a tool that saves an .xlsx (`find`, `score`), upload it to
-  Google Drive as a Google Sheet right away, without being asked.
-- Put it in the "Amazon seller tools" folder (folder ID `1L-QtawERfSvxXMu3XWrSUrrhjskvLs68`).
+## Keep it to one of everything (owner's request, 2026-11-29)
+- ONE session for this project, ONE GitHub branch: `main`. Commit and push straight to `main`
+  (owner approved). Don't leave extra `claude/...` branches behind; if the session was started
+  on one, merge it into main and delete it when done.
+- ONE results sheet in Drive: "Master Brand Leads". Brand-search results go into the master
+  only; don't upload separate per-search sheets or commit `brand_leads*.xlsx` (gitignored).
+  Exception: a scored supplier price list (`score`) is uploaded as its own sheet,
+  named "<supplier> Scored <date>".
+
+## Google Drive
+- Folder "Amazon seller tools" (folder ID `1L-QtawERfSvxXMu3XWrSUrrhjskvLs68`).
   If that folder is missing, search Drive for it by name before making a new one.
-- Name it by tool and date, e.g. "Brand Leads 2026-11-29" or "<supplier> Scored 2026-11-29".
-  Upload the .xlsx with conversion on (it turns into a Google Sheet).
-- Then give the owner the sheet link.
+- Upload .xlsx with conversion on (it turns into a Google Sheet), then give the owner the link.
 
 ## Master Brand Leads sheet (everything in one place)
 - `python -m sourcing find` also adds its results to `master_brand_leads.xlsx` (repo root),
@@ -45,12 +49,12 @@
   are not re-added.
 - Current Drive copy: "Master Brand Leads", file ID `1QORGoHNNeFBWIqMvj-Wcd574RzFlSBZuq7jibuDZQug`,
   modifiedTime after last upload `2026-11-29T16:12:49.954Z`.
-- The Drive tool can't edit a sheet in place, so after every `find` run:
+- The Drive tool can't edit a sheet in place, so after every `find` or `check` run:
   1. BEFORE running `find`: look up the Drive master's modifiedTime (search_files). If it's
      newer than the time above, the owner edited it: download it (download_file_content,
      exportMimeType xlsx) over `master_brand_leads.xlsx` so their edits are kept.
-  2. Run `find` as usual and upload its own dated sheet (see above).
+  2. Run `find` (or `check`) as usual.
   3. Upload `master_brand_leads.xlsx` to the folder as "Master Brand Leads", then trash the
      old master (check canTrash first). Update the file ID above, and the modifiedTime as
      search_files shows it a few seconds after upload (conversion bumps it). Commit.
-  4. Give the owner the new master link (it changes each time) as well as the new sheet.
+  4. Give the owner the new master link (it changes each time).

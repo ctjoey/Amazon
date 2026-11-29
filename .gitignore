@@ -4,3 +4,4 @@ __pycache__/
 *_scored.xlsx
 .env
 *.local.*
+brand_leads*.xlsx

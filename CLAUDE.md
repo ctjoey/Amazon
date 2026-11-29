@@ -13,3 +13,12 @@
   approved to sell. No online/retail arbitrage, no big wholesale first orders.
 - Tools live in `sourcing/` (see README.md). Keepa key is in the `KEEPA_API_KEY`
   environment variable. Never print it or ask them to paste it in chat.
+
+## Results go to Google Drive automatically
+- Every time you run a tool that saves an .xlsx (`find`, `score`), upload it to
+  Google Drive as a Google Sheet right away, without being asked.
+- Put it in the "Amazon seller tools" folder (folder ID `1L-QtawERfSvxXMu3XWrSUrrhjskvLs68`).
+  If that folder is missing, search Drive for it by name before making a new one.
+- Name it by tool and date, e.g. "Brand Leads 2026-11-29" or "<supplier> Scored 2026-11-29".
+  Upload the .xlsx with conversion on (it turns into a Google Sheet).
+- Then give the owner the sheet link.

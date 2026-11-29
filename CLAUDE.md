@@ -22,16 +22,10 @@
   automatically when it's set up. `python -m sourcing check` checks master products that
   weren't checked yet and fills blank Approved/Restricted cells (never overwrites the owner's).
 - Hosts api.amazon.com and sellingpartnerapi-na.amazon.com are allowed in the environment.
-- STATUS (2026-11-29): developer profile was approved Jun 2026 but needed re-registration
-  (Production app type was greyed out). Owner resubmitted it today as Private developer
-  with roles Product Listing + Pricing; now "under review". Old app "FBA Opportunity
-  Finder" is Suppressed; ignore it. NEXT when owner says "approved": Developer Central >
-  + Add new app client > name "Ace Sourcing Check", SP API, Production, roles Product
-  Listing + Pricing > Save. Then LWA credentials "View" (client ID + secret) and
-  Authorize (refresh token); Merchant Token from Seller Central > Settings > Account Info
-  > Business Information. Owner saves the 4 values as SPAPI_* env vars in the cloud
-  environment settings (not in chat), starts a new session, then run
-  `python -m sourcing amazon` and `python -m sourcing check`.
+- STATUS (2026-11-29): WORKING. App approved, SPAPI_* vars set, `amazon` and `check` tested.
+  First `check` run: 599 products checked, 9 Yes. The owner had also hand-checked 112 products
+  in Seller Central ("Restricted - ... (Seller Central, ...)" in Can You Sell?); `check` skips those.
+- Run `check` like `find`: download the Drive master first if newer, then upload + trash old.
 
 ## Results go to Google Drive automatically
 - Every time you run a tool that saves an .xlsx (`find`, `score`), upload it to
@@ -47,8 +41,8 @@
   with "Date Added" and "Search" columns plus Approved / Restricted / Contacted (Yes/No,
   filled in by the owner; Products has Approved / Restricted). Brands/ASINs already in it
   are not re-added.
-- Current Drive copy: "Master Brand Leads", file ID `1Ojxhjg9C7tC2FNSSm5DEYlMTkLYZn6V7uvDPaEfaadA`,
-  modifiedTime after last upload `2026-11-29T12:48:19.975Z`.
+- Current Drive copy: "Master Brand Leads", file ID `1Ol-h2meueb3PuNQlRQmJB8-wwQIECKL5YXAUhm3gGpw`,
+  modifiedTime after last upload `2026-11-29T16:04:29.599Z`.
 - The Drive tool can't edit a sheet in place, so after every `find` run:
   1. BEFORE running `find`: look up the Drive master's modifiedTime (search_files). If it's
      newer than the time above, the owner edited it: download it (download_file_content,

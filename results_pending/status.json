@@ -5,5 +5,33 @@
     "you_can_sell": 0,
     "in_master": false,
     "label": "Wholesale-reseller brands (16): HVAC, farm/hardware, auto, coin supplies; $12-100; 30+ sold/mo; 2-20 FBA"
+  },
+  "tools/hvac": {
+    "searched": "2026-11-29",
+    "products": 32,
+    "you_can_sell": 0,
+    "in_master": false,
+    "label": "Section: Tools > HVAC; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "tools/plumbing": {
+    "searched": "2026-11-29",
+    "products": 16,
+    "you_can_sell": 0,
+    "in_master": false,
+    "label": "Section: Tools > Plumbing; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "tools/electrical": {
+    "searched": "2026-11-29",
+    "products": 125,
+    "you_can_sell": 0,
+    "in_master": false,
+    "label": "Section: Tools > Electrical; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "tools/hardware": {
+    "searched": "2026-11-29",
+    "products": 146,
+    "you_can_sell": 0,
+    "in_master": false,
+    "label": "Section: Tools > Hardware; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   }
 }

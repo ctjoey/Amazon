@@ -12,6 +12,13 @@
       offer: the brands worth asking for a wholesale account. Results are also added
       to master_brand_leads.xlsx (with a Date Added column) unless you pass --no-master.
 
+  python -m sourcing amazon
+      Check that the Amazon seller connection works (needs the SPAPI_* settings).
+
+  python -m sourcing check
+      Ask Amazon which products in the master sheet you can sell, and fill in the
+      Approved / Restricted columns that are still blank.
+
   python -m sourcing master --add brand_leads.xlsx --search "my label"
       Add an existing brand finder workbook to the master workbook.
 """
@@ -60,6 +67,14 @@ def _settings(a: argparse.Namespace) -> Settings:
 def _client():
     from .keepa_api import KeepaClient
     return KeepaClient()
+
+
+def _amazon(a):
+    """Amazon seller-account client if it's set up (and not turned off), else None."""
+    from .amazon_api import AmazonClient, configured
+    if getattr(a, "amazon", True) and configured():
+        return AmazonClient()
+    return None
 
 
 def cmd_tokens(a) -> int:
@@ -128,7 +143,11 @@ def cmd_find(a) -> int:
     print(f"Searching Keepa: {', '.join(a.categories)}; ${a.min_price:.0f}-${a.max_price:.0f}; "
           f"{sold} sold/mo; {a.min_fba}-{a.max_fba} FBA sellers; no Amazon offer.")
     print(f"Up to {a.max_products} products, about {a.max_products * per + 10} tokens.")
-    products, brands = find_brands(_client(), sel, a.max_products, s, buybox=a.buybox)
+    amazon = _amazon(a)
+    if amazon is None and a.amazon:
+        print("Note: 'Can You Sell?' won't be checked; the Amazon seller check isn't set up.")
+    products, brands = find_brands(_client(), sel, a.max_products, s, buybox=a.buybox,
+                                   amazon=amazon)
     if products.empty:
         print("No products matched. Try a wider price range, lower --min-monthly-sold, "
               "or more categories.")
@@ -145,7 +164,9 @@ def cmd_find(a) -> int:
     for _, b in brands.head(15).iterrows():
         print(f"  {str(b['brand'])[:30]:<31}{int(b['products_found']):>3} products  "
               f"~{b['your_est_monthly_sales']:>5.0f} sales/mo for you  "
-              f"median ${b['median_price']:.2f}, pay <= {b['median_max_cost_pct']:.0%} of price")
+              f"median ${b['median_price']:.2f}, pay <= {b['median_max_cost_pct']:.0%} of price"
+              + (f", you can sell {int(b['products_you_can_sell'])}"
+                 if pd.notna(b.get("products_you_can_sell")) else ""))
     print(f"\nSaved: {out}")
     if a.master:
         from .master import add_to_master
@@ -154,6 +175,23 @@ def cmd_find(a) -> int:
         n = add_to_master(a.master, out, label)
         print(f"Master: added {n['Brands']} new brands and {n['Products']} new products "
               f"to {a.master}")
+    return 0
+
+
+def cmd_amazon(a) -> int:
+    from .amazon_api import AmazonClient
+    client = AmazonClient()
+    asin = a.asin or "B00CKFL93K"
+    print(f"Amazon check works. {asin}: can you sell it? {client.can_sell(asin)}")
+    return 0
+
+
+def cmd_check(a) -> int:
+    from .amazon_api import AmazonClient
+    from .master import check_master
+    n = check_master(a.master, AmazonClient(), recheck=a.recheck)
+    print(f"Checked {n['checked']} products: {n['yes']} you can sell, "
+          f"{n['restricted']} restricted. Saved {a.master}")
     return 0
 
 
@@ -207,6 +245,8 @@ def main(argv: list[str] | None = None) -> int:
     fd.add_argument("--max-products", type=int, default=200)
     fd.add_argument("--buybox", action="store_true",
                     help="Include buy box data (3 tokens/product instead of 1)")
+    fd.add_argument("--no-amazon-check", dest="amazon", action="store_false",
+                    help="Don't ask Amazon whether you can sell each product")
     fd.add_argument("--out", default="brand_leads.xlsx")
     fd.add_argument("--master", default="master_brand_leads.xlsx",
                     help="Also add results to this master workbook (default "
@@ -214,6 +254,14 @@ def main(argv: list[str] | None = None) -> int:
     fd.add_argument("--no-master", dest="master", action="store_const", const=None,
                     help="Don't add results to the master workbook")
     _add_settings(fd)
+
+    am = sub.add_parser("amazon", help="Check that the Amazon seller connection works")
+    am.add_argument("--asin", help="ASIN to test (default: one from the brand leads)")
+
+    ck = sub.add_parser("check", help="Ask Amazon which master-sheet products you can sell")
+    ck.add_argument("--master", default="master_brand_leads.xlsx")
+    ck.add_argument("--recheck", action="store_true",
+                    help="Also re-check products that were checked before")
 
     ms = sub.add_parser("master", help="Add a brand finder workbook to the master workbook")
     ms.add_argument("--add", required=True, help="Brand finder workbook (.xlsx) to add")
@@ -224,10 +272,11 @@ def main(argv: list[str] | None = None) -> int:
     a = p.parse_args(argv)
     try:
         return {"tokens": cmd_tokens, "score": cmd_score, "find": cmd_find,
-                "master": cmd_master}[a.cmd](a)
+                "master": cmd_master, "amazon": cmd_amazon, "check": cmd_check}[a.cmd](a)
     except Exception as e:  # show a plain message instead of a traceback for expected errors
+        from .amazon_api import AmazonError
         from .keepa_api import KeepaError
-        if isinstance(e, (KeepaError, ValueError, FileNotFoundError)):
+        if isinstance(e, (KeepaError, AmazonError, ValueError, FileNotFoundError)):
             print(f"Error: {e}", file=sys.stderr)
             return 1
         raise

@@ -14,6 +14,15 @@
 - Tools live in `sourcing/` (see README.md; `python -m sourcing --help`). Keepa key is in the `KEEPA_API_KEY`
   environment variable. Never print it or ask them to paste it in chat.
 
+## Amazon "Can you sell it?" check (SP-API)
+- Code: `sourcing/amazon_api.py`. Needs env vars SPAPI_CLIENT_ID, SPAPI_CLIENT_SECRET,
+  SPAPI_REFRESH_TOKEN, SPAPI_SELLER_ID, which the owner adds in the cloud environment's
+  settings (never in chat). The app needs the "Product Listing" role.
+- `python -m sourcing amazon` tests the connection. `find` checks every product
+  automatically when it's set up. `python -m sourcing check` checks master products that
+  weren't checked yet and fills blank Approved/Restricted cells (never overwrites the owner's).
+- Hosts api.amazon.com and sellingpartnerapi-na.amazon.com are allowed in the environment.
+
 ## Results go to Google Drive automatically
 - Every time you run a tool that saves an .xlsx (`find`, `score`), upload it to
   Google Drive as a Google Sheet right away, without being asked.

@@ -12,6 +12,7 @@ import math
 
 import pandas as pd
 
+from .amazon_api import NOT_CHECKED, YES
 from .keepa_api import CATEGORIES, KeepaClient, products_to_frame
 from .scoring import Settings
 
@@ -72,12 +73,13 @@ def enrich(df: pd.DataFrame, s: Settings) -> pd.DataFrame:
     df["max_unit_cost"] = [max_buy_cost(p, r, f, w, s) for p, r, f, w in
                            zip(df["sell_price"], df["referral_pct"], df["fba_fee"], df["weight_g"])]
     df["max_cost_pct_of_price"] = df["max_unit_cost"] / df["sell_price"]
-    df["can_you_sell"] = "Not checked (connect Amazon SP-API)"
+    df["can_you_sell"] = NOT_CHECKED
     return df
 
 
 def find_brands(client: KeepaClient, selection: dict, max_products: int,
-                s: Settings, buybox: bool = False) -> tuple[pd.DataFrame, pd.DataFrame]:
+                s: Settings, buybox: bool = False,
+                amazon=None) -> tuple[pd.DataFrame, pd.DataFrame]:
     asins: list[str] = []
     page = 0
     while len(asins) < max_products:
@@ -98,6 +100,9 @@ def find_brands(client: KeepaClient, selection: dict, max_products: int,
             & products["brand"].fillna("").str.strip().ne("")
             & ~products["brand"].fillna("").str.lower().str.contains("|".join(SKIP_BRANDS)))
     products = products[keep].sort_values("monthly_sales", ascending=False).reset_index(drop=True)
+    if amazon is not None and not products.empty:
+        client.log(f"Asking Amazon whether you can sell {len(products)} products...")
+        products["can_you_sell"] = products["asin"].map(amazon.check_many(products["asin"]))
     return products, brand_table(products)
 
 
@@ -107,6 +112,8 @@ def brand_table(products: pd.DataFrame) -> pd.DataFrame:
     g = products.groupby(products["brand"].str.strip(), sort=False)
     brands = pd.DataFrame({
         "products_found": g.size(),
+        "products_you_can_sell": g["can_you_sell"].agg(
+            lambda c: int((c == YES).sum()) if (c != NOT_CHECKED).any() else None),
         "total_monthly_sales": g["monthly_sales"].sum(),
         "your_est_monthly_sales": g["your_est_monthly_sales"].sum(),
         "median_price": g["sell_price"].median(),

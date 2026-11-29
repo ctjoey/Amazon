@@ -16,6 +16,7 @@ from openpyxl.styles import Alignment, Font
 from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.datavalidation import DataValidation
 
+from .amazon_api import NOT_CHECKED, RESTRICTED, YES
 from .report import _FMT, _HEADER_FILL, BRAND_COLS, FINDER_PRODUCT_COLS
 
 TABS = {"Brands": ("Brand", BRAND_COLS), "Products": ("ASIN", FINDER_PRODUCT_COLS)}
@@ -50,8 +51,58 @@ def add_to_master(master: str | Path, new_file: str | Path, search: str,
         counts[tab] = len(n)
     for tab, df in old.items():  # keep any tabs the owner added
         out.setdefault(tab, df)
+    _fill_from_amazon(out)
     _write(master, out)
     return counts
+
+
+def _blank(s: pd.Series) -> pd.Series:
+    return s.isna() | s.astype(str).str.strip().eq("")
+
+
+def _fill_from_amazon(tabs: dict[str, pd.DataFrame]) -> None:
+    """Fill blank Approved/Restricted cells from Amazon's answer. Never overwrites a value."""
+    p = tabs.get("Products")
+    if p is None or "Can You Sell?" not in p.columns:
+        return
+    cs = p["Can You Sell?"].astype(str)
+    for col, if_yes, if_restricted in (("Approved", "Yes", "No"), ("Restricted", "No", "Yes")):
+        if col in p.columns:
+            blank = _blank(p[col])
+            p[col] = p[col].astype(object)
+            p.loc[blank & cs.eq(YES), col] = if_yes
+            p.loc[blank & cs.isin(RESTRICTED), col] = if_restricted
+    b = tabs.get("Brands")
+    if b is None or "Brand" not in p.columns:
+        return
+    checked = p[cs.eq(YES) | cs.isin(RESTRICTED)]
+    any_yes = checked.groupby(_key(checked["Brand"]))["Can You Sell?"].agg(lambda c: (c == YES).any())
+    brand = _key(b["Brand"]).map(any_yes)
+    for col, if_yes, if_restricted in (("Approved", "Yes", "No"), ("Restricted", "No", "Yes")):
+        if col in b.columns:
+            blank = _blank(b[col])
+            b[col] = b[col].astype(object)
+            b.loc[blank & brand.eq(True), col] = if_yes
+            b.loc[blank & brand.eq(False), col] = if_restricted
+
+
+def check_master(master: str | Path, amazon, recheck: bool = False) -> dict[str, int]:
+    """Ask Amazon about master products not checked yet (or all, with recheck)."""
+    master = Path(master)
+    tabs = pd.read_excel(master, sheet_name=None)
+    p = tabs["Products"]
+    if "Can You Sell?" not in p.columns:
+        p["Can You Sell?"] = NOT_CHECKED
+    p["Can You Sell?"] = p["Can You Sell?"].astype(object)
+    todo = p.index if recheck else p.index[_blank(p["Can You Sell?"])
+                                           | p["Can You Sell?"].eq(NOT_CHECKED)]
+    answers = amazon.check_many(p.loc[todo, "ASIN"])
+    p.loc[todo, "Can You Sell?"] = p.loc[todo, "ASIN"].astype(str).str.strip().map(answers)
+    _fill_from_amazon(tabs)
+    _write(master, tabs)
+    got = p.loc[todo, "Can You Sell?"]
+    return {"checked": len(todo), "yes": int(got.eq(YES).sum()),
+            "restricted": int(got.isin(RESTRICTED).sum())}
 
 
 def _with_tracking(df: pd.DataFrame, tab: str) -> pd.DataFrame:

@@ -131,6 +131,7 @@ def summary_text(supplier_n: int, scored: pd.DataFrame, unmatched_n: int,
 
 BRAND_COLS = [
     ("brand", "Brand", ""), ("products_found", "Products Found", "0"),
+    ("products_you_can_sell", "Products You Can Sell", "0"),
     ("total_monthly_sales", "Total Sales/Mo (all sellers)", "0"),
     ("your_est_monthly_sales", "Your Est. Sales/Mo", "0"),
     ("median_price", "Median Price", "$"), ("median_sellers", "Median FBA Sellers", "0"),

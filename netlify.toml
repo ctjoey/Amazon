@@ -1,0 +1,5 @@
+# Website hosting (Netlify). Only the website/ folder is published.
+[build]
+  base = "website"
+  publish = "."
+  command = "echo 'Static site, nothing to build'"

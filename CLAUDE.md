@@ -83,8 +83,11 @@
 - Site: `website/` (static HTML, published by Netlify per `netlify.toml`; contact form uses
   Netlify Forms). Logo files, colors, and the one-page PDF are described in `marketing/README.md`.
   The logo is the owner's own design (house, leaf, "ACE", HOME AND OUTDOORS). Don't redesign it.
-- STATUS (2026-11-29): built, previews sent; not live yet. Next: owner creates a free Netlify
-  account (sign in with GitHub), imports this repo, then points the GoDaddy domain to Netlify.
-  Don't touch the GoDaddy MX/email records.
+- STATUS (2026-11-29): LIVE at https://acehomeandoutdoors.netlify.app (Netlify site
+  "acehomeandoutdoors", team "ctjoey's team", publishes branch `main`; every push to main
+  updates the site). Netlify made it private at first; the owner switched it to public.
+  Next: connect acehomeandoutdoors.com (domain at GoDaddy, keep GoDaddy DNS; change only the
+  @ A record and www CNAME to what Netlify shows). Don't touch the GoDaddy MX/email records.
+  This cloud session can't reach *.netlify.app (proxy 403), so ask the owner for screenshots.
 - The GitHub repo is PUBLIC (master sheet and notes are visible to anyone). Suggested making
   it private; Netlify works with private repos.

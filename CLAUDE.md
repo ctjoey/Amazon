@@ -11,7 +11,7 @@
 ## About the business
 - Amazon store: Ace Home & Outdoors. Wants to buy multiple units of products they're
   approved to sell. No online/retail arbitrage, no big wholesale first orders.
-- Tools live in `sourcing/` (see README.md). Keepa key is in the `KEEPA_API_KEY`
+- Tools live in `sourcing/` (see README.md; `python -m sourcing --help`). Keepa key is in the `KEEPA_API_KEY`
   environment variable. Never print it or ask them to paste it in chat.
 
 ## Results go to Google Drive automatically
@@ -22,3 +22,17 @@
 - Name it by tool and date, e.g. "Brand Leads 2026-11-29" or "<supplier> Scored 2026-11-29".
   Upload the .xlsx with conversion on (it turns into a Google Sheet).
 - Then give the owner the sheet link.
+
+## Master Brand Leads sheet (everything in one place)
+- `python -m sourcing find` also adds its results to `master_brand_leads.xlsx` (repo root),
+  with "Date Added" and "Search" columns. Brands/ASINs already in it are not re-added.
+- Current Drive copy: "Master Brand Leads", file ID `1PqE_z_955He8il7NyrxHqz8Bp_xTfhzV3xj9MGCKUr0`,
+  last uploaded modifiedTime `2026-11-29T12:41:52.515Z`.
+- The Drive tool can't edit a sheet in place, so after every `find` run:
+  1. BEFORE running `find`: look up the Drive master's modifiedTime (search_files). If it's
+     newer than the time above, the owner edited it: download it (download_file_content,
+     exportMimeType xlsx) over `master_brand_leads.xlsx` so their edits are kept.
+  2. Run `find` as usual and upload its own dated sheet (see above).
+  3. Upload `master_brand_leads.xlsx` to the folder as "Master Brand Leads", then trash the
+     old master (check canTrash first). Update the file ID and modifiedTime above, commit.
+  4. Give the owner the new master link (it changes each time) as well as the new sheet.

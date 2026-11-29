@@ -9,7 +9,11 @@
 
   python -m sourcing find --categories home garden --max-products 200
       Find brands whose products sell well with several FBA sellers and no Amazon
-      offer: the brands worth asking for a wholesale account.
+      offer: the brands worth asking for a wholesale account. Results are also added
+      to master_brand_leads.xlsx (with a Date Added column) unless you pass --no-master.
+
+  python -m sourcing master --add brand_leads.xlsx --search "my label"
+      Add an existing brand finder workbook to the master workbook.
 """
 
 from __future__ import annotations
@@ -143,6 +147,20 @@ def cmd_find(a) -> int:
               f"~{b['your_est_monthly_sales']:>5.0f} sales/mo for you  "
               f"median ${b['median_price']:.2f}, pay <= {b['median_max_cost_pct']:.0%} of price")
     print(f"\nSaved: {out}")
+    if a.master:
+        from .master import add_to_master
+        label = (f"{', '.join(a.categories)}; ${a.min_price:.0f}-${a.max_price:.0f}; "
+                 f"{sold} sold/mo; {a.min_fba}-{a.max_fba} FBA")
+        n = add_to_master(a.master, out, label)
+        print(f"Master: added {n['Brands']} new brands and {n['Products']} new products "
+              f"to {a.master}")
+    return 0
+
+
+def cmd_master(a) -> int:
+    from .master import add_to_master
+    n = add_to_master(a.master, a.add, a.search or Path(a.add).stem, a.date)
+    print(f"Added {n['Brands']} new brands and {n['Products']} new products to {a.master}")
     return 0
 
 
@@ -190,11 +208,23 @@ def main(argv: list[str] | None = None) -> int:
     fd.add_argument("--buybox", action="store_true",
                     help="Include buy box data (3 tokens/product instead of 1)")
     fd.add_argument("--out", default="brand_leads.xlsx")
+    fd.add_argument("--master", default="master_brand_leads.xlsx",
+                    help="Also add results to this master workbook (default "
+                         "master_brand_leads.xlsx)")
+    fd.add_argument("--no-master", dest="master", action="store_const", const=None,
+                    help="Don't add results to the master workbook")
     _add_settings(fd)
+
+    ms = sub.add_parser("master", help="Add a brand finder workbook to the master workbook")
+    ms.add_argument("--add", required=True, help="Brand finder workbook (.xlsx) to add")
+    ms.add_argument("--master", default="master_brand_leads.xlsx")
+    ms.add_argument("--search", help="Label for the Search column (default: file name)")
+    ms.add_argument("--date", help="Date Added, YYYY-MM-DD (default: today)")
 
     a = p.parse_args(argv)
     try:
-        return {"tokens": cmd_tokens, "score": cmd_score, "find": cmd_find}[a.cmd](a)
+        return {"tokens": cmd_tokens, "score": cmd_score, "find": cmd_find,
+                "master": cmd_master}[a.cmd](a)
     except Exception as e:  # show a plain message instead of a traceback for expected errors
         from .keepa_api import KeepaError
         if isinstance(e, (KeepaError, ValueError, FileNotFoundError)):

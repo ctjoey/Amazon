@@ -1,0 +1,73 @@
+"""Master brand-leads workbook: every brand finder result in one place.
+
+Each new finder workbook is added to the master. Rows get a "Date Added" and a "Search"
+column. A brand or product (ASIN) that is already in the master is not added again, so
+its original Date Added stays. Rows and extra columns already in the master (for example
+notes the owner typed in) are kept as they are.
+"""
+
+from __future__ import annotations
+
+from datetime import date
+from pathlib import Path
+
+import pandas as pd
+from openpyxl.styles import Alignment, Font
+from openpyxl.utils import get_column_letter
+
+from .report import _FMT, _HEADER_FILL, BRAND_COLS, FINDER_PRODUCT_COLS
+
+TABS = {"Brands": ("Brand", BRAND_COLS), "Products": ("ASIN", FINDER_PRODUCT_COLS)}
+
+
+def _key(s: pd.Series) -> pd.Series:
+    return s.astype(str).str.strip().str.lower()
+
+
+def add_to_master(master: str | Path, new_file: str | Path, search: str,
+                  added_on: str | None = None) -> dict[str, int]:
+    """Add one finder workbook to the master. Returns how many new rows each tab got."""
+    master, added_on = Path(master), added_on or date.today().isoformat()
+    new = pd.read_excel(new_file, sheet_name=None)
+    old = pd.read_excel(master, sheet_name=None) if master.exists() else {}
+    out, counts = {}, {}
+    for tab, (key, _) in TABS.items():
+        if tab not in new:
+            raise ValueError(f"{new_file} has no '{tab}' tab; is it a brand finder file?")
+        n = new[tab].copy()
+        n.insert(0, "Search", search)
+        n.insert(0, "Date Added", added_on)
+        o = old.get(tab, pd.DataFrame(columns=n.columns))
+        if key in o.columns:
+            n = n[~_key(n[key]).isin(set(_key(o[key])))]
+        n = n[~_key(n[key]).duplicated()]
+        cols = list(o.columns) + [c for c in n.columns if c not in o.columns]
+        out[tab] = pd.concat([o, n], ignore_index=True)[cols]
+        counts[tab] = len(n)
+    for tab, df in old.items():  # keep any tabs the owner added
+        out.setdefault(tab, df)
+    _write(master, out)
+    return counts
+
+
+def _write(path: Path, tabs: dict[str, pd.DataFrame]) -> None:
+    with pd.ExcelWriter(path, engine="openpyxl") as w:
+        for name, df in tabs.items():
+            df.to_excel(w, sheet_name=name, index=False)
+            if name not in TABS:
+                continue
+            fmt = {h: f for _, h, f in TABS[name][1]}
+            ws = w.sheets[name]
+            ws.freeze_panes = "A2"
+            for i, h in enumerate(df.columns, start=1):
+                cell = ws.cell(row=1, column=i)
+                cell.font = Font(bold=True, color="FFFFFF")
+                cell.fill = _HEADER_FILL
+                cell.alignment = Alignment(wrap_text=True, vertical="center")
+                wide = h in ("Title", "Top Products")
+                ws.column_dimensions[get_column_letter(i)].width = (
+                    40 if wide else max(10, min(len(str(h)) + 2, 22)))
+                if fmt.get(h) in _FMT:
+                    for row in range(2, ws.max_row + 1):
+                        ws.cell(row=row, column=i).number_format = _FMT[fmt[h]]
+            ws.auto_filter.ref = ws.dimensions

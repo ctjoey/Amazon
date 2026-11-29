@@ -11,6 +11,12 @@
 ## About the business
 - Amazon store: Ace Home & Outdoors. Wants to buy multiple units of products they're
   approved to sell. No online/retail arbitrage, no big wholesale first orders.
+- Supplier accounts the owner already has (opened 2026, not used yet): DollarDays (general
+  wholesale, low minimums, often thin margins; its invoices usually don't count for brand
+  approval) and Frontier Co-op (natural-products co-op; makes Frontier Co-op, Simply Organic,
+  Aura Cacia, and distributes other natural brands; a direct-from-maker invoice is the kind
+  Amazon accepts). Idea: get their price lists (with UPCs) and run `score`; check approval for
+  Simply Organic / Frontier Co-op spices (grocery). Skip Aura Cacia/health/beauty items.
 - NO health or beauty products (owner's rule, 2026-11-29). Don't search the `health` or
   `beauty` categories, and leave those products out of suggestions.
 - Tools live in `sourcing/` (see README.md; `python -m sourcing --help`). Keepa key is in the `KEEPA_API_KEY`

@@ -11,6 +11,8 @@
 ## About the business
 - Amazon store: Ace Home & Outdoors. Wants to buy multiple units of products they're
   approved to sell. No online/retail arbitrage, no big wholesale first orders.
+- NO health or beauty products (owner's rule, 2026-11-29). Don't search the `health` or
+  `beauty` categories, and leave those products out of suggestions.
 - Tools live in `sourcing/` (see README.md; `python -m sourcing --help`). Keepa key is in the `KEEPA_API_KEY`
   environment variable. Never print it or ask them to paste it in chat.
 

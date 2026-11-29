@@ -86,8 +86,10 @@
 - STATUS (2026-11-29): LIVE at https://acehomeandoutdoors.netlify.app (Netlify site
   "acehomeandoutdoors", team "ctjoey's team", publishes branch `main`; every push to main
   updates the site). Netlify made it private at first; the owner switched it to public.
-  Next: connect acehomeandoutdoors.com (domain at GoDaddy, keep GoDaddy DNS; change only the
-  @ A record and www CNAME to what Netlify shows). Don't touch the GoDaddy MX/email records.
+  Domain: acehomeandoutdoors.com added in Netlify (primary). GoDaddy DNS changed 2026-11-29:
+  A @ -> 75.2.60.5 (was "WebsiteBuilder Site"), CNAME www -> acehomeandoutdoors.netlify.app.
+  Email is Microsoft 365 via GoDaddy (MX outlook, autodiscover, msoid, lync, sip, SPF, DMARC):
+  never touch those records.
   This cloud session can't reach *.netlify.app (proxy 403), so ask the owner for screenshots.
 - The GitHub repo is PUBLIC (master sheet and notes are visible to anyone). Suggested making
   it private; Netlify works with private repos.

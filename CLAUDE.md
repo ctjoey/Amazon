@@ -25,6 +25,8 @@
 - STATUS (2026-11-29): WORKING. App approved, SPAPI_* vars set, `amazon` and `check` tested.
   First `check` run: 599 products checked, 9 Yes. The owner had also hand-checked 112 products
   in Seller Central ("Restricted - ... (Seller Central, ...)" in Can You Sell?); `check` skips those.
+- SAS Buy Sheets (SellerAmp saved products, 3 files in Drive, 268 unique ASINs) were Keepa-looked-up,
+  Amazon-checked and added to the master on 2026-11-29 with Search "SAS Buy Sheets (Google Drive)".
 - Run `check` like `find`: download the Drive master first if newer, then upload + trash old.
 
 ## Results go to Google Drive automatically
@@ -41,8 +43,8 @@
   with "Date Added" and "Search" columns plus Approved / Restricted / Contacted (Yes/No,
   filled in by the owner; Products has Approved / Restricted). Brands/ASINs already in it
   are not re-added.
-- Current Drive copy: "Master Brand Leads", file ID `1Ol-h2meueb3PuNQlRQmJB8-wwQIECKL5YXAUhm3gGpw`,
-  modifiedTime after last upload `2026-11-29T16:04:29.599Z`.
+- Current Drive copy: "Master Brand Leads", file ID `1QORGoHNNeFBWIqMvj-Wcd574RzFlSBZuq7jibuDZQug`,
+  modifiedTime after last upload `2026-11-29T16:12:49.954Z`.
 - The Drive tool can't edit a sheet in place, so after every `find` run:
   1. BEFORE running `find`: look up the Drive master's modifiedTime (search_files). If it's
      newer than the time above, the owner edited it: download it (download_file_content,

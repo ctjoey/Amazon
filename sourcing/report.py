@@ -63,7 +63,8 @@ def _sheet(writer: pd.ExcelWriter, name: str, df: pd.DataFrame, cols) -> None:
         cell.font = Font(bold=True, color="FFFFFF")
         cell.fill = _HEADER_FILL
         cell.alignment = Alignment(wrap_text=True, vertical="center")
-        width = 40 if c in ("title", "description", "notes", "fail_reasons") else max(10, len(h) + 2)
+        width = (40 if c in ("title", "description", "notes", "fail_reasons", "top_products")
+                 else max(10, min(len(h) + 2, 22)))
         ws.column_dimensions[get_column_letter(i)].width = width
         if f in _FMT:
             for row in range(2, ws.max_row + 1):
@@ -126,3 +127,30 @@ def summary_text(supplier_n: int, scored: pd.DataFrame, unmatched_n: int,
     lines.append(f"Order total ${total:,.2f}   Expected profit ${profit:,.2f}   "
                  f"ROI {profit / total:.0%}" if total else "")
     return "\n".join(lines)
+
+
+BRAND_COLS = [
+    ("brand", "Brand", ""), ("products_found", "Products Found", "0"),
+    ("total_monthly_sales", "Total Sales/Mo (all sellers)", "0"),
+    ("your_est_monthly_sales", "Your Est. Sales/Mo", "0"),
+    ("median_price", "Median Price", "$"), ("median_sellers", "Median FBA Sellers", "0"),
+    ("median_max_cost_pct", "Max Cost as % of Price", "%"),
+    ("categories", "Categories", ""), ("top_products", "Top Products", ""),
+]
+
+FINDER_PRODUCT_COLS = [
+    ("brand", "Brand", ""), ("asin", "ASIN", ""), ("title", "Title", ""),
+    ("category", "Category", ""), ("sell_price", "Sell Price", "$"),
+    ("max_unit_cost", "Max You Can Pay", "$"), ("monthly_sales", "Sales/Mo (all sellers)", "0"),
+    ("sellers", "FBA Sellers", "0"), ("your_est_monthly_sales", "Your Est. Sales/Mo", "0.0"),
+    ("sales_rank", "Sales Rank", "0"), ("fba_fee", "FBA Fee", "$"),
+    ("can_you_sell", "Can You Sell?", ""),
+]
+
+
+def write_finder_workbook(path, brands: pd.DataFrame, products: pd.DataFrame,
+                          criteria: pd.DataFrame) -> None:
+    with pd.ExcelWriter(path, engine="openpyxl") as w:
+        _sheet(w, "Brands", brands, BRAND_COLS)
+        _sheet(w, "Products", products, FINDER_PRODUCT_COLS)
+        criteria.to_excel(w, sheet_name="Search Criteria", index=False)

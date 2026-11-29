@@ -68,6 +68,14 @@ def barcode_key(value: object) -> str:
     return digits.lstrip("0")
 
 
+def lookup_code(value: object) -> str:
+    """Barcode in the form Keepa expects: 12-digit UPC or 13-digit EAN (zeros restored)."""
+    k = barcode_key(value)
+    if len(k) < 6:
+        return ""
+    return k.zfill(12) if len(k) <= 12 else k.zfill(13)[-13:] if len(k) <= 14 else ""
+
+
 def split_codes(value: object) -> list[str]:
     if value is None or (isinstance(value, float) and math.isnan(value)):
         return []

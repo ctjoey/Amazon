@@ -1,6 +1,15 @@
-"""Command line entry point.
+"""Ace Home & Outdoors sourcing tools.
 
-    python -m sourcing score --supplier pricelist.xlsx --keepa keepa.csv --budget 1000
+  python -m sourcing tokens
+      Check that the Keepa key works and how many tokens you have.
+
+  python -m sourcing score --supplier pricelist.xlsx --keepa-api --budget 1000
+      Score a supplier price list. Amazon data comes straight from Keepa's API
+      (or use --keepa export.csv for a file you exported from Keepa).
+
+  python -m sourcing find --categories home garden --max-products 200
+      Find brands whose products sell well with several FBA sellers and no Amazon
+      offer: the brands worth asking for a wholesale account.
 """
 
 from __future__ import annotations
@@ -10,8 +19,10 @@ import sys
 from dataclasses import fields
 from pathlib import Path
 
+import pandas as pd
+
 from .loaders import load_keepa, load_supplier, match
-from .report import summary_text, write_workbook
+from .report import summary_text, write_finder_workbook, write_workbook
 from .scoring import Settings, build_plan, score, settings_table
 
 
@@ -25,46 +36,68 @@ def _pairs(values: list[str] | None) -> dict[str, str]:
     return out
 
 
-def main(argv: list[str] | None = None) -> int:
-    p = argparse.ArgumentParser(prog="sourcing", description=__doc__,
-                                formatter_class=argparse.RawDescriptionHelpFormatter)
-    sub = p.add_subparsers(dest="cmd", required=True)
-
-    sc = sub.add_parser("score", help="Score a supplier price list against a Keepa export")
-    sc.add_argument("--supplier", required=True, help="Supplier price list (.csv/.xlsx)")
-    sc.add_argument("--keepa", required=True, help="Keepa Product Viewer export (.csv/.xlsx)")
-    sc.add_argument("--budget", type=float, default=1000, help="Total to spend (default 1000)")
-    sc.add_argument("--opening-order", type=float, default=0,
-                    help="Supplier's minimum first order in $, to warn if the plan is below it")
-    sc.add_argument("--out", default=None, help="Output .xlsx (default: <supplier>_scored.xlsx)")
-    sc.add_argument("--cost-is-per-case", action="store_true",
-                    help="Supplier cost column is per case, not per unit")
-    sc.add_argument("--supplier-col", action="append", metavar='FIELD="Header"',
-                    help="Point a field at a column, e.g. cost=\"Dealer Net\"")
-    sc.add_argument("--keepa-col", action="append", metavar='FIELD="Header"')
+def _add_settings(parser: argparse.ArgumentParser) -> None:
+    g = parser.add_argument_group("profit and buying rules")
     defaults = Settings()
     for f in fields(Settings):
         flag = "--" + f.name.replace("_", "-")
         if f.type in ("bool", bool):
-            sc.add_argument(flag, action="store_true", default=getattr(defaults, f.name))
+            g.add_argument(flag, action="store_true", default=getattr(defaults, f.name))
         else:
             caster = int if isinstance(getattr(defaults, f.name), int) else float
-            sc.add_argument(flag, type=caster, default=getattr(defaults, f.name),
-                            help=f"(default {getattr(defaults, f.name)})")
+            g.add_argument(flag, type=caster, default=getattr(defaults, f.name),
+                           help=f"(default {getattr(defaults, f.name)})")
 
-    a = p.parse_args(argv)
-    s = Settings(**{f.name: getattr(a, f.name) for f in fields(Settings)})
 
+def _settings(a: argparse.Namespace) -> Settings:
+    return Settings(**{f.name: getattr(a, f.name) for f in fields(Settings)})
+
+
+def _client():
+    from .keepa_api import KeepaClient
+    return KeepaClient()
+
+
+def cmd_tokens(a) -> int:
+    st = _client().token_status()
+    rate = st.get("refillRate")
+    print(f"Keepa key works. Tokens left: {st.get('tokensLeft')}  "
+          f"Refill: {rate} tokens/minute (~{(rate or 0) * 60:,} per hour)")
+    return 0
+
+
+def cmd_score(a) -> int:
+    s = _settings(a)
     supplier, scols = load_supplier(a.supplier, _pairs(a.supplier_col), a.cost_is_per_case)
-    keepa, kcols = load_keepa(a.keepa, _pairs(a.keepa_col))
     print(f"Supplier columns found: {scols}")
-    print(f"Keepa columns found:    {sorted(kcols)}")
-    missing = [k for k in ("fba_fee", "referral_pct", "bought_past_month", "fba_offers")
-               if k not in kcols]
-    if missing:
-        print(f"Note: Keepa file has no {missing}; estimates will be used for those.")
 
-    matches, unmatched = match(supplier, keepa)
+    if a.keepa:
+        keepa, kcols = load_keepa(a.keepa, _pairs(a.keepa_col))
+        print(f"Keepa columns found:    {sorted(kcols)}")
+        missing = [k for k in ("fba_fee", "referral_pct", "bought_past_month", "fba_offers")
+                   if k not in kcols]
+        if missing:
+            print(f"Note: Keepa file has no {missing}; estimates will be used for those.")
+    else:
+        from .keepa_api import products_to_frame
+        client = _client()
+        from .loaders import lookup_code
+        codes = [c for c in (lookup_code(u) for u in supplier["upc"]) if c]
+        asins = [x for x in supplier["supplier_asin"] if len(x) == 10]
+        per = 3 if a.buybox else 1
+        print(f"Looking up {len(codes)} UPCs and {len(asins)} ASINs on Keepa "
+              f"(about {(len(codes) + len(asins)) * per} tokens)...")
+        prods = []
+        if codes:
+            prods += client.products(codes, by="code", buybox=a.buybox)
+        if asins:
+            prods += client.products(asins, by="asin", buybox=a.buybox)
+        keepa = products_to_frame(prods)
+        if a.save_keepa and not keepa.empty:
+            keepa.to_csv(a.save_keepa, index=False)
+            print(f"Saved raw Keepa data: {a.save_keepa}")
+
+    matches, unmatched = match(supplier, keepa) if not keepa.empty else (pd.DataFrame(), supplier)
     scored = score(matches, s)
     plan = build_plan(scored, a.budget, s)
 
@@ -78,6 +111,92 @@ def main(argv: list[str] | None = None) -> int:
               f"${a.opening_order:,.0f} opening order. Add items or raise the budget.")
     print(f"\nSaved: {out}")
     return 0
+
+
+def cmd_find(a) -> int:
+    from .finder import build_selection, find_brands
+    s = _settings(a)
+    sel = build_selection(a.categories, a.min_price, a.max_price, a.min_monthly_sold,
+                          a.min_fba, a.max_fba)
+    per = 3 if a.buybox else 1
+    print(f"Searching Keepa: {', '.join(a.categories)}; ${a.min_price:.0f}-${a.max_price:.0f}; "
+          f"{a.min_monthly_sold}+ sold/mo; {a.min_fba}-{a.max_fba} FBA sellers; no Amazon offer.")
+    print(f"Up to {a.max_products} products, about {a.max_products * per + 10} tokens.")
+    products, brands = find_brands(_client(), sel, a.max_products, s, buybox=a.buybox)
+    if products.empty:
+        print("No products matched. Try a wider price range, lower --min-monthly-sold, "
+              "or more categories.")
+        return 0
+    criteria = pd.DataFrame(
+        [("categories", ", ".join(a.categories)), ("price", f"${a.min_price}-${a.max_price}"),
+         ("min monthly sold", a.min_monthly_sold), ("FBA sellers", f"{a.min_fba}-{a.max_fba}"),
+         ("target ROI for 'Max You Can Pay'", f"{s.min_roi:.0%}"),
+         ("min profit for 'Max You Can Pay'", f"${s.min_profit:.2f}")],
+        columns=["criteria", "value"])
+    out = Path(a.out)
+    write_finder_workbook(out, brands, products, criteria)
+    print(f"\n{len(products)} products from {len(brands)} brands. Top brands by your est. sales:")
+    for _, b in brands.head(15).iterrows():
+        print(f"  {str(b['brand'])[:30]:<31}{int(b['products_found']):>3} products  "
+              f"~{b['your_est_monthly_sales']:>5.0f} sales/mo for you  "
+              f"median ${b['median_price']:.2f}, pay <= {b['median_max_cost_pct']:.0%} of price")
+    print(f"\nSaved: {out}")
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    p = argparse.ArgumentParser(prog="sourcing", description=__doc__,
+                                formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = p.add_subparsers(dest="cmd", required=True)
+
+    sub.add_parser("tokens", help="Check the Keepa key and token balance")
+
+    sc = sub.add_parser("score", help="Score a supplier price list")
+    sc.add_argument("--supplier", required=True, help="Supplier price list (.csv/.xlsx)")
+    src = sc.add_mutually_exclusive_group(required=True)
+    src.add_argument("--keepa", help="Keepa Product Viewer export (.csv/.xlsx)")
+    src.add_argument("--keepa-api", action="store_true",
+                     help="Look products up live with the Keepa API (needs KEEPA_API_KEY)")
+    sc.add_argument("--no-buybox", dest="buybox", action="store_false",
+                    help="With --keepa-api: skip buy box data (1 token/product instead of 3)")
+    sc.add_argument("--save-keepa", help="With --keepa-api: also save the raw Keepa data to CSV")
+    sc.add_argument("--budget", type=float, default=1000, help="Total to spend (default 1000)")
+    sc.add_argument("--opening-order", type=float, default=0,
+                    help="Supplier's minimum first order in $, to warn if the plan is below it")
+    sc.add_argument("--out", default=None, help="Output .xlsx (default: <supplier>_scored.xlsx)")
+    sc.add_argument("--cost-is-per-case", action="store_true",
+                    help="Supplier cost column is per case, not per unit")
+    sc.add_argument("--supplier-col", action="append", metavar='FIELD="Header"',
+                    help='Point a field at a column, e.g. cost="Dealer Net"')
+    sc.add_argument("--keepa-col", action="append", metavar='FIELD="Header"')
+    _add_settings(sc)
+
+    fd = sub.add_parser("find", help="Find brands worth contacting for wholesale")
+    fd.add_argument("--categories", nargs="+", default=["home", "garden", "sports", "tools", "pets"],
+                    help="home garden sports tools pets office toys automotive crafts health "
+                         "beauty grocery baby industrial (default: home garden sports tools pets)")
+    fd.add_argument("--min-price", type=float, default=15)
+    fd.add_argument("--max-price", type=float, default=75)
+    fd.add_argument("--min-monthly-sold", type=int, default=100,
+                    help="Whole-listing sales per month (default 100)")
+    fd.add_argument("--min-fba", type=int, default=3,
+                    help="At least this many FBA sellers, a sign the brand sells wholesale")
+    fd.add_argument("--max-fba", type=int, default=15)
+    fd.add_argument("--max-products", type=int, default=200)
+    fd.add_argument("--buybox", action="store_true",
+                    help="Include buy box data (3 tokens/product instead of 1)")
+    fd.add_argument("--out", default="brand_leads.xlsx")
+    _add_settings(fd)
+
+    a = p.parse_args(argv)
+    try:
+        return {"tokens": cmd_tokens, "score": cmd_score, "find": cmd_find}[a.cmd](a)
+    except Exception as e:  # show a plain message instead of a traceback for expected errors
+        from .keepa_api import KeepaError
+        if isinstance(e, (KeepaError, ValueError, FileNotFoundError)):
+            print(f"Error: {e}", file=sys.stderr)
+            return 1
+        raise
 
 
 if __name__ == "__main__":

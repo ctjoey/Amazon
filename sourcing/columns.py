@@ -60,7 +60,9 @@ KEEPA_ALIASES: dict[str, list[str]] = {
     "referral_pct": ["referral fee %", "referral fee percent", "referral fee percentage"],
     "fba_fee": ["fba pick&pack fee", "fba pick & pack fee", "fba fee", "fba fees",
                 "fba pick and pack fee", "fulfillment fee"],
-    "package_qty": ["package: quantity", "number of items", "package quantity", "item quantity"],
+    # Only "package quantity" means a multipack. "Number of items" is often the count inside
+    # one unit (e.g. 100 cotton swabs), so it is deliberately not used here.
+    "package_qty": ["package: quantity", "package quantity"],
     "weight_g": ["package: weight (g)", "package weight (g)", "item: weight (g)"],
     "hazmat": ["is hazmat", "hazmat", "hazardous materials"],
 }

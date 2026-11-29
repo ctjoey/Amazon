@@ -77,12 +77,46 @@ python -m pytest        # optional: run the tests
 turn into `8.12345E+11` and lose digits. Those items will show up under
 "Not on Amazon". Use the supplier's original file when you can.
 
-## 2. Coming next (needs Amazon SP-API keys + Keepa API key)
-- **Approved-brand finder**: list the products and brands your account can sell
-  right now that also have good sales, few sellers, and no Amazon offer. Those are
-  the brands to contact.
-- **Live checks**: replace the Keepa export step and confirm listing restrictions
-  automatically.
+## 2. Keepa API (ready once KEEPA_API_KEY is set)
+
+**Setup:** in the cloud environment's settings, add an environment variable
+`KEEPA_API_KEY` with your key, then start a new session. Check it with:
+```
+python -m sourcing tokens
+```
+
+### Score a price list without exporting from Keepa
+```
+python -m sourcing score --supplier pricelist.xlsx --keepa-api --budget 1000
+```
+It looks up every UPC on Keepa directly. Cost: about 3 tokens per item with buy box
+data, or 1 token with `--no-buybox`. If you run out of tokens it waits for the refill.
+
+### Find brands worth contacting
+```
+python -m sourcing find --categories home garden sports tools pets --max-products 200
+```
+It searches Keepa for products that:
+- sell 100+ a month (whole listing)
+- sell for $15 to $75
+- have 3 to 15 FBA sellers. Several sellers usually means the brand sells through
+  wholesale or distributors.
+- have no Amazon offer, aren't hazmat, and aren't generic or unbranded
+
+Then it groups them by brand. The workbook `brand_leads.xlsx` has:
+- **Brands**: ranked by your estimated monthly sales. It also shows the
+  **max cost as a % of price** you can pay and still hit 30% ROI and $3 profit.
+- **Products**: each product, with **Max You Can Pay** per unit.
+
+Bring "Max You Can Pay" to the supplier. If their price list is above it, skip.
+
+Categories: home, garden, sports, tools, pets, office, toys, automotive, crafts,
+health, beauty, grocery, baby, industrial.
+Cost: about 1 token per product (3 with `--buybox`), plus a few for the search.
+
+## 3. Coming next (needs Amazon SP-API keys)
+- **Approval check**: fill in "Can You Sell?" for every product, so the brand list
+  only shows what your account can list right now.
 - **Weekly re-check** of products you carry.
 
 The sample files in `samples/` are made-up products for testing.

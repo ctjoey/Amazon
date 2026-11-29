@@ -16,6 +16,11 @@
       Find more products from the storefronts of sellers who sell the same products you're
       approved for. Results go into the master (Products, Brands and a Sellers tab).
 
+  python -m sourcing sections --run 4
+      Search the next 4 sections (sub-categories) on the list for smaller brands' products.
+      Results wait in results_pending/ until `sections --merge` adds them to the master.
+      `sections --list` shows progress.
+
   python -m sourcing amazon
       Check that the Amazon seller connection works (needs the SPAPI_* settings).
 
@@ -256,6 +261,75 @@ def cmd_sellers(a) -> int:
     return 0
 
 
+def cmd_sections(a) -> int:
+    from .finder import build_selection, find_brands
+    from .master import add_to_master, known_asins
+    from .sections import (SECTIONS, label, load_status, pending_asins, pending_sections,
+                           record, result_file, save_status)
+    folder = Path(a.folder)
+    status = load_status(folder)
+    if a.list:
+        for key, _, name in SECTIONS:
+            st = status.get(key)
+            done = (f"searched {st['searched']}: {st['products']} products, "
+                    f"{st['you_can_sell']} you can sell" + (", in master" if st.get("in_master") else "")
+                    if st else "not searched yet")
+            print(f"  {name:<45} {done}")
+        print(f"{len(pending_sections(status))} of {len(SECTIONS)} sections left.")
+        return 0
+    if a.merge:
+        n = 0
+        for key, st in status.items():
+            f = result_file(key, folder)
+            if st.get("in_master") or not f.exists():
+                continue
+            added = add_to_master(a.master, f, st.get("label", key), st.get("searched"))
+            print(f"  {key}: added {added['Products']} products, {added['Brands']} brands")
+            st["in_master"] = True
+            f.unlink()
+            n += 1
+        save_status(status, folder)
+        print(f"Added {n} sections to {a.master}.")
+        return 0
+    s = _settings(a)
+    exclude = tuple(a.exclude_categories or ())
+    client, amazon = _client(), _amazon(a)
+    skip = known_asins(a.master) | pending_asins(folder)
+    todo = pending_sections(status)[:a.run]
+    if not todo:
+        print("All sections have been searched.")
+        return 0
+    for key, cid, name in todo:
+        left = client.token_status().get("tokensLeft") or 0
+        if left < a.max_products + 15 and not a.wait:
+            print(f"Stopping: {left} Keepa tokens left, {name} needs about {a.max_products + 15}.")
+            break
+        print(f"\n== {name}")
+        sel = build_selection([], a.min_price, a.max_price, a.min_monthly_sold, a.min_fba,
+                              a.max_fba, a.max_monthly_sold)
+        sel["categories_include"] = [cid]
+        products, brands = find_brands(client, sel, a.max_products, s, amazon=amazon,
+                                       skip_asins=skip, exclude_categories=exclude)
+        criteria = pd.DataFrame([("searched", label(name, a))], columns=["criteria", "value"])
+        folder.mkdir(exist_ok=True)
+        write_finder_workbook(result_file(key, folder), brands, products, criteria)
+        record(status, key, products)
+        status[key]["label"] = label(name, a)
+        save_status(status, folder)
+        if not products.empty:
+            skip |= set(products["asin"])
+            yes = products[products["can_you_sell"].eq("Yes")]
+            print(f"{len(products)} products from {len(brands)} brands; you can sell {len(yes)}.")
+            for _, r in yes.head(8).iterrows():
+                print(f"  {r['asin']}  {str(r['brand'])[:22]:<23} ${r['sell_price']:.2f}  "
+                      f"pay <= ${r['max_unit_cost']:.2f}  ~{r['monthly_sales']:.0f}/mo  "
+                      f"{str(r['title'])[:45]}")
+        else:
+            print("No products matched.")
+    print(f"\n{len(pending_sections(status))} of {len(SECTIONS)} sections left.")
+    return 0
+
+
 def cmd_amazon(a) -> int:
     from .amazon_api import AmazonClient
     client = AmazonClient()
@@ -363,6 +437,26 @@ def main(argv: list[str] | None = None) -> int:
     sl.add_argument("--out", default="brand_leads_sellers.xlsx")
     _add_settings(sl)
 
+    sc2 = sub.add_parser("sections", help="Search sub-categories one at a time for smaller brands")
+    sc2.add_argument("--list", action="store_true", help="Show which sections are done")
+    sc2.add_argument("--merge", action="store_true",
+                     help="Add finished section results to the master")
+    sc2.add_argument("--run", type=int, default=4, help="How many sections to search now")
+    sc2.add_argument("--wait", action="store_true",
+                     help="Wait for Keepa tokens instead of stopping when they run low")
+    sc2.add_argument("--folder", default="results_pending")
+    sc2.add_argument("--master", default="master_brand_leads.xlsx")
+    sc2.add_argument("--max-products", type=int, default=250)
+    sc2.add_argument("--min-price", type=float, default=12)
+    sc2.add_argument("--max-price", type=float, default=100)
+    sc2.add_argument("--min-monthly-sold", type=int, default=30)
+    sc2.add_argument("--max-monthly-sold", type=int, default=500)
+    sc2.add_argument("--min-fba", type=int, default=2)
+    sc2.add_argument("--max-fba", type=int, default=20)
+    sc2.add_argument("--exclude-categories", nargs="*", default=["health", "beauty"])
+    sc2.add_argument("--no-amazon-check", dest="amazon", action="store_false")
+    _add_settings(sc2)
+
     am = sub.add_parser("amazon", help="Check that the Amazon seller connection works")
     am.add_argument("--asin", help="ASIN to test (default: one from the brand leads)")
 
@@ -381,7 +475,7 @@ def main(argv: list[str] | None = None) -> int:
     try:
         return {"tokens": cmd_tokens, "score": cmd_score, "find": cmd_find,
                 "master": cmd_master, "amazon": cmd_amazon, "check": cmd_check,
-                "sellers": cmd_sellers}[a.cmd](a)
+                "sellers": cmd_sellers, "sections": cmd_sections}[a.cmd](a)
     except Exception as e:  # show a plain message instead of a traceback for expected errors
         from .amazon_api import AmazonError
         from .keepa_api import KeepaError

@@ -68,3 +68,18 @@ def test_store_type_and_import_brands():
     assert store_type([{"brand": "bcw", "productCount": 50}, {"brand": "whitman", "productCount": 40},
                        {"brand": "sram", "productCount": 30}]) == "multi brand"
     assert is_import_brand("三菱鉛筆") and not is_import_brand("Pilot")
+
+
+def test_sections_queue_and_status(tmp_path):
+    from sourcing.sections import (SECTIONS, load_status, pending_asins, pending_sections,
+                                   record, result_file, save_status)
+    keys = [k for k, _, _ in SECTIONS]
+    assert len(keys) == len(set(keys)) and keys[0] == "tools/hvac"
+    st = {}
+    record(st, "tools/hvac", pd.DataFrame({"asin": ["A"], "can_you_sell": ["Yes"]}))
+    save_status(st, tmp_path)
+    assert load_status(tmp_path)["tools/hvac"]["you_can_sell"] == 1
+    assert pending_sections(load_status(tmp_path))[0][0] == "tools/plumbing"
+    with pd.ExcelWriter(result_file("tools/hvac", tmp_path)) as w:
+        pd.DataFrame({"ASIN": ["B1", "B2"]}).to_excel(w, sheet_name="Products", index=False)
+    assert pending_asins(tmp_path) == {"B1", "B2"}

@@ -52,6 +52,13 @@
   resellers found: National Hardware Supply (Cashel, Taylor, Martini, Imperial), USA HVAC Supply
   (Climatek, Amrad, Genteq, Jard, GE), Root Supply (Denso, Prothane, Spicer, Dexter Axle), Wizard
   Coin Supply (BCW, Whitman, Capital Plastics, Guardhouse). Next: `find --brands` on those.
+- SECTION SEARCH (started 2026-11-29): `python -m sourcing sections --run 4` searches the next
+  sub-categories in `sourcing/sections.py` (45 sections: tools, office, crafts, sports, pets,
+  auto) for products selling 30-500/mo, $12-100, 2-20 FBA, smaller brands. It stops when Keepa
+  tokens run low. Results wait in `results_pending/` (committed, one xlsx per section +
+  status.json) until `python -m sourcing sections --merge` adds them to the master (deletes
+  the files). An hourly scheduled task in this session runs the next batch and commits.
+  `sections --list` shows progress. Merge only after downloading the owner's Drive master.
 - Category search pets, grocery, toys ($12-100, 30+ sold/mo, 2-20 FBA, 600 products) on
   2026-11-29: 0 Yes of 468 (toys mostly "not eligible", likely holiday toy rules). Don't
   repeat plain category searches; they cost tokens and find almost nothing sellable.

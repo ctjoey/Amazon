@@ -44,10 +44,8 @@
   2-20 FBA): 129 new products, 71 Yes (55%). Re-run it as new Yes brands are added.
   `--brands NAME ...` searches specific brands.
 - `python -m sourcing sellers` (2026-11-29): finds FBA buy-box sellers on approved products,
-  pulls multi-brand sellers' storefronts and checks those products. Run 1 & 2 (--no-master,
-  owner was editing the Drive master) saved in the scratchpad as brand_leads_sellers.xlsx and
-  brand_leads_sellers2.xlsx; NOT yet in the master (add with `master --add FILE --search ...`
-  after downloading the owner's Drive version). Findings: E-Z Ink Pro and CEEBOO are only sold
+  pulls multi-brand sellers' storefronts and checks those products. Runs 1 & 2 were added to
+  the master on 2026-11-29 (125 products, 20 sellers). Findings: E-Z Ink Pro and CEEBOO are only sold
   by their own seller accounts; uni-ball ZENTO sellers are Japanese importers. Real wholesale
   resellers found: National Hardware Supply (Cashel, Taylor, Martini, Imperial), USA HVAC Supply
   (Climatek, Amrad, Genteq, Jard, GE), Root Supply (Denso, Prothane, Spicer, Dexter Axle), Wizard
@@ -67,15 +65,15 @@
   to ask Amazon for approval, best first, with an Apply Link per brand. The owner fills
   "Applied?" (Yes/No/Approved/Denied/Needs invoice); it's kept. After they get approved, run `check`
   (or `check --recheck`) then `find --approved-brands`.
-- 2026-11-29: first 75 brand applications all rejected, needing an invoice (normal). The owner is
-  going through the whole Apply To Sell list in Drive and ADDED THEIR OWN minimum-order column.
-  Any column the owner adds to Apply To Sell or Buy First is now kept by brand when the tab
-  is rebuilt. ALWAYS download the Drive master before saving it (step 1 below), and don't
-  upload over it while they're still editing.
+- 2026-11-29: the owner went through Apply To Sell in Seller Central. "Applied?" = "No" (298
+  brands) means not approved / needs an invoice; their own column "Minimum Order Needed (units)"
+  is the invoice quantity Amazon asks for (216 brands need just 10 units; others 100/200/400).
+  Ivtivfu marked "Approved" by the owner, but the API still said approval required at 22:18
+  UTC; re-check it later. Any column the owner adds to Apply To Sell or Buy First is kept by
+  brand when the tab is rebuilt. ALWAYS download the Drive master before saving it.
 - "Buy First" tab (rebuilt on every save): brands you can already sell, best first, with an
-  owner "Notes" column. Pending: on the next master upload, fill blank Notes from
-  `marketing/buy_first_notes.json` (Home Depot/Costco house brands = skip; uni-ball, Keurig,
-  Goodman = real wholesale leads; E-Z Ink Pro/CEEBOO = ask the brand).
+  owner "Notes" column (seeded from `marketing/buy_first_notes.json`). "Sellers" tab: sellers
+  found by `sellers` (Store Type: single brand / importer / multi brand), owner Notes kept.
 
 ## Keep it to one of everything (owner's request, 2026-11-29)
 - ONE session for this project, ONE GitHub branch: `main`. Commit and push straight to `main`
@@ -96,8 +94,8 @@
   with "Date Added" and "Search" columns plus Approved / Restricted / Contacted (Yes/No,
   filled in by the owner; Products has Approved / Restricted). Brands/ASINs already in it
   are not re-added.
-- Current Drive copy: "Master Brand Leads", file ID `1K8Hp9kqMReCpDcYHivsjXi6QI3IXVj8P05Y5SXsq1Ac`,
-  modifiedTime after last upload `2026-11-29T16:53:52.932Z`.
+- Current Drive copy: "Master Brand Leads", file ID `1oMk6OgykVW9imGestj7fLpp7KwWu62EjCCx0w_IQ7TQ`,
+  modifiedTime after last upload `2026-11-29T22:19:50.438Z`.
 - The Drive tool can't edit a sheet in place, so after every `find` or `check` run:
   1. BEFORE running `find`: look up the Drive master's modifiedTime (search_files). If it's
      newer than the time above, the owner edited it: download it (download_file_content,

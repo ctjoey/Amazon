@@ -57,7 +57,8 @@
   auto) for products selling 30-500/mo, $12-100, 2-20 FBA, smaller brands. It stops when Keepa
   tokens run low. Results wait in `results_pending/` (committed, one xlsx per section +
   status.json) until `python -m sourcing sections --merge` adds them to the master (deletes
-  the files). An hourly scheduled task in this session runs the next batch and commits.
+  the files). Scheduled task "Hourly section search" (trig_01M8WLYXANsfhLHVJgSD45PS, :14 past each
+  hour, this session) runs the next batch and commits; delete it when all sections are done.
   `sections --list` shows progress. Merge only after downloading the owner's Drive master.
 - Category search pets, grocery, toys ($12-100, 30+ sold/mo, 2-20 FBA, 600 products) on
   2026-11-29: 0 Yes of 468 (toys mostly "not eligible", likely holiday toy rules). Don't

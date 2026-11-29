@@ -133,27 +133,48 @@ def cmd_score(a) -> int:
 
 
 def cmd_find(a) -> int:
-    from .finder import build_selection, find_brands
+    from .finder import DEFAULT_CATEGORIES, build_selection, find_brands
+    from .master import approved_brands, known_asins
     s = _settings(a)
+    exclude = tuple(a.exclude_categories or ())
+    brands = list(a.brands or [])
+    if a.approved_brands:
+        brands += approved_brands(a.approved_brands, exclude)
+        if not brands:
+            raise ValueError(f"No approved brands found in {a.approved_brands}.")
+    if a.categories is None:  # brand searches look in every category unless told otherwise
+        a.categories = [] if brands else DEFAULT_CATEGORIES
+    bad = [c for c in a.categories if c in exclude]
+    if bad:
+        raise ValueError(f"{', '.join(bad)} is on the skip list (--exclude-categories).")
+    skip = known_asins(a.master) if a.master and not a.include_known else set()
     sel = build_selection(a.categories, a.min_price, a.max_price, a.min_monthly_sold,
-                          a.min_fba, a.max_fba, a.max_monthly_sold)
+                          a.min_fba, a.max_fba, a.max_monthly_sold, brands=brands)
     per = 3 if a.buybox else 1
     sold = (f"{a.min_monthly_sold}-{a.max_monthly_sold}" if a.max_monthly_sold
             else f"{a.min_monthly_sold}+")
-    print(f"Searching Keepa: {', '.join(a.categories)}; ${a.min_price:.0f}-${a.max_price:.0f}; "
+    where = ", ".join(a.categories) or "all categories"
+    if brands:
+        where = (f"approved brands ({len(brands)})" if a.approved_brands
+                 else ", ".join(brands)) + ("" if not a.categories else f" in {where}")
+    print(f"Searching Keepa: {where}; ${a.min_price:.0f}-${a.max_price:.0f}; "
           f"{sold} sold/mo; {a.min_fba}-{a.max_fba} FBA sellers; no Amazon offer.")
+    if brands:
+        print(f"Brands: {', '.join(brands)}")
+    if skip:
+        print(f"Skipping {len(skip)} products already in {a.master}.")
     print(f"Up to {a.max_products} products, about {a.max_products * per + 10} tokens.")
     amazon = _amazon(a)
     if amazon is None and a.amazon:
         print("Note: 'Can You Sell?' won't be checked; the Amazon seller check isn't set up.")
     products, brands = find_brands(_client(), sel, a.max_products, s, buybox=a.buybox,
-                                   amazon=amazon)
+                                   amazon=amazon, skip_asins=skip, exclude_categories=exclude)
     if products.empty:
         print("No products matched. Try a wider price range, lower --min-monthly-sold, "
               "or more categories.")
         return 0
     criteria = pd.DataFrame(
-        [("categories", ", ".join(a.categories)), ("price", f"${a.min_price}-${a.max_price}"),
+        [("searched", where), ("price", f"${a.min_price}-${a.max_price}"),
          ("monthly sold", sold), ("FBA sellers", f"{a.min_fba}-{a.max_fba}"),
          ("target ROI for 'Max You Can Pay'", f"{s.min_roi:.0%}"),
          ("min profit for 'Max You Can Pay'", f"${s.min_profit:.2f}")],
@@ -170,7 +191,7 @@ def cmd_find(a) -> int:
     print(f"\nSaved: {out}")
     if a.master:
         from .master import add_to_master
-        label = (f"{', '.join(a.categories)}; ${a.min_price:.0f}-${a.max_price:.0f}; "
+        label = (f"{where}; ${a.min_price:.0f}-${a.max_price:.0f}; "
                  f"{sold} sold/mo; {a.min_fba}-{a.max_fba} FBA")
         n = add_to_master(a.master, out, label)
         print(f"Master: added {n['Brands']} new brands and {n['Products']} new products "
@@ -230,9 +251,19 @@ def main(argv: list[str] | None = None) -> int:
     _add_settings(sc)
 
     fd = sub.add_parser("find", help="Find brands worth contacting for wholesale")
-    fd.add_argument("--categories", nargs="+", default=["home", "garden", "sports", "tools", "pets"],
+    fd.add_argument("--categories", nargs="+", default=None,
                     help="home garden sports tools pets office toys automotive crafts health "
-                         "beauty grocery baby industrial (default: home garden sports tools pets)")
+                         "beauty grocery baby industrial (default: home garden sports tools pets; "
+                         "all categories when searching by brand)")
+    fd.add_argument("--brands", nargs="+", help="Only these brands' products")
+    fd.add_argument("--approved-brands", nargs="?", const="master_brand_leads.xlsx",
+                    metavar="MASTER",
+                    help="Only brands you're approved for: ones with a 'Yes' product in the "
+                         "master (default master_brand_leads.xlsx)")
+    fd.add_argument("--exclude-categories", nargs="*", default=["health", "beauty"],
+                    help="Never include these categories (default: health beauty)")
+    fd.add_argument("--include-known", action="store_true",
+                    help="Also look up products already in the master (costs more tokens)")
     fd.add_argument("--min-price", type=float, default=15)
     fd.add_argument("--max-price", type=float, default=75)
     fd.add_argument("--min-monthly-sold", type=int, default=100,

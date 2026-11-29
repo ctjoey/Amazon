@@ -56,3 +56,17 @@ def test_tracking_columns_follow_brand_and_keep_values(tmp_path):
     add_to_master(m, tmp_path / "b.xlsx", "second", "2026-12-01")
     b = pd.read_excel(m, sheet_name="Brands")
     assert list(b["Contacted"].fillna("")) == ["Yes", ""]
+
+
+def test_approved_brands_and_known_asins(tmp_path):
+    from sourcing.master import approved_brands, known_asins
+    m = tmp_path / "master.xlsx"
+    pd.DataFrame({
+        "Brand": ["Keurig", "Keurig", "Olay", "Generic", "3M", "YETI"],
+        "ASIN": ["B1", "B2", "B3", "B4", "B5", "B6"],
+        "Category": ["home", "home", "beauty", "home", "tools", "sports"],
+        "Approved": ["", "", "", "", "", "Yes"],
+        "Can You Sell?": ["Yes", "Yes", "Yes", "Yes", "No - approval required", ""],
+    }).to_excel(m, sheet_name="Products", index=False)
+    assert approved_brands(m, ("health", "beauty")) == ["Keurig", "YETI"]
+    assert known_asins(m) == {"B1", "B2", "B3", "B4", "B5", "B6"}

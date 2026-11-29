@@ -82,3 +82,11 @@ def test_cli_writes_workbook(tmp_path, capsys):
     sheets = pd.read_excel(out, sheet_name=None)
     assert {"Buy Plan", "All Matches", "Not on Amazon", "Settings"} <= set(sheets)
     assert "BUY PLAN" in capsys.readouterr().out
+
+
+def test_brand_selection_without_categories():
+    from sourcing.finder import build_selection
+    sel = build_selection([], 15, 75, 50, 2, 15, brands=["Keurig", " EcoSmart "])
+    assert "rootCategory" not in sel
+    assert sel["brand"] == ["keurig", "ecosmart"]
+    assert build_selection(["home"], 15, 75, 50, 2, 15)["rootCategory"] == ["1055398"]

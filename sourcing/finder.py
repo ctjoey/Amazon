@@ -22,7 +22,10 @@ SKIP_BRANDS = ("amazon", "generic", "unbranded", "unknown")
 
 def build_selection(categories: list[str], min_price: float, max_price: float,
                     min_monthly_sold: int, min_fba: int, max_fba: int,
-                    max_monthly_sold: int | None = None) -> dict:
+                    max_monthly_sold: int | None = None,
+                    brands: list[str] | None = None) -> dict:
+    """Keepa product finder query. With no categories, all categories are searched;
+    with brands, only those brands' products."""
     cats = []
     for c in categories:
         if c.isdigit():
@@ -33,7 +36,6 @@ def build_selection(categories: list[str], min_price: float, max_price: float,
             raise ValueError(f"Unknown category '{c}'. Use one of: {', '.join(CATEGORIES)} "
                              "or a numeric Keepa category id.")
     sel = {
-        "rootCategory": cats,
         "current_BUY_BOX_SHIPPING_gte": int(min_price * 100),
         "current_BUY_BOX_SHIPPING_lte": int(max_price * 100),
         "monthlySold_gte": int(min_monthly_sold),
@@ -44,6 +46,10 @@ def build_selection(categories: list[str], min_price: float, max_price: float,
         "singleVariation": True,
         "sort": [["monthlySold", "desc"]],
     }
+    if cats:
+        sel["rootCategory"] = cats
+    if brands:
+        sel["brand"] = [b.strip().lower() for b in brands if b.strip()]
     if max_monthly_sold:
         sel["monthlySold_lte"] = int(max_monthly_sold)
     return sel
@@ -78,27 +84,31 @@ def enrich(df: pd.DataFrame, s: Settings) -> pd.DataFrame:
 
 
 def find_brands(client: KeepaClient, selection: dict, max_products: int,
-                s: Settings, buybox: bool = False,
-                amazon=None) -> tuple[pd.DataFrame, pd.DataFrame]:
+                s: Settings, buybox: bool = False, amazon=None,
+                skip_asins: set[str] | frozenset = frozenset(),
+                exclude_categories: tuple[str, ...] = ()) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """skip_asins (e.g. ones already in the master) aren't looked up again, which saves
+    Keepa tokens. Products in exclude_categories are dropped."""
     asins: list[str] = []
     page = 0
     while len(asins) < max_products:
         got = client.finder(selection, per_page=min(100, max(50, max_products - len(asins))), page=page)
         if not got:
             break
-        asins.extend(a for a in got if a not in asins)
+        asins.extend(a for a in got if a not in asins and a not in skip_asins)
         page += 1
         if len(got) < 50:
             break
     asins = asins[:max_products]
-    client.log(f"Product finder returned {len(asins)} ASINs; fetching details...")
+    client.log(f"Product finder returned {len(asins)} new ASINs; fetching details...")
     if not asins:
         return pd.DataFrame(), pd.DataFrame()
 
     products = enrich(products_to_frame(client.products(asins, by="asin", buybox=buybox)), s)
     keep = (~products["amazon_sells"] & ~products["hazmat"].astype(bool)
             & products["brand"].fillna("").str.strip().ne("")
-            & ~products["brand"].fillna("").str.lower().str.contains("|".join(SKIP_BRANDS)))
+            & ~products["brand"].fillna("").str.lower().str.contains("|".join(SKIP_BRANDS))
+            & ~products["category"].astype(str).isin(exclude_categories))
     products = products[keep].sort_values("monthly_sales", ascending=False).reset_index(drop=True)
     if amazon is not None and not products.empty:
         client.log(f"Asking Amazon whether you can sell {len(products)} products...")

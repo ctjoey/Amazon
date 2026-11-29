@@ -32,6 +32,11 @@
   They were mostly health/grocery/beauty (63 Yes of 266), but a Keepa `find` in health, beauty,
   grocery ($15-75, 3-15 FBA, 500 products) on 2026-11-29 gave only 1 Yes of 370: most big
   brands there are gated. Searching by category alone gives about 1% Yes.
+- BEST WAY TO FIND SELLABLE PRODUCTS: `python -m sourcing find --approved-brands` searches
+  only brands that already have a "Yes" product in the master (all categories, skips
+  health/beauty and ASINs already in the master). First run 2026-11-29 ($12-100, 30+ sold/mo,
+  2-20 FBA): 129 new products, 71 Yes (55%). Re-run it as new Yes brands are added.
+  `--brands NAME ...` searches specific brands.
 
 ## Keep it to one of everything (owner's request, 2026-11-29)
 - ONE session for this project, ONE GitHub branch: `main`. Commit and push straight to `main`
@@ -52,8 +57,8 @@
   with "Date Added" and "Search" columns plus Approved / Restricted / Contacted (Yes/No,
   filled in by the owner; Products has Approved / Restricted). Brands/ASINs already in it
   are not re-added.
-- Current Drive copy: "Master Brand Leads", file ID `1UY2uQELD6chiwRso_kPLych6m7CjvS9XJEvM8kR6lUM`,
-  modifiedTime after last upload `2026-11-29T16:38:30.572Z`.
+- Current Drive copy: "Master Brand Leads", file ID `14jYHTzBIHkGo3LG49fO6sFAwXiA6RUM9oQjDFdza1N8`,
+  modifiedTime after last upload `2026-11-29T16:42:25.687Z`.
 - The Drive tool can't edit a sheet in place, so after every `find` or `check` run:
   1. BEFORE running `find`: look up the Drive master's modifiedTime (search_files). If it's
      newer than the time above, the owner edited it: download it (download_file_content,

@@ -113,6 +113,16 @@ Bring "Max You Can Pay" to the supplier. If their price list is above it, skip.
 Categories: home, garden, sports, tools, pets, office, toys, automotive, crafts,
 health, beauty, grocery, baby, industrial.
 Cost: about 1 token per product (3 with `--buybox`), plus a few for the search.
+Health and beauty are skipped by default (`--exclude-categories`). Products already in the
+master aren't looked up again (`--include-known` to look them up anyway).
+
+### More products from brands you're approved for
+```
+python -m sourcing find --approved-brands --min-monthly-sold 30 --min-fba 2 --max-fba 20 --max-price 100
+```
+Searches only brands that already have a "Yes" (you can sell it) product in the master,
+in every category. This finds far more sellable products than a category search.
+`--brands Keurig EcoSmart` searches brands you name.
 
 ## 3. Coming next (needs Amazon SP-API keys)
 - **Approval check**: fill in "Can You Sell?" for every product, so the brand list

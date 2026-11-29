@@ -56,6 +56,31 @@ def add_to_master(master: str | Path, new_file: str | Path, search: str,
     return counts
 
 
+NOT_REAL_BRANDS = {"", "(no brand)", "generic", "new", "unbranded", "unknown", "nan"}
+
+
+def known_asins(master: str | Path) -> set[str]:
+    """ASINs already in the master, so a new search doesn't pay to look them up again."""
+    master = Path(master)
+    if not master.exists():
+        return set()
+    p = pd.read_excel(master, sheet_name="Products")
+    return set(p["ASIN"].astype(str).str.strip()) if "ASIN" in p else set()
+
+
+def approved_brands(master: str | Path, exclude_categories: tuple[str, ...] = ()) -> list[str]:
+    """Brands with at least one product you can sell (Amazon said Yes, or the owner marked
+    Approved = Yes), not counting products in exclude_categories. Most-approved first."""
+    p = pd.read_excel(master, sheet_name="Products")
+    yes = p["Can You Sell?"].astype(str).str.startswith(YES) if "Can You Sell?" in p else False
+    if "Approved" in p:
+        yes = yes | p["Approved"].astype(str).str.strip().str.lower().eq("yes")
+    p = p[yes & ~p.get("Category", pd.Series("", index=p.index)).astype(str).isin(exclude_categories)]
+    brands = p["Brand"].astype(str).str.strip()
+    brands = brands[~brands.str.lower().isin(NOT_REAL_BRANDS)]
+    return list(brands.value_counts().index)
+
+
 def _blank(s: pd.Series) -> pd.Series:
     return s.isna() | s.astype(str).str.strip().eq("")
 

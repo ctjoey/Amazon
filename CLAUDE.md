@@ -22,6 +22,11 @@
   automatically when it's set up. `python -m sourcing check` checks master products that
   weren't checked yet and fills blank Approved/Restricted cells (never overwrites the owner's).
 - Hosts api.amazon.com and sellingpartnerapi-na.amazon.com are allowed in the environment.
+- STATUS (2026-11-29): not set up yet. Develop Apps showed "Access Required" (permission
+  "Services > Premium Services") while the account waits on FBA re-verification. Resume at
+  step 1 (Seller Central > Develop Apps > Developer Profile, Private Developer, Product
+  Listing role) when the owner says they're re-verified. If it's still blocked, check
+  they're on the Professional plan and logged in as the main account owner.
 
 ## Results go to Google Drive automatically
 - Every time you run a tool that saves an .xlsx (`find`, `score`), upload it to

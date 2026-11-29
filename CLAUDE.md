@@ -75,3 +75,15 @@
      old master (check canTrash first). Update the file ID above, and the modifiedTime as
      search_files shows it a few seconds after upload (conversion bumps it). Commit.
   4. Give the owner the new master link (it changes each time).
+
+## Website and branding (acehomeandoutdoors.com)
+- Owner: Paul Capozza, Fort Pierce, Florida. Business email info@acehomeandoutdoors.com, phone
+  860-460-6592 (both OK to show publicly). Started 2019, mostly offline, then online; was an
+  operations manager for a retail craft manufacturer. Domain and email are at GoDaddy.
+- Site: `website/` (static HTML, published by Netlify per `netlify.toml`; contact form uses
+  Netlify Forms). Logo, badge, colors, and the one-page PDF are described in `marketing/README.md`.
+- STATUS (2026-11-29): built, previews sent; not live yet. Next: owner creates a free Netlify
+  account (sign in with GitHub), imports this repo, then points the GoDaddy domain to Netlify.
+  Don't touch the GoDaddy MX/email records.
+- The GitHub repo is PUBLIC (master sheet and notes are visible to anyone). Suggested making
+  it private; Netlify works with private repos.

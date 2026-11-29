@@ -89,8 +89,11 @@
 - Owner: Paul Capozza, Fort Pierce, Florida. Business email info@acehomeandoutdoors.com, phone
   860-460-6592 (both OK to show publicly). Started 2019, mostly offline, then online; was an
   operations manager for a retail craft manufacturer. Domain and email are at GoDaddy.
-- Site: `website/` (static HTML, published by Netlify per `netlify.toml`; contact form uses
-  Netlify Forms). Logo files, colors, and the one-page PDF are described in `marketing/README.md`.
+- Site: `website/` (static HTML, published by Netlify per `netlify.toml`). The contact form posts
+  to FormSubmit (formsubmit.co -> info@acehomeandoutdoors.com, honeypot `_honey`, redirects to
+  thanks.html). Netlify Forms needs their AI agent to turn on in the new UI, so we don't use it.
+  FormSubmit sends an activation email on the first submission; the owner must click Activate.
+  Logo files, colors, and the one-page PDF are described in `marketing/README.md`.
   The logo is the owner's own design (house, leaf, "ACE", HOME AND OUTDOORS). Don't redesign it.
 - STATUS (2026-11-29): LIVE at https://acehomeandoutdoors.netlify.app (Netlify site
   "acehomeandoutdoors", team "ctjoey's team", publishes branch `main`; every push to main

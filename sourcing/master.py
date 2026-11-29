@@ -14,10 +14,14 @@ from pathlib import Path
 import pandas as pd
 from openpyxl.styles import Alignment, Font
 from openpyxl.utils import get_column_letter
+from openpyxl.worksheet.datavalidation import DataValidation
 
 from .report import _FMT, _HEADER_FILL, BRAND_COLS, FINDER_PRODUCT_COLS
 
 TABS = {"Brands": ("Brand", BRAND_COLS), "Products": ("ASIN", FINDER_PRODUCT_COLS)}
+# Columns the owner fills in (Yes/No dropdowns), placed right after the Brand column.
+TRACKING = {"Brands": ["Approved", "Restricted", "Contacted"],
+            "Products": ["Approved", "Restricted"]}
 
 
 def _key(s: pd.Series) -> pd.Series:
@@ -42,12 +46,29 @@ def add_to_master(master: str | Path, new_file: str | Path, search: str,
             n = n[~_key(n[key]).isin(set(_key(o[key])))]
         n = n[~_key(n[key]).duplicated()]
         cols = list(o.columns) + [c for c in n.columns if c not in o.columns]
-        out[tab] = pd.concat([o, n], ignore_index=True)[cols]
+        out[tab] = _with_tracking(pd.concat([o, n], ignore_index=True)[cols], tab)
         counts[tab] = len(n)
     for tab, df in old.items():  # keep any tabs the owner added
         out.setdefault(tab, df)
     _write(master, out)
     return counts
+
+
+def _with_tracking(df: pd.DataFrame, tab: str) -> pd.DataFrame:
+    """Add any missing tracking columns after Brand; leave existing ones where they are."""
+    pos = list(df.columns).index("Brand") + 1 if "Brand" in df.columns else len(df.columns)
+    for c in TRACKING[tab]:
+        if c not in df.columns:
+            df.insert(pos, c, "")
+        pos = list(df.columns).index(c) + 1
+    return df
+
+
+def add_tracking_columns(master: str | Path) -> None:
+    """Add the tracking columns to an existing master without adding any rows."""
+    tabs = pd.read_excel(master, sheet_name=None)
+    _write(Path(master), {k: _with_tracking(v, k) if k in TRACKING else v
+                          for k, v in tabs.items()})
 
 
 def _write(path: Path, tabs: dict[str, pd.DataFrame]) -> None:
@@ -70,4 +91,11 @@ def _write(path: Path, tabs: dict[str, pd.DataFrame]) -> None:
                 if fmt.get(h) in _FMT:
                     for row in range(2, ws.max_row + 1):
                         ws.cell(row=row, column=i).number_format = _FMT[fmt[h]]
+            for h in TRACKING[name]:
+                if h in df.columns:
+                    col = get_column_letter(list(df.columns).index(h) + 1)
+                    dv = DataValidation(type="list", formula1='"Yes,No"', allow_blank=True)
+                    dv.add(f"{col}2:{col}{max(ws.max_row, 1) + 2000}")
+                    ws.add_data_validation(dv)
+                    ws.column_dimensions[col].width = 12
             ws.auto_filter.ref = ws.dimensions

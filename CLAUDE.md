@@ -25,14 +25,17 @@
 
 ## Master Brand Leads sheet (everything in one place)
 - `python -m sourcing find` also adds its results to `master_brand_leads.xlsx` (repo root),
-  with "Date Added" and "Search" columns. Brands/ASINs already in it are not re-added.
-- Current Drive copy: "Master Brand Leads", file ID `1PqE_z_955He8il7NyrxHqz8Bp_xTfhzV3xj9MGCKUr0`,
-  last uploaded modifiedTime `2026-11-29T12:41:52.515Z`.
+  with "Date Added" and "Search" columns plus Approved / Restricted / Contacted (Yes/No,
+  filled in by the owner; Products has Approved / Restricted). Brands/ASINs already in it
+  are not re-added.
+- Current Drive copy: "Master Brand Leads", file ID `15aH3oF7NXUYfuXK_KxsKnyNapzvF8pSZi5mfp1asG9E`,
+  modifiedTime after last upload `2026-11-29T12:44:54.563Z`.
 - The Drive tool can't edit a sheet in place, so after every `find` run:
   1. BEFORE running `find`: look up the Drive master's modifiedTime (search_files). If it's
      newer than the time above, the owner edited it: download it (download_file_content,
      exportMimeType xlsx) over `master_brand_leads.xlsx` so their edits are kept.
   2. Run `find` as usual and upload its own dated sheet (see above).
   3. Upload `master_brand_leads.xlsx` to the folder as "Master Brand Leads", then trash the
-     old master (check canTrash first). Update the file ID and modifiedTime above, commit.
+     old master (check canTrash first). Update the file ID above, and the modifiedTime as
+     search_files shows it a few seconds after upload (conversion bumps it). Commit.
   4. Give the owner the new master link (it changes each time) as well as the new sheet.

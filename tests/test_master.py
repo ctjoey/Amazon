@@ -33,3 +33,26 @@ def test_master_adds_dates_and_skips_repeats(tmp_path):
     assert b.loc[0, "Notes"] == "approved"
     p = pd.read_excel(m, sheet_name="Products")
     assert list(p["ASIN"]) == ["B1", "B2", "B3"]
+
+
+def test_tracking_columns_follow_brand_and_keep_values(tmp_path):
+    m = tmp_path / "master.xlsx"
+    _finder_file(tmp_path / "a.xlsx", ["YETI"], ["B1"])
+    _finder_file(tmp_path / "b.xlsx", ["3M"], ["B2"])
+    add_to_master(m, tmp_path / "a.xlsx", "first", "2026-11-01")
+    b = pd.read_excel(m, sheet_name="Brands")
+    assert list(b.columns[:6]) == ["Date Added", "Search", "Brand", "Approved", "Restricted",
+                                   "Contacted"]
+    p = pd.read_excel(m, sheet_name="Products")
+    assert list(p.columns[:5]) == ["Date Added", "Search", "Brand", "Approved", "Restricted"]
+
+    b["Contacted"] = b["Contacted"].astype(object)
+    b.loc[0, "Contacted"] = "Yes"
+    tabs = pd.read_excel(m, sheet_name=None)
+    tabs["Brands"] = b
+    with pd.ExcelWriter(m) as w:
+        for k, v in tabs.items():
+            v.to_excel(w, sheet_name=k, index=False)
+    add_to_master(m, tmp_path / "b.xlsx", "second", "2026-12-01")
+    b = pd.read_excel(m, sheet_name="Brands")
+    assert list(b["Contacted"].fillna("")) == ["Yes", ""]

@@ -42,8 +42,17 @@
   repeat plain category searches; they cost tokens and find almost nothing sellable.
 - The master has an "Apply To Sell" tab (rebuilt every time the master is saved): brands
   to ask Amazon for approval, best first, with an Apply Link per brand. The owner fills
-  "Applied?" (Yes/No/Approved/Denied); it's kept. After they get approved, run `check`
+  "Applied?" (Yes/No/Approved/Denied/Needs invoice); it's kept. After they get approved, run `check`
   (or `check --recheck`) then `find --approved-brands`.
+- 2026-11-29: first 75 brand applications all rejected, needing an invoice (normal). The owner is
+  going through the whole Apply To Sell list in Drive and ADDED THEIR OWN minimum-order column.
+  Any column the owner adds to Apply To Sell or Buy First is now kept by brand when the tab
+  is rebuilt. ALWAYS download the Drive master before saving it (step 1 below), and don't
+  upload over it while they're still editing.
+- "Buy First" tab (rebuilt on every save): brands you can already sell, best first, with an
+  owner "Notes" column. Pending: on the next master upload, fill blank Notes from
+  `marketing/buy_first_notes.json` (Home Depot/Costco house brands = skip; uni-ball, Keurig,
+  Goodman = real wholesale leads; E-Z Ink Pro/CEEBOO = ask the brand).
 
 ## Keep it to one of everything (owner's request, 2026-11-29)
 - ONE session for this project, ONE GitHub branch: `main`. Commit and push straight to `main`

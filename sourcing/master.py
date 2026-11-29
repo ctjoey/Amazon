@@ -64,6 +64,17 @@ APPLY_COLS = [("Rank", "0"), ("Brand", None), ("Applied?", None),
               ("Best ASIN to Apply With", None), ("Its Sell Price", "$"),
               ("Its Max You Can Pay", "$"), ("Apply Link", None)]
 APPLY_URL = "https://sellercentral.amazon.com/product-search/search?q={}"
+BUY_TAB = "Buy First"
+BUY_COLS = [("Rank", "0"), ("Brand", None), ("Notes", None),
+            ("Products You Can Sell", "0"), ("Your Est. Sales/Mo", "0"),
+            ("Median Price", "$"), ("Median Max Pay %", "%"), ("Categories", None),
+            ("Best ASIN", None), ("Its Sell Price", "$"), ("Its Max You Can Pay", "$"),
+            ("Top Products", None), ("Amazon Link", None)]
+AMAZON_URL = "https://www.amazon.com/dp/{}"
+MIN_SELL_PRICE = 12.0
+# Columns the owner fills in on the generated tabs; kept (by brand) when a tab is rebuilt,
+# along with any column the owner adds (e.g. a minimum-order column).
+OWNER_COLS = {APPLY_TAB: ["Applied?"], BUY_TAB: ["Notes"]}
 CAP_SALES_PER_PRODUCT = 500  # one huge listing shouldn't decide the ranking
 MIN_MAX_PAY_PCT = 0.25       # skip products where you'd have to buy below 25% of price
 NOT_REAL_BRANDS = {"", "(no brand)", "generic", "new", "unbranded", "unknown", "nan"}
@@ -132,12 +143,72 @@ def apply_list(tabs: dict[str, pd.DataFrame]) -> pd.DataFrame:
     })
     out["Apply Link"] = out["Best ASIN to Apply With"].map(APPLY_URL.format)
     out = out.sort_values("Your Est. Sales/Mo", ascending=False).reset_index(drop=True)
-    old = tabs.get(APPLY_TAB)
-    applied = (dict(zip(_key(old["Brand"]), old["Applied?"]))
-               if old is not None and {"Brand", "Applied?"} <= set(old.columns) else {})
-    out["Applied?"] = _key(out["Brand"]).map(applied).where(lambda x: x.notna(), "")
     out["Rank"] = range(1, len(out) + 1)
-    return out[cols]
+    return _carry_owner_cols(out, tabs.get(APPLY_TAB), APPLY_TAB, cols)
+
+
+def buy_list(tabs: dict[str, pd.DataFrame]) -> pd.DataFrame:
+    """Brands you can already sell, best first: where to look for suppliers. Uses products
+    Amazon said Yes to (or the owner marked Approved), skips health and beauty, products under
+    $12 and ones where you'd have to buy below 25% of the price. Keeps the owner's columns."""
+    p = tabs.get("Products", pd.DataFrame())
+    cols = [c for c, _ in BUY_COLS]
+    need = {"Brand", "ASIN", "Can You Sell?", "Your Est. Sales/Mo", "Sell Price", "Max You Can Pay"}
+    if p.empty or not need <= set(p.columns):
+        return pd.DataFrame(columns=cols)
+    yes = p["Can You Sell?"].astype(str).str.startswith(YES)
+    if "Approved" in p:
+        yes = yes | p["Approved"].astype(str).str.strip().str.lower().eq("yes")
+    brand = p["Brand"].astype(str).str.strip()
+    cat = p["Category"].astype(str) if "Category" in p else pd.Series("", index=p.index)
+    price = pd.to_numeric(p["Sell Price"], errors="coerce")
+    pay = pd.to_numeric(p["Max You Can Pay"], errors="coerce")
+    keep = (yes & ~cat.isin(SKIP_CATEGORIES) & ~brand.str.lower().isin(NOT_REAL_BRANDS)
+            & (price >= MIN_SELL_PRICE) & (pay / price >= MIN_MAX_PAY_PCT))
+    d = p[keep].assign(_brand=brand[keep], _price=price[keep], _pay=pay[keep],
+                       _sales=pd.to_numeric(p.loc[keep, "Your Est. Sales/Mo"], errors="coerce")
+                       .fillna(0).clip(upper=CAP_SALES_PER_PRODUCT), _cat=cat[keep])
+    if d.empty:
+        return pd.DataFrame(columns=cols)
+    d = d.sort_values("_sales", ascending=False)
+    g = d.groupby(_key(d["_brand"]), sort=False)
+    best = g.head(1).set_index(_key(g.head(1)["_brand"]))
+    out = pd.DataFrame({
+        "Brand": best["_brand"],
+        "Products You Can Sell": g.size(),
+        "Your Est. Sales/Mo": g["_sales"].sum(),
+        "Median Price": g["_price"].median(),
+        "Median Max Pay %": (g["_pay"].median() / g["_price"].median()),
+        "Categories": g["_cat"].agg(lambda c: ", ".join(sorted(set(c)))),
+        "Best ASIN": best["ASIN"].astype(str).str.strip(),
+        "Its Sell Price": best["_price"],
+        "Its Max You Can Pay": best["_pay"],
+        "Top Products": g.apply(lambda x: " | ".join(
+            f"{a} ${pr:.2f} (pay <= ${pa:.2f})" for a, pr, pa in
+            zip(x["ASIN"].astype(str).head(5), x["_price"].head(5), x["_pay"].head(5))),
+            include_groups=False),
+    })
+    out["Amazon Link"] = out["Best ASIN"].map(AMAZON_URL.format)
+    out = out.sort_values("Your Est. Sales/Mo", ascending=False).reset_index(drop=True)
+    out["Rank"] = range(1, len(out) + 1)
+    return _carry_owner_cols(out, tabs.get(BUY_TAB), BUY_TAB, cols)
+
+
+def _carry_owner_cols(out: pd.DataFrame, old: pd.DataFrame | None, tab: str,
+                      cols: list[str]) -> pd.DataFrame:
+    """Copy what the owner typed on the old tab onto the rebuilt one, matched by brand:
+    the tab's owner columns plus any column the owner added. Added columns go right after
+    the owner columns. Brands that dropped off the list are dropped."""
+    owner = OWNER_COLS[tab]
+    extra = ([c for c in old.columns if c not in cols and not str(c).startswith("Unnamed")]
+             if old is not None and "Brand" in old.columns else [])
+    for c in owner + extra:
+        vals = ({} if old is None or c not in old.columns or "Brand" not in old.columns else
+                dict(zip(_key(old["Brand"]), old[c])))
+        out[c] = _key(out["Brand"]).map(vals)
+        out[c] = out[c].astype(object).where(out[c].notna(), "")
+    at = cols.index(owner[-1]) + 1
+    return out[cols[:at] + extra + cols[at:]]
 
 
 def approved_brands_from(p: pd.DataFrame) -> list[str]:
@@ -215,13 +286,18 @@ def add_tracking_columns(master: str | Path) -> None:
 
 def _write(path: Path, tabs: dict[str, pd.DataFrame]) -> None:
     if "Products" in tabs:
-        tabs = {k: v for k, v in tabs.items() if k != APPLY_TAB}
-        tabs[APPLY_TAB] = apply_list({**tabs, APPLY_TAB: _old_apply(path)})
+        old = {t: tabs.get(t, _old_tab(path, t)) for t in (BUY_TAB, APPLY_TAB)}
+        tabs = {k: v for k, v in tabs.items() if k not in old}
+        tabs[BUY_TAB] = buy_list({**tabs, BUY_TAB: old[BUY_TAB]})
+        tabs[APPLY_TAB] = apply_list({**tabs, APPLY_TAB: old[APPLY_TAB]})
     with pd.ExcelWriter(path, engine="openpyxl") as w:
         for name, df in tabs.items():
             df.to_excel(w, sheet_name=name, index=False)
             if name == APPLY_TAB:
-                _format_apply(w.sheets[name], df)
+                _format_list(w.sheets[name], df, APPLY_COLS,
+                             {"Applied?": '"Yes,No,Approved,Denied,Needs invoice"'})
+            if name == BUY_TAB:
+                _format_list(w.sheets[name], df, BUY_COLS, {})
             if name not in TABS:
                 continue
             fmt = {h: f for _, h, f in TABS[name][1]}
@@ -248,15 +324,15 @@ def _write(path: Path, tabs: dict[str, pd.DataFrame]) -> None:
             ws.auto_filter.ref = ws.dimensions
 
 
-def _old_apply(path: Path) -> pd.DataFrame | None:
+def _old_tab(path: Path, tab: str) -> pd.DataFrame | None:
     try:
-        return pd.read_excel(path, sheet_name=APPLY_TAB)
+        return pd.read_excel(path, sheet_name=tab)
     except (FileNotFoundError, ValueError):
         return None
 
 
-def _format_apply(ws, df: pd.DataFrame) -> None:
-    fmt = dict(APPLY_COLS)
+def _format_list(ws, df: pd.DataFrame, colfmt, dropdowns: dict[str, str]) -> None:
+    fmt = dict(colfmt)
     ws.freeze_panes = "C2"
     for i, h in enumerate(df.columns, start=1):
         cell = ws.cell(row=1, column=i)
@@ -264,13 +340,14 @@ def _format_apply(ws, df: pd.DataFrame) -> None:
         cell.fill = _HEADER_FILL
         cell.alignment = Alignment(wrap_text=True, vertical="center")
         col = get_column_letter(i)
-        ws.column_dimensions[col].width = {"Brand": 26, "Apply Link": 60, "Categories": 18,
-                                           "Rank": 6}.get(h, 13)
+        ws.column_dimensions[col].width = {"Brand": 26, "Apply Link": 60, "Amazon Link": 36,
+                                           "Categories": 18, "Rank": 6, "Notes": 30,
+                                           "Top Products": 60}.get(h, 13)
         if fmt.get(h) in _FMT:
             for row in range(2, ws.max_row + 1):
                 ws.cell(row=row, column=i).number_format = _FMT[fmt[h]]
-        if h == "Applied?":
-            dv = DataValidation(type="list", formula1='"Yes,No,Approved,Denied"', allow_blank=True)
+        if h in dropdowns:
+            dv = DataValidation(type="list", formula1=dropdowns[h], allow_blank=True)
             dv.add(f"{col}2:{col}{ws.max_row + 500}")
             ws.add_data_validation(dv)
     ws.auto_filter.ref = ws.dimensions

@@ -93,6 +93,10 @@
   to FormSubmit (formsubmit.co -> info@acehomeandoutdoors.com, honeypot `_honey`, redirects to
   thanks.html). Netlify Forms needs their AI agent to turn on in the new UI, so we don't use it.
   FormSubmit sends an activation email on the first submission; the owner must click Activate.
+  ISSUE (2026-11-29): activation email never arrived (not in inbox/junk/M365 quarantine).
+  Owner will retry tonight on a laptop after adding formsubmit.co as a safe sender. If it
+  still fails, switch to Formspree (owner signs up with info@, sends the form ID; action
+  becomes https://formspree.io/f/<id>). Owner wants form email on Microsoft (info@), NOT Gmail.
   Logo files, colors, and the one-page PDF are described in `marketing/README.md`.
   The logo is the owner's own design (house, leaf, "ACE", HOME AND OUTDOORS). Don't redesign it.
 - STATUS (2026-11-29): LIVE at https://acehomeandoutdoors.netlify.app (Netlify site

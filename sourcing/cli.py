@@ -12,6 +12,10 @@
       offer: the brands worth asking for a wholesale account. Results are also added
       to master_brand_leads.xlsx (with a Date Added column) unless you pass --no-master.
 
+  python -m sourcing sellers
+      Find more products from the storefronts of sellers who sell the same products you're
+      approved for. Results go into the master (Products, Brands and a Sellers tab).
+
   python -m sourcing amazon
       Check that the Amazon seller connection works (needs the SPAPI_* settings).
 
@@ -199,6 +203,59 @@ def cmd_find(a) -> int:
     return 0
 
 
+def cmd_sellers(a) -> int:
+    from .finder import brand_table, lookup_products
+    from .master import add_to_master, known_asins
+    from .sellers import find_from_sellers, is_import_brand, seed_asins
+    s = _settings(a)
+    exclude = tuple(a.exclude_categories or ())
+    seeds = seed_asins(a.master, exclude, per_brand=a.per_brand)[:a.max_seeds]
+    if not seeds:
+        raise ValueError(f"No approved products in {a.master} to start from.")
+    per = 3 if a.buybox else 1
+    print(f"Starting from {len(seeds)} products you're approved for. Up to {a.sellers} sellers, "
+          f"{a.max_products} products: about {len(seeds) * 3 + a.sellers * 10 + a.max_products * per} tokens.")
+    client = _client()
+    sellers, asins = find_from_sellers(client, seeds, a.sellers, a.max_products,
+                                       known_asins(a.master))
+    if sellers.empty:
+        print("No FBA sellers found on those products.")
+        return 0
+    print(f"Looking up {len(asins)} products those sellers carry...")
+    amazon = _amazon(a)
+    products = lookup_products(client, asins, s, buybox=a.buybox, amazon=amazon,
+                               exclude_categories=exclude, min_price=a.min_price,
+                               max_price=a.max_price, min_monthly_sold=a.min_monthly_sold,
+                               drop=lambda df: df["brand"].map(is_import_brand))
+    brands = brand_table(products)
+    label = f"Seller storefronts ({len(sellers)} sellers)"
+    criteria = pd.DataFrame(
+        [("searched", label), ("price", f"${a.min_price:.0f}-${a.max_price:.0f}"),
+         ("monthly sold", f"{a.min_monthly_sold}+"), ("skipped categories", ", ".join(exclude))],
+        columns=["criteria", "value"])
+    out = Path(a.out)
+    write_finder_workbook(out, brands, products, criteria)
+    with pd.ExcelWriter(out, engine="openpyxl", mode="a") as w:
+        sellers.to_excel(w, sheet_name="Sellers", index=False)
+    print(f"\nSellers (most of your products first):")
+    for _, r in sellers.iterrows():
+        print(f"  {str(r['Seller Name'])[:28]:<29} on {r['Your Products They Sell']} of yours, "
+              f"{r['Storefront Size']} products, {r['Store Type']}. "
+              f"Brands: {str(r['Top Brands'])[:60]}")
+    if not products.empty:
+        yes = products["can_you_sell"].eq("Yes")
+        print(f"\n{len(products)} products from {len(brands)} brands; you can sell {int(yes.sum())}.")
+        for _, r in products[yes].head(15).iterrows():
+            print(f"  {r['asin']}  {str(r['brand'])[:22]:<23} ${r['sell_price']:.2f}  "
+                  f"pay <= ${r['max_unit_cost']:.2f}  ~{r['monthly_sales']:.0f}/mo  {str(r['title'])[:50]}")
+    print(f"\nSaved: {out}")
+    if a.add_master:
+        n = add_to_master(a.master, out, label)
+        print(f"Master: added {n['Brands']} new brands, {n['Products']} new products and "
+              f"{n.get('Sellers', 0)} new sellers to {a.master}")
+    return 0
+
+
 def cmd_amazon(a) -> int:
     from .amazon_api import AmazonClient
     client = AmazonClient()
@@ -286,6 +343,26 @@ def main(argv: list[str] | None = None) -> int:
                     help="Don't add results to the master workbook")
     _add_settings(fd)
 
+    sl = sub.add_parser("sellers", help="Find products from other sellers' storefronts")
+    sl.add_argument("--master", default="master_brand_leads.xlsx",
+                    help="Master workbook to start from and add results to")
+    sl.add_argument("--no-master", dest="add_master", action="store_false",
+                    help="Don't add results to the master (still reads it)")
+    sl.add_argument("--sellers", type=int, default=15, help="How many sellers to look at")
+    sl.add_argument("--max-seeds", type=int, default=80,
+                    help="Most approved products to start from (3 tokens each)")
+    sl.add_argument("--per-brand", type=int, default=3,
+                    help="Most starting products per brand")
+    sl.add_argument("--max-products", type=int, default=300)
+    sl.add_argument("--min-price", type=float, default=12)
+    sl.add_argument("--max-price", type=float, default=100)
+    sl.add_argument("--min-monthly-sold", type=int, default=30)
+    sl.add_argument("--exclude-categories", nargs="*", default=["health", "beauty"])
+    sl.add_argument("--buybox", action="store_true")
+    sl.add_argument("--no-amazon-check", dest="amazon", action="store_false")
+    sl.add_argument("--out", default="brand_leads_sellers.xlsx")
+    _add_settings(sl)
+
     am = sub.add_parser("amazon", help="Check that the Amazon seller connection works")
     am.add_argument("--asin", help="ASIN to test (default: one from the brand leads)")
 
@@ -303,7 +380,8 @@ def main(argv: list[str] | None = None) -> int:
     a = p.parse_args(argv)
     try:
         return {"tokens": cmd_tokens, "score": cmd_score, "find": cmd_find,
-                "master": cmd_master, "amazon": cmd_amazon, "check": cmd_check}[a.cmd](a)
+                "master": cmd_master, "amazon": cmd_amazon, "check": cmd_check,
+                "sellers": cmd_sellers}[a.cmd](a)
     except Exception as e:  # show a plain message instead of a traceback for expected errors
         from .amazon_api import AmazonError
         from .keepa_api import KeepaError

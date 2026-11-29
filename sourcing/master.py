@@ -49,6 +49,9 @@ def add_to_master(master: str | Path, new_file: str | Path, search: str,
         cols = list(o.columns) + [c for c in n.columns if c not in o.columns]
         out[tab] = _with_tracking(pd.concat([o, n], ignore_index=True)[cols], tab)
         counts[tab] = len(n)
+    if "Sellers" in new:  # seller storefront search results
+        out["Sellers"], counts["Sellers"] = _merge_sellers(old.get("Sellers"), new["Sellers"],
+                                                           added_on)
     for tab, df in old.items():  # keep any tabs the owner added
         out.setdefault(tab, df)
     _fill_from_amazon(out)
@@ -78,6 +81,24 @@ OWNER_COLS = {APPLY_TAB: ["Applied?"], BUY_TAB: ["Notes"]}
 CAP_SALES_PER_PRODUCT = 500  # one huge listing shouldn't decide the ranking
 MIN_MAX_PAY_PCT = 0.25       # skip products where you'd have to buy below 25% of price
 NOT_REAL_BRANDS = {"", "(no brand)", "generic", "new", "unbranded", "unknown", "nan"}
+
+
+SELLER_COLS = ["Seller ID", "Seller Name", "Business Name", "Your Products They Sell",
+               "Storefront Size", "Store Type", "Rating %", "Ratings", "Top Brands", "Storefront Link",
+               "Date Added", "Notes"]
+
+
+def _merge_sellers(old: pd.DataFrame | None, new: pd.DataFrame, added_on: str):
+    """Add sellers not already on the Sellers tab; existing rows and notes stay as they are."""
+    old = old if old is not None else pd.DataFrame(columns=SELLER_COLS)
+    new = new.copy()
+    new["Date Added"] = added_on
+    if "Notes" not in new:
+        new["Notes"] = ""
+    if "Seller ID" in old.columns:
+        new = new[~_key(new["Seller ID"]).isin(set(_key(old["Seller ID"])))]
+    cols = list(old.columns) + [c for c in SELLER_COLS if c not in old.columns]
+    return pd.concat([old, new], ignore_index=True).reindex(columns=cols), len(new)
 
 
 def known_asins(master: str | Path) -> set[str]:

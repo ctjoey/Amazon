@@ -43,6 +43,15 @@
   health/beauty and ASINs already in the master). First run 2026-11-29 ($12-100, 30+ sold/mo,
   2-20 FBA): 129 new products, 71 Yes (55%). Re-run it as new Yes brands are added.
   `--brands NAME ...` searches specific brands.
+- `python -m sourcing sellers` (2026-11-29): finds FBA buy-box sellers on approved products,
+  pulls multi-brand sellers' storefronts and checks those products. Run 1 & 2 (--no-master,
+  owner was editing the Drive master) saved in the scratchpad as brand_leads_sellers.xlsx and
+  brand_leads_sellers2.xlsx; NOT yet in the master (add with `master --add FILE --search ...`
+  after downloading the owner's Drive version). Findings: E-Z Ink Pro and CEEBOO are only sold
+  by their own seller accounts; uni-ball ZENTO sellers are Japanese importers. Real wholesale
+  resellers found: National Hardware Supply (Cashel, Taylor, Martini, Imperial), USA HVAC Supply
+  (Climatek, Amrad, Genteq, Jard, GE), Root Supply (Denso, Prothane, Spicer, Dexter Axle), Wizard
+  Coin Supply (BCW, Whitman, Capital Plastics, Guardhouse). Next: `find --brands` on those.
 - Category search pets, grocery, toys ($12-100, 30+ sold/mo, 2-20 FBA, 600 products) on
   2026-11-29: 0 Yes of 468 (toys mostly "not eligible", likely holiday toy rules). Don't
   repeat plain category searches; they cost tokens and find almost nothing sellable.

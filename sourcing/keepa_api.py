@@ -5,6 +5,7 @@ The key is read from the KEEPA_API_KEY environment variable and never printed.
 Token costs (Keepa bills in tokens, refilled every minute based on your plan):
   product lookup     1 token per product, +2 per product with buy box data
   product finder     a few tokens per page of results
+  seller storefront  about 10 tokens per seller
 The client waits for tokens to refill instead of failing.
 """
 
@@ -108,6 +109,14 @@ class KeepaClient:
             self.log(f"Keepa: looked up {min(start + 100, len(items))}/{len(items)} "
                      f"({self.tokens_left} tokens left)")
         return out
+
+    def seller(self, seller_id: str, storefront: bool = True) -> dict[str, Any]:
+        """One seller's profile; with storefront, also the ASINs they list (about 10 tokens)."""
+        params = {"domain": self.domain, "seller": seller_id}
+        if storefront:
+            params["storefront"] = 1
+        data = self._get("seller", params)
+        return (data.get("sellers") or {}).get(seller_id) or {}
 
     def finder(self, selection: dict[str, Any], per_page: int = 100, page: int = 0) -> list[str]:
         sel = {**selection, "perPage": max(50, per_page), "page": page}

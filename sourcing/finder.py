@@ -101,19 +101,39 @@ def find_brands(client: KeepaClient, selection: dict, max_products: int,
             break
     asins = asins[:max_products]
     client.log(f"Product finder returned {len(asins)} new ASINs; fetching details...")
-    if not asins:
-        return pd.DataFrame(), pd.DataFrame()
+    products = lookup_products(client, asins, s, buybox=buybox, amazon=amazon,
+                               exclude_categories=exclude_categories)
+    return products, brand_table(products)
 
+
+def lookup_products(client: KeepaClient, asins: list[str], s: Settings, buybox: bool = False,
+                    amazon=None, exclude_categories: tuple[str, ...] = (),
+                    min_price: float | None = None, max_price: float | None = None,
+                    min_monthly_sold: float | None = None, drop=None) -> pd.DataFrame:
+    """Look up ASINs on Keepa, drop ones you shouldn't buy (Amazon sells it, hazmat, generic
+    brand, skipped category, outside the price/sales limits) and ask Amazon about the rest."""
+    if not asins:
+        return pd.DataFrame()
     products = enrich(products_to_frame(client.products(asins, by="asin", buybox=buybox)), s)
+    if products.empty:
+        return products
     keep = (~products["amazon_sells"] & ~products["hazmat"].astype(bool)
             & products["brand"].fillna("").str.strip().ne("")
             & ~products["brand"].fillna("").str.lower().str.contains("|".join(SKIP_BRANDS))
             & ~products["category"].astype(str).isin(exclude_categories))
+    if min_price is not None:
+        keep &= products["sell_price"] >= min_price
+    if max_price is not None:
+        keep &= products["sell_price"] <= max_price
+    if min_monthly_sold is not None:
+        keep &= products["monthly_sales"].fillna(0) >= min_monthly_sold
+    if drop is not None:  # extra rule from the caller: True = leave the product out
+        keep &= ~drop(products).astype(bool)
     products = products[keep].sort_values("monthly_sales", ascending=False).reset_index(drop=True)
     if amazon is not None and not products.empty:
         client.log(f"Asking Amazon whether you can sell {len(products)} products...")
         products["can_you_sell"] = products["asin"].map(amazon.check_many(products["asin"]))
-    return products, brand_table(products)
+    return products
 
 
 def brand_table(products: pd.DataFrame) -> pd.DataFrame:

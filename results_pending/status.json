@@ -257,5 +257,68 @@
     "you_can_sell": 1,
     "in_master": false,
     "label": "Section: Pets > Reptiles & Amphibians; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "pets/horses": {
+    "searched": "2026-11-30",
+    "products": 21,
+    "you_can_sell": 0,
+    "in_master": false,
+    "label": "Section: Pets > Horses; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "auto/tools": {
+    "searched": "2026-11-30",
+    "products": 90,
+    "you_can_sell": 1,
+    "in_master": false,
+    "label": "Section: Automotive > Tools & Equipment; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "auto/rv": {
+    "searched": "2026-11-30",
+    "products": 26,
+    "you_can_sell": 1,
+    "in_master": false,
+    "label": "Section: Automotive > RV Parts & Accessories; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "auto/car-care": {
+    "searched": "2026-11-30",
+    "products": 76,
+    "you_can_sell": 0,
+    "in_master": false,
+    "label": "Section: Automotive > Car Care; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "auto/parts": {
+    "searched": "2026-11-30",
+    "products": 90,
+    "you_can_sell": 0,
+    "in_master": false,
+    "label": "Section: Automotive > Replacement Parts; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "auto/lights": {
+    "searched": "2026-11-30",
+    "products": 81,
+    "you_can_sell": 2,
+    "in_master": false,
+    "label": "Section: Automotive > Lights & Bulbs; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "auto/interior": {
+    "searched": "2026-11-30",
+    "products": 105,
+    "you_can_sell": 1,
+    "in_master": false,
+    "label": "Section: Automotive > Interior Accessories; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "auto/exterior": {
+    "searched": "2026-11-30",
+    "products": 46,
+    "you_can_sell": 0,
+    "in_master": false,
+    "label": "Section: Automotive > Exterior Accessories; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "auto/motorcycle": {
+    "searched": "2026-11-30",
+    "products": 52,
+    "you_can_sell": 1,
+    "in_master": false,
+    "label": "Section: Automotive > Motorcycle & Powersports; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   }
 }

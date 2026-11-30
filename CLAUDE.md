@@ -32,6 +32,8 @@
   store, e.g. DEKOPRO "DEKO - US", pass; new brands are checked when brand-check runs again); if the top buy-box seller wins >=50% and
   its address is CN/HK, the brand is flagged in owner_data/brand_origin.json and dropped from
   Buy First, Apply To Sell and future searches (kept in Products as a record).
+- ROYALMARK DISTRIBUTOR is a scam (owner, 2026-11-30): never suggest it. Keurig descaler
+  (B085112R85) has no trusted supplier yet.
 - NO health or beauty products (owner's rule, 2026-11-29). Don't search the `health` or
   `beauty` categories, and leave those products out of suggestions.
 - Tools live in `sourcing/` (see README.md; `python -m sourcing --help`). Keepa key is in the `KEEPA_API_KEY`

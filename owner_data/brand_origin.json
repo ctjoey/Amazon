@@ -9,6 +9,16 @@
   "top_seller": "A1SFQ89MZ4437S",
   "won_pct": 15.103395
  },
+ "1a auto": {
+  "amazon_only": false,
+  "asin": "B07CJZ71NK",
+  "brand": "1A Auto",
+  "country": "US",
+  "seller_name": "Texan Supply Co",
+  "sellers": 5,
+  "top_seller": "A1945WG8I2XD7G",
+  "won_pct": 30.805555
+ },
  "321 strong": {
   "amazon_only": false,
   "asin": "B07B9HBZ1Z",
@@ -58,6 +68,16 @@
   "sellers": 1,
   "top_seller": "A31B1NF333K7B",
   "won_pct": 100.0
+ },
+ "aaleds": {
+  "amazon_only": true,
+  "asin": "B0CXDS21D4",
+  "brand": "Aaleds",
+  "country": "CN",
+  "seller_name": "HongDirect",
+  "sellers": 2,
+  "top_seller": "A3BW39NVQPOUGZ",
+  "won_pct": 99.954475
  },
  "abatron": {
   "amazon_only": false,
@@ -119,6 +139,16 @@
   "top_seller": "A3LB6ICNW76NV5",
   "won_pct": 94.5571
  },
+ "acrimet": {
+  "amazon_only": false,
+  "asin": "B013IC2LZS",
+  "brand": "Acrimet",
+  "country": "US",
+  "seller_name": "Easy 2 Buy Distributors LLC",
+  "sellers": 1,
+  "top_seller": "A1O1G0N5UQ8SIQ",
+  "won_pct": 100.0
+ },
  "adoccur": {
   "amazon_only": false,
   "asin": "B0F1CJ93JJ",
@@ -169,6 +199,16 @@
   "top_seller": "A56JNA3OO0WLB",
   "won_pct": 81.450615
  },
+ "agrilabs": {
+  "amazon_only": false,
+  "asin": "B011ONQVJ0",
+  "brand": "Agrilabs",
+  "country": "US",
+  "seller_name": "J & M COLLECTIBLES",
+  "sellers": 11,
+  "top_seller": "A1GD4LR25P9QFR",
+  "won_pct": 37.810184
+ },
  "agym": {
   "amazon_only": true,
   "asin": "B0B5SQMMJK",
@@ -178,6 +218,16 @@
   "sellers": 1,
   "top_seller": "ASJA85X62CYU",
   "won_pct": 100.0
+ },
+ "aidalux": {
+  "amazon_only": false,
+  "asin": "B0G6T54TFM",
+  "brand": "Aidalux",
+  "country": "IT",
+  "seller_name": "AidaLux",
+  "sellers": 3,
+  "top_seller": "A1PQ463W88KRZW",
+  "won_pct": 66.892746
  },
  "aidea": {
   "amazon_only": true,
@@ -209,6 +259,16 @@
   "top_seller": "A1HCQ78FWIR1OM",
   "won_pct": 98.80633
  },
+ "airman": {
+  "amazon_only": false,
+  "asin": "B0857JDR92",
+  "brand": "AIRMAN",
+  "country": "US",
+  "seller_name": "Airman USA",
+  "sellers": 2,
+  "top_seller": "A3GTSJWTXGEZ3L",
+  "won_pct": 75.93442
+ },
  "airorale": {
   "amazon_only": true,
   "asin": "B0HJQZKX64",
@@ -229,6 +289,26 @@
   "top_seller": "A13KLUVWSBHFPP",
   "won_pct": 100.0
  },
+ "ak interactive": {
+  "amazon_only": false,
+  "asin": "B09LQYP1D3",
+  "brand": "AK Interactive",
+  "country": "US",
+  "seller_name": "Hobbysales",
+  "sellers": 9,
+  "top_seller": "A225MESHDYM0J8",
+  "won_pct": 34.46682
+ },
+ "aleene's": {
+  "amazon_only": false,
+  "asin": "B001145342",
+  "brand": "Aleene's",
+  "country": "US",
+  "seller_name": "GrandProducts",
+  "sellers": 9,
+  "top_seller": "A3JR4J7J8ISE8A",
+  "won_pct": 27.074846
+ },
  "aleias best. taste. ever.": {
   "amazon_only": false,
   "asin": "B00E0MWG60",
@@ -248,6 +328,16 @@
   "sellers": 2,
   "top_seller": "A3MXIWOQYE5EA5",
   "won_pct": 59.051697
+ },
+ "alg defense": {
+  "amazon_only": false,
+  "asin": "B01IFIKE5E",
+  "brand": "ALG Defense",
+  "country": "US",
+  "seller_name": "Got2BGLobal",
+  "sellers": 29,
+  "top_seller": "A3N9H4YORUMCM7",
+  "won_pct": 29.810184
  },
  "alien": {
   "amazon_only": false,
@@ -298,6 +388,16 @@
   "sellers": 5,
   "top_seller": "A3GG04H8D34CC9",
   "won_pct": 65.72994
+ },
+ "alllvocles": {
+  "amazon_only": true,
+  "asin": "B09SYWWRVB",
+  "brand": "Alllvocles",
+  "country": "CN",
+  "seller_name": "Alllvocles-LC",
+  "sellers": 2,
+  "top_seller": "A3ARWCB88GE9RL",
+  "won_pct": 84.921295
  },
  "allwork": {
   "amazon_only": false,
@@ -379,6 +479,16 @@
   "top_seller": "A2OYUXK2JRVB8E",
   "won_pct": 51.0571
  },
+ "andis": {
+  "amazon_only": false,
+  "asin": "B004UTDHP2",
+  "brand": "Andis",
+  "country": "US",
+  "seller_name": "CYBERSELLER LLC",
+  "sellers": 11,
+  "top_seller": "A1OPWZSHR5IDAJ",
+  "won_pct": 24.240742
+ },
  "angels' eyes": {
   "amazon_only": false,
   "asin": "B0CXRQD7XM",
@@ -399,6 +509,16 @@
   "top_seller": "A10PU8D00KZAIV",
   "won_pct": 87.23688
  },
+ "animed": {
+  "amazon_only": false,
+  "asin": "B004PYG52Y",
+  "brand": "ANIMED",
+  "country": "US",
+  "seller_name": "AniMed Products",
+  "sellers": 15,
+  "top_seller": "A177H1Z9Z540Z6",
+  "won_pct": 44.921295
+ },
  "ankink": {
   "amazon_only": true,
   "asin": "B08ZJ13N9S",
@@ -408,6 +528,16 @@
   "sellers": 1,
   "top_seller": "A1IOSXBNR14DDA",
   "won_pct": 100.0
+ },
+ "annie": {
+  "amazon_only": false,
+  "asin": "B07V3SXQFM",
+  "brand": "Annie",
+  "country": "US",
+  "seller_name": "Shop Notions",
+  "sellers": 7,
+  "top_seller": "A24SXDR1WDCSLK",
+  "won_pct": 47.795525
  },
  "anofty": {
   "amazon_only": true,
@@ -469,6 +599,16 @@
   "top_seller": "A1OX8627F2VCIN",
   "won_pct": 100.0
  },
+ "aqua mix": {
+  "amazon_only": false,
+  "asin": "B000UOJGME",
+  "brand": "Aqua Mix",
+  "country": "US",
+  "seller_name": "Simple Supplies Store",
+  "sellers": 12,
+  "top_seller": "AEXR3A9614XY4",
+  "won_pct": 23.382715
+ },
  "aquamira": {
   "amazon_only": false,
   "asin": "B0078SA5SE",
@@ -478,6 +618,16 @@
   "sellers": 5,
   "top_seller": "A29KVB8OWOKO6K",
   "won_pct": 36.86111
+ },
+ "arb": {
+  "amazon_only": false,
+  "asin": "B075CR4J3W",
+  "brand": "ARB",
+  "country": "US",
+  "seller_name": "Addiction4WD",
+  "sellers": 2,
+  "top_seller": "ASH3J3QJ61MH",
+  "won_pct": 98.18056
  },
  "arches": {
   "amazon_only": false,
@@ -499,6 +649,16 @@
   "top_seller": "AUEJ0SMSO197F",
   "won_pct": 98.050156
  },
+ "arisaka": {
+  "amazon_only": false,
+  "asin": "B00W8AXZ98",
+  "brand": "Arisaka",
+  "country": "US",
+  "seller_name": "BetterBrandsLLC",
+  "sellers": 9,
+  "top_seller": "A2YC85FOABXGU4",
+  "won_pct": 54.45139
+ },
  "arka": {
   "amazon_only": false,
   "asin": "B073PWWQGL",
@@ -509,6 +669,16 @@
   "top_seller": "A2DKF1L73WUF4Q",
   "won_pct": 56.006943
  },
+ "arlington": {
+  "amazon_only": false,
+  "asin": "B00OB22FJW",
+  "brand": "ARLINGTON",
+  "country": "US",
+  "seller_name": "a1-Components",
+  "sellers": 5,
+  "top_seller": "A1GAF1H4JQJZXC",
+  "won_pct": 74.81173
+ },
  "arstpeoe": {
   "amazon_only": true,
   "asin": "B0D7Q1DWPF",
@@ -518,6 +688,16 @@
   "sellers": 1,
   "top_seller": "AQ2XY1JLFIPUQ",
   "won_pct": 100.0
+ },
+ "art clay": {
+  "amazon_only": false,
+  "asin": "B009X16Q4G",
+  "brand": "Art Clay",
+  "country": "JP",
+  "seller_name": "Crayon deals",
+  "sellers": 6,
+  "top_seller": "A2MHJA5QAEGGNV",
+  "won_pct": 45.684414
  },
  "art glitter": {
   "amazon_only": false,
@@ -558,6 +738,16 @@
   "sellers": 1,
   "top_seller": "A1KWAIKAQNA4DP",
   "won_pct": 100.0
+ },
+ "artline": {
+  "amazon_only": false,
+  "asin": "B00MPV9L2K",
+  "brand": "Artline",
+  "country": "US",
+  "seller_name": "Zbeem",
+  "sellers": 5,
+  "top_seller": "A29PFSLE3D9XFX",
+  "won_pct": 43.46219
  },
  "aspen mulling": {
   "amazon_only": false,
@@ -609,6 +799,16 @@
   "top_seller": "A3VK609C9XSB0K",
   "won_pct": 100.0
  },
+ "athletic works": {
+  "amazon_only": false,
+  "asin": "B07MGS9QBG",
+  "brand": "Athletic Works",
+  "country": "US",
+  "seller_name": "Urbancia Store",
+  "sellers": 44,
+  "top_seller": "A1QXRGDUBADU8H",
+  "won_pct": 20.851852
+ },
  "atlas": {
   "amazon_only": false,
   "asin": "B001BVHZHS",
@@ -629,6 +829,16 @@
   "top_seller": "A3ELS24YJ7M5M5",
   "won_pct": 100.0
  },
+ "audi": {
+  "amazon_only": false,
+  "asin": "B00P17UTCG",
+  "brand": "Audi",
+  "country": "US",
+  "seller_name": "G.P.S.",
+  "sellers": 3,
+  "top_seller": "A1KGK42RKCGLZP",
+  "won_pct": 41.19213
+ },
  "aumuca": {
   "amazon_only": true,
   "asin": "B09MVNGT4S",
@@ -648,6 +858,16 @@
   "sellers": 7,
   "top_seller": "A24SXDR1WDCSLK",
   "won_pct": 54.20139
+ },
+ "autel": {
+  "amazon_only": true,
+  "asin": "B0BHNRPZXR",
+  "brand": "Autel",
+  "country": "CN",
+  "seller_name": "Autel Exclusive",
+  "sellers": 1,
+  "top_seller": "A3KZM21XGAIWKX",
+  "won_pct": 100.0
  },
  "authentic knitting board": {
   "amazon_only": false,
@@ -759,6 +979,16 @@
   "top_seller": "A2NA0E5AU4XJD1",
   "won_pct": 100.0
  },
+ "ayoii": {
+  "amazon_only": false,
+  "asin": "B00OM3NBKC",
+  "brand": "Ayoii",
+  "country": "US",
+  "seller_name": "Wedad21",
+  "sellers": 19,
+  "top_seller": "A2AQSGXLPGKHNR",
+  "won_pct": 25.47994
+ },
  "aztech": {
   "amazon_only": false,
   "asin": "B0BXL1FP67",
@@ -778,6 +1008,16 @@
   "sellers": 3,
   "top_seller": "A3A3RETM6CKCEN",
   "won_pct": 53.394287
+ },
+ "baceily": {
+  "amazon_only": false,
+  "asin": "B0HK2ZNBRQ",
+  "brand": "Baceily",
+  "country": "CN",
+  "seller_name": "Nuokerife",
+  "sellers": 3,
+  "top_seller": "A1WD822ET6XPXR",
+  "won_pct": 15.570052
  },
  "badlands ranch": {
   "amazon_only": false,
@@ -829,6 +1069,16 @@
   "top_seller": "A2T1I53UOCCPWU",
   "won_pct": 89.918205
  },
+ "ball aluminum cup": {
+  "amazon_only": false,
+  "asin": "B0954FQ1H6",
+  "brand": "Ball Aluminum Cup",
+  "country": "US",
+  "seller_name": "Craft Bureau",
+  "sellers": 11,
+  "top_seller": "A1NV7MSXNCZLNC",
+  "won_pct": 41.864197
+ },
  "bambu lab": {
   "amazon_only": false,
   "asin": "B0CDGQYC69",
@@ -859,6 +1109,16 @@
   "top_seller": "AVZK1T9HFH9RM",
   "won_pct": 99.72454
  },
+ "basbon": {
+  "amazon_only": true,
+  "asin": "B0B5GW7V9B",
+  "brand": "Basbon",
+  "country": "CN",
+  "seller_name": "Basbon",
+  "sellers": 3,
+  "top_seller": "A33MK83MR84RQ",
+  "won_pct": 69.48843
+ },
  "baseline igr": {
   "amazon_only": false,
   "asin": "B09TQMNCFT",
@@ -868,6 +1128,16 @@
   "sellers": 1,
   "top_seller": "A3PIX3GHW3YI3B",
   "won_pct": 100.0
+ },
+ "basic fun": {
+  "amazon_only": false,
+  "asin": "B01MRNSRWK",
+  "brand": "Basic Fun",
+  "country": "US",
+  "seller_name": "Toybox",
+  "sellers": 9,
+  "top_seller": "A23NLCGAWEIV8G",
+  "won_pct": 41.021606
  },
  "battle": {
   "amazon_only": false,
@@ -1009,6 +1279,16 @@
   "top_seller": "A2D8BOHTI84DQU",
   "won_pct": 99.319626
  },
+ "bernstein": {
+  "amazon_only": false,
+  "asin": "B0057FSU3C",
+  "brand": "Bernstein",
+  "country": "US",
+  "seller_name": "SEN GLOBAL AND SERVICES LLC",
+  "sellers": 14,
+  "top_seller": "A2QTHV1SE15QTX",
+  "won_pct": 11.640431
+ },
  "berteen": {
   "amazon_only": true,
   "asin": "B0HG9V47MK",
@@ -1038,6 +1318,16 @@
   "sellers": 2,
   "top_seller": "AWZ3LXPHZK09",
   "won_pct": 99.70293
+ },
+ "better homes and gardens": {
+  "amazon_only": false,
+  "asin": "B077XBRFLB",
+  "brand": "Better Homes and Gardens",
+  "country": "US",
+  "seller_name": "Bub & Mo",
+  "sellers": 20,
+  "top_seller": "ASFRNY9HD8IAU",
+  "won_pct": 16.071758
  },
  "better than bouillon": {
   "amazon_only": false,
@@ -1078,6 +1368,36 @@
   "sellers": 1,
   "top_seller": "A2ROZT9YS0FLRT",
   "won_pct": 100.0
+ },
+ "bigitta": {
+  "amazon_only": true,
+  "asin": "B0HH8XBQ77",
+  "brand": "BIGITTA",
+  "country": "CN",
+  "seller_name": "BIGITTA US",
+  "sellers": 1,
+  "top_seller": "A23LAGA5Q0EHPA",
+  "won_pct": 74.78775
+ },
+ "bil-jac": {
+  "amazon_only": false,
+  "asin": "B0184817SI",
+  "brand": "Bil-Jac",
+  "country": "US",
+  "seller_name": "Urbancia Store",
+  "sellers": 67,
+  "top_seller": "A1QXRGDUBADU8H",
+  "won_pct": 22.931328
+ },
+ "bioworld": {
+  "amazon_only": false,
+  "asin": "B0GVVM8GQZ",
+  "brand": "Bioworld",
+  "country": "US",
+  "seller_name": "O’Dang",
+  "sellers": 13,
+  "top_seller": "A3CSCAXTJDVMFO",
+  "won_pct": 19.167439
  },
  "birdie & louie": {
   "amazon_only": false,
@@ -1179,6 +1499,16 @@
   "top_seller": "A1K25FP6SENA5U",
   "won_pct": 95.203705
  },
+ "blokees": {
+  "amazon_only": false,
+  "asin": "B0HD27VYYN",
+  "brand": "BLOKEES",
+  "country": "US",
+  "seller_name": "The Brand Collective",
+  "sellers": 15,
+  "top_seller": "A1HBO7GV2PO9EP",
+  "won_pct": 34.806328
+ },
  "blu track": {
   "amazon_only": false,
   "asin": "B09D1MKGXV",
@@ -1188,6 +1518,16 @@
   "sellers": 3,
   "top_seller": "AN82E13U73N8A",
   "won_pct": 90.56173
+ },
+ "blue magic": {
+  "amazon_only": false,
+  "asin": "B0002JMCJG",
+  "brand": "Blue Magic",
+  "country": "US",
+  "seller_name": "AbsoluteProductsStore",
+  "sellers": 6,
+  "top_seller": "A2FGEKPGXLZ0ZH",
+  "won_pct": 36.16898
  },
  "bluebow": {
   "amazon_only": true,
@@ -1228,6 +1568,26 @@
   "sellers": 1,
   "top_seller": "A438NCHVIW7NM",
   "won_pct": 100.0
+ },
+ "bohin": {
+  "amazon_only": false,
+  "asin": "B004M5BGD4",
+  "brand": "Bohin",
+  "country": "CA",
+  "seller_name": "Top Itemz",
+  "sellers": 8,
+  "top_seller": "AVLJE7JFARN4G",
+  "won_pct": 54.312496
+ },
+ "bonine": {
+  "amazon_only": false,
+  "asin": "B00QY6WL2O",
+  "brand": "Bonine",
+  "country": "US",
+  "seller_name": "Kwik Retail",
+  "sellers": 17,
+  "top_seller": "AZ3IOW8ZC7Q2O",
+  "won_pct": 35.11111
  },
  "bonne maman": {
   "amazon_only": false,
@@ -1279,6 +1639,26 @@
   "top_seller": "ASXG0FZ6J6WQV",
   "won_pct": 86.012344
  },
+ "borden & riley": {
+  "amazon_only": false,
+  "asin": "B001DKLC9E",
+  "brand": "Borden & Riley",
+  "country": "US",
+  "seller_name": "Chartpak Factory Store",
+  "sellers": 7,
+  "top_seller": "ADXEWSLYSJ77S",
+  "won_pct": 47.40895
+ },
+ "bore tech": {
+  "amazon_only": false,
+  "asin": "B0070IRZFI",
+  "brand": "Bore Tech",
+  "country": "US",
+  "seller_name": "Tactideals",
+  "sellers": 7,
+  "top_seller": "A29KVB8OWOKO6K",
+  "won_pct": 42.708336
+ },
  "borhood": {
   "amazon_only": true,
   "asin": "B0H9X8X7KV",
@@ -1288,6 +1668,16 @@
   "sellers": 1,
   "top_seller": "A71R3DVUASHUL",
   "won_pct": 100.0
+ },
+ "bosal": {
+  "amazon_only": false,
+  "asin": "B01I06AD48",
+  "brand": "Bosal",
+  "country": "US",
+  "seller_name": "the fabric company",
+  "sellers": 19,
+  "top_seller": "A6DTNI2TI1D9X",
+  "won_pct": 30.733025
  },
  "boshcraft": {
   "amazon_only": true,
@@ -1308,6 +1698,16 @@
   "sellers": 1,
   "top_seller": "A1RFHTSCXOX7HN",
   "won_pct": 90.26254
+ },
+ "boss pet": {
+  "amazon_only": false,
+  "asin": "B0048XL8EW",
+  "brand": "Boss Pet",
+  "country": "US",
+  "seller_name": "KART IT",
+  "sellers": 4,
+  "top_seller": "A14RGF7JMHGJUF",
+  "won_pct": 52.51235
  },
  "boulder tools": {
   "amazon_only": false,
@@ -1519,6 +1919,16 @@
   "top_seller": "A2NXN4IE04B9ST",
   "won_pct": 38.882717
  },
+ "bussmann": {
+  "amazon_only": false,
+  "asin": "B000FPAP00",
+  "brand": "Bussmann",
+  "country": "US",
+  "seller_name": "EstBuy Trading",
+  "sellers": 9,
+  "top_seller": "A9PNVEYVLGW7N",
+  "won_pct": 40.69676
+ },
  "butler foods": {
   "amazon_only": false,
   "asin": "B00HAS1SVU",
@@ -1548,6 +1958,26 @@
   "sellers": 3,
   "top_seller": "A3HWV9H7O0A6WH",
   "won_pct": 79.39017
+ },
+ "buzio": {
+  "amazon_only": true,
+  "asin": "B07SMGMRC1",
+  "brand": "BUZIO",
+  "country": "HK",
+  "seller_name": "Buzio Direct",
+  "sellers": 1,
+  "top_seller": "A2NGXTFJJJEGMR",
+  "won_pct": 100.0
+ },
+ "byannie": {
+  "amazon_only": false,
+  "asin": "B007F0Y7DY",
+  "brand": "ByAnnie",
+  "country": "US",
+  "seller_name": "What America Buys",
+  "sellers": 12,
+  "top_seller": "AAEDTWA517U80",
+  "won_pct": 50.44753
  },
  "byliable": {
   "amazon_only": true,
@@ -1638,6 +2068,36 @@
   "sellers": 2,
   "top_seller": "ATVPDKIKX0DER",
   "won_pct": 30.16358
+ },
+ "can-am": {
+  "amazon_only": false,
+  "asin": "B0D3XTVCVC",
+  "brand": "Can-Am",
+  "country": "US",
+  "seller_name": "NPSNATION",
+  "sellers": 15,
+  "top_seller": "A20AEP680YVL9R",
+  "won_pct": 25.883488
+ },
+ "canadian husky": {
+  "amazon_only": false,
+  "asin": "B0FD86Y21M",
+  "brand": "Canadian Husky",
+  "country": "US",
+  "seller_name": "JMD Warehouse",
+  "sellers": 34,
+  "top_seller": "A1F0ZQ0JDOY96H",
+  "won_pct": 11.716821
+ },
+ "candykenny": {
+  "amazon_only": false,
+  "asin": "B0F5MH3744",
+  "brand": "Candykenny",
+  "country": "US",
+  "seller_name": "MamaStore94",
+  "sellers": 74,
+  "top_seller": "AM1E6ZPT16SNV",
+  "won_pct": 16.070215
  },
  "candylish": {
   "amazon_only": false,
@@ -1739,6 +2199,16 @@
   "top_seller": "A1HZFY13CXWXNU",
   "won_pct": 100.0
  },
+ "casabella": {
+  "amazon_only": false,
+  "asin": "B073DSN8W5",
+  "brand": "Casabella",
+  "country": "US",
+  "seller_name": "Top Quality Merch",
+  "sellers": 16,
+  "top_seller": "A19TZRKZ3JTRF4",
+  "won_pct": 29.845678
+ },
  "cat": {
   "amazon_only": false,
   "asin": "B01B27NAKQ",
@@ -1798,6 +2268,16 @@
   "sellers": 2,
   "top_seller": "AD8ZLC1SLGNTA",
   "won_pct": 98.70988
+ },
+ "centerpoint": {
+  "amazon_only": false,
+  "asin": "B081NZKHZB",
+  "brand": "CenterPoint",
+  "country": "US",
+  "seller_name": "PlusDigUSA",
+  "sellers": 10,
+  "top_seller": "A3IBSQEE1HVAF4",
+  "won_pct": 36.983795
  },
  "ceoeyelin": {
   "amazon_only": false,
@@ -1859,6 +2339,16 @@
   "top_seller": "A2EKZ7HQ3TIM0H",
   "won_pct": 94.63426
  },
+ "chemi pure blue": {
+  "amazon_only": false,
+  "asin": "B0112P0MD6",
+  "brand": "Chemi Pure Blue",
+  "country": "US",
+  "seller_name": "Asavvysavers",
+  "sellers": 7,
+  "top_seller": "A2H78IWQPP5GSR",
+  "won_pct": 46.996143
+ },
  "cherainti": {
   "amazon_only": true,
   "asin": "B0F5BJJ7HD",
@@ -1898,6 +2388,16 @@
   "sellers": 1,
   "top_seller": "AGAJ1BWZK85H",
   "won_pct": 100.0
+ },
+ "chlorythm": {
+  "amazon_only": true,
+  "asin": "B0H2D9Z18Z",
+  "brand": "Chlorythm",
+  "country": "HK",
+  "seller_name": "Chlorythm",
+  "sellers": 2,
+  "top_seller": "A1TPHU9G7WPS8H",
+  "won_pct": 83.68487
  },
  "chomps": {
   "amazon_only": false,
@@ -1969,6 +2469,16 @@
   "top_seller": "A1RULQAZ26HPAN",
   "won_pct": 99.48534
  },
+ "clea": {
+  "amazon_only": false,
+  "asin": "B072BS9W7M",
+  "brand": "Clea",
+  "country": null,
+  "seller_name": null,
+  "sellers": 0,
+  "top_seller": null,
+  "won_pct": null
+ },
  "clear lights tech": {
   "amazon_only": false,
   "asin": "B01KKOF8IE",
@@ -2019,6 +2529,16 @@
   "top_seller": "A1TWYVWG4QDVKK",
   "won_pct": 33.344135
  },
+ "cloverhill bakery": {
+  "amazon_only": false,
+  "asin": "B004946ZV6",
+  "brand": "CLOVERHILL BAKERY",
+  "country": "US",
+  "seller_name": "WhyPayMoreOnline",
+  "sellers": 5,
+  "top_seller": "AR0ME1YTLYKB",
+  "won_pct": 86.267746
+ },
  "clussbin": {
   "amazon_only": true,
   "asin": "B0HKS2R957",
@@ -2028,6 +2548,16 @@
   "sellers": 1,
   "top_seller": "A1X0KDCZ3YHTX0",
   "won_pct": 100.0
+ },
+ "cmt orange tools": {
+  "amazon_only": false,
+  "asin": "B000P4NTRC",
+  "brand": "CMT ORANGE TOOLS",
+  "country": "US",
+  "seller_name": "Vera Tools",
+  "sellers": 6,
+  "top_seller": "AEUMAGUQFSUWO",
+  "won_pct": 53.787033
  },
  "coastal": {
   "amazon_only": false,
@@ -2069,6 +2599,16 @@
   "top_seller": "A1V5E1C8SGFA0U",
   "won_pct": 100.0
  },
+ "cokodive": {
+  "amazon_only": false,
+  "asin": "B0DMV3X2CM",
+  "brand": "cokodive",
+  "country": "KR",
+  "seller_name": "JYNOW",
+  "sellers": 10,
+  "top_seller": "A1CIGPNY8DK81Q",
+  "won_pct": 81.0054
+ },
  "cole's the better wild bird feed": {
   "amazon_only": false,
   "asin": "B003XR9QWA",
@@ -2078,6 +2618,16 @@
   "sellers": 6,
   "top_seller": "A3KVYDMO50IHL9",
   "won_pct": 38.114967
+ },
+ "collinite": {
+  "amazon_only": false,
+  "asin": "B00T70R930",
+  "brand": "COLLINITE",
+  "country": "US",
+  "seller_name": "PEAKERT AUTOMOTIVE",
+  "sellers": 4,
+  "top_seller": "A1QOUUQ5G6XEPT",
+  "won_pct": 44.478397
  },
  "colonial needle": {
   "amazon_only": false,
@@ -2119,6 +2669,36 @@
   "top_seller": "AE5I25271SXAA",
   "won_pct": 19.042439
  },
+ "compx national": {
+  "amazon_only": false,
+  "asin": "B01CEUXCQC",
+  "brand": "COMPX NATIONAL",
+  "country": "US",
+  "seller_name": "Hardware X Supply",
+  "sellers": 9,
+  "top_seller": "A37KCR3WJTLULP",
+  "won_pct": 29.99923
+ },
+ "connecticut valley arms": {
+  "amazon_only": false,
+  "asin": "B000KOR3JW",
+  "brand": "Connecticut Valley Arms",
+  "country": "US",
+  "seller_name": "ABCD Sales",
+  "sellers": 6,
+  "top_seller": "A2SUV43V2CKNNU",
+  "won_pct": 97.35185
+ },
+ "convatec": {
+  "amazon_only": false,
+  "asin": "B00F550X2U",
+  "brand": "ConvaTec",
+  "country": "US",
+  "seller_name": "EXPRESSMED",
+  "sellers": 13,
+  "top_seller": "A1G2IX65IQJHUO",
+  "won_pct": 79.12809
+ },
  "cool toner": {
   "amazon_only": false,
   "asin": "B0FLXJHGR7",
@@ -2148,6 +2728,16 @@
   "sellers": 2,
   "top_seller": "A1JSHKQ1TSM22S",
   "won_pct": 89.544754
+ },
+ "copic": {
+  "amazon_only": false,
+  "asin": "B004XR97EQ",
+  "brand": "Copic",
+  "country": "US",
+  "seller_name": "Hyatt's All Things Creative",
+  "sellers": 2,
+  "top_seller": "ACD4013XBS5C9",
+  "won_pct": 40.958332
  },
  "cor cordium": {
   "amazon_only": true,
@@ -2229,6 +2819,16 @@
   "top_seller": "A3NTQB7LYMSJ7E",
   "won_pct": 74.106476
  },
+ "crane": {
+  "amazon_only": false,
+  "asin": "B077JSQR6Q",
+  "brand": "Crane",
+  "country": "US",
+  "seller_name": "G5Supply",
+  "sellers": 6,
+  "top_seller": "A1D1I2YQDUBHZY",
+  "won_pct": 96.517746
+ },
  "crazeprint": {
   "amazon_only": true,
   "asin": "B0G8Z7QGKJ",
@@ -2238,6 +2838,16 @@
   "sellers": 2,
   "top_seller": "A33BKLOZHHMLKA",
   "won_pct": 95.70679
+ },
+ "creative angler": {
+  "amazon_only": false,
+  "asin": "B002QFWBDQ",
+  "brand": "Creative Angler",
+  "country": "US",
+  "seller_name": "Creative Angler",
+  "sellers": 3,
+  "top_seller": "A16H068KDJLMDM",
+  "won_pct": 49.118824
  },
  "creative grids": {
   "amazon_only": false,
@@ -2268,6 +2878,16 @@
   "sellers": 3,
   "top_seller": "A17BZOLZKLWVN9",
   "won_pct": 61.05864
+ },
+ "ctek": {
+  "amazon_only": false,
+  "asin": "B00ADIHUVG",
+  "brand": "CTEK",
+  "country": "LT",
+  "seller_name": "QuickDealsShop",
+  "sellers": 15,
+  "top_seller": "A1ZV1Q6R7DAJTB",
+  "won_pct": 29.743826
  },
  "ctm group inc": {
   "amazon_only": false,
@@ -2308,6 +2928,16 @@
   "sellers": 4,
   "top_seller": "A19F6PAPNJBCO3",
   "won_pct": 58.064045
+ },
+ "cutler hammer": {
+  "amazon_only": false,
+  "asin": "B09H6BLK3B",
+  "brand": "CUTLER HAMMER",
+  "country": "US",
+  "seller_name": "FLARETEK",
+  "sellers": 17,
+  "top_seller": "A2VKAG3JZREMW",
+  "won_pct": 20.540125
  },
  "cymula": {
   "amazon_only": true,
@@ -2369,6 +2999,16 @@
   "top_seller": "A25UVQ9KXPS81A",
   "won_pct": 100.0
  },
+ "danisco": {
+  "amazon_only": false,
+  "asin": "B00A1ALA4Y",
+  "brand": "Danisco",
+  "country": "US",
+  "seller_name": "TLPartnergroup",
+  "sellers": 11,
+  "top_seller": "A3R7FM8M73GGD2",
+  "won_pct": 41.18596
+ },
  "dapofajo": {
   "amazon_only": true,
   "asin": "B0GVVZ5B4H",
@@ -2398,6 +3038,26 @@
   "sellers": 13,
   "top_seller": "A8U7Y3KNKUMDS",
   "won_pct": 37.212963
+ },
+ "dayang": {
+  "amazon_only": false,
+  "asin": "B07V5WKX3X",
+  "brand": "Dayang",
+  "country": "US",
+  "seller_name": "Shop Notions",
+  "sellers": 10,
+  "top_seller": "A24SXDR1WDCSLK",
+  "won_pct": 64.0378
+ },
+ "dbdpet": {
+  "amazon_only": false,
+  "asin": "B094D9RM9J",
+  "brand": "DBDPet",
+  "country": "US",
+  "seller_name": "DBDPet",
+  "sellers": 20,
+  "top_seller": "A2WEJLCAOIFG4U",
+  "won_pct": 51.443672
  },
  "de'longhi": {
   "amazon_only": false,
@@ -2449,6 +3109,16 @@
   "top_seller": "A1GJK4WUYJUJEG",
   "won_pct": 100.0
  },
+ "delarkusi": {
+  "amazon_only": true,
+  "asin": "B0GCFKH84F",
+  "brand": "Delarkusi",
+  "country": "CN",
+  "seller_name": "Delarkusi",
+  "sellers": 2,
+  "top_seller": "A3LK2RC6YZK7UO",
+  "won_pct": 65.71142
+ },
  "delifox": {
   "amazon_only": true,
   "asin": "B0DKTBFN6S",
@@ -2458,6 +3128,16 @@
   "sellers": 1,
   "top_seller": "A1EL00Y918BQLI",
   "won_pct": 100.0
+ },
+ "dentley's": {
+  "amazon_only": false,
+  "asin": "B08KRRBTFP",
+  "brand": "DENTLEY'S",
+  "country": "US",
+  "seller_name": "LucateroProducts",
+  "sellers": 47,
+  "top_seller": "ANKOZZNBHKPTW",
+  "won_pct": 16.261574
  },
  "derila": {
   "amazon_only": false,
@@ -2469,6 +3149,16 @@
   "top_seller": "ANJ8X2KLP9ZDE",
   "won_pct": 97.06095
  },
+ "derwent": {
+  "amazon_only": false,
+  "asin": "B002U0OX4C",
+  "brand": "Derwent",
+  "country": "US",
+  "seller_name": "RODIN ART",
+  "sellers": 5,
+  "top_seller": "A2QHVEF6WZITZK",
+  "won_pct": 66.05247
+ },
  "desert breeze distributing": {
   "amazon_only": false,
   "asin": "B07K4PR9SZ",
@@ -2478,6 +3168,16 @@
   "sellers": 1,
   "top_seller": "A2O8T2M4ZBHQGY",
   "won_pct": 100.0
+ },
+ "designphil": {
+  "amazon_only": false,
+  "asin": "B0H2YHY867",
+  "brand": "DESIGNPHIL",
+  "country": "JP",
+  "seller_name": "Amazon Japan",
+  "sellers": 10,
+  "top_seller": "A3GZEOQINOCL0Y",
+  "won_pct": 48.26389
  },
  "desloc": {
   "amazon_only": true,
@@ -2719,6 +3419,16 @@
   "top_seller": "A3J5KB09NJ94CE",
   "won_pct": 17.42361
  },
+ "dress to impress": {
+  "amazon_only": false,
+  "asin": "B0FNCZJFNH",
+  "brand": "Dress To Impress",
+  "country": "US",
+  "seller_name": "Epic Drops - Global",
+  "sellers": 14,
+  "top_seller": "A3RHI046J9MH9N",
+  "won_pct": 56.356483
+ },
  "drift": {
   "amazon_only": false,
   "asin": "B0C1HG7DJ3",
@@ -2759,6 +3469,16 @@
   "top_seller": "A178XT2IXDCL1Q",
   "won_pct": 100.0
  },
+ "dua maiga": {
+  "amazon_only": true,
+  "asin": "B0C6B2LYDW",
+  "brand": "DUA MAIGA",
+  "country": "CN",
+  "seller_name": "DUA MAIGA",
+  "sellers": 1,
+  "top_seller": "AERP4V9E7E29W",
+  "won_pct": 100.0
+ },
  "duchong": {
   "amazon_only": true,
   "asin": "B0C3BJBFCJ",
@@ -2789,6 +3509,16 @@
   "top_seller": "ADROC86DT03U7",
   "won_pct": 31.868055
  },
+ "dura-block": {
+  "amazon_only": false,
+  "asin": "B003978QGQ",
+  "brand": "Dura-Block",
+  "country": "US",
+  "seller_name": "Marketplace Pros",
+  "sellers": 10,
+  "top_seller": "A1UMBRA5ZTBCX8",
+  "won_pct": 80.78626
+ },
  "dustopper": {
   "amazon_only": false,
   "asin": "B0CN7DC7N9",
@@ -2809,6 +3539,16 @@
   "top_seller": "A3K24NIZX8SIWE",
   "won_pct": 84.49305
  },
+ "e-z ink": {
+  "amazon_only": true,
+  "asin": "B0FX4N257K",
+  "brand": "E-Z Ink",
+  "country": "CN",
+  "seller_name": "zhouruishansaidian",
+  "sellers": 5,
+  "top_seller": "A2MY25WRDRAQ3A",
+  "won_pct": 51.306324
+ },
  "e-z ink pro": {
   "amazon_only": false,
   "asin": "B0H8R9Y5LM",
@@ -2818,6 +3558,16 @@
   "sellers": 4,
   "top_seller": "A1ECQLSS98Z8R",
   "won_pct": 40.383488
+ },
+ "e3": {
+  "amazon_only": false,
+  "asin": "B0FQKMZRK6",
+  "brand": "E3",
+  "country": "US",
+  "seller_name": "E3 Exclusive Store",
+  "sellers": 4,
+  "top_seller": "AXV30PICYG8I0",
+  "won_pct": 77.84722
  },
  "earthbath": {
   "amazon_only": false,
@@ -2839,6 +3589,16 @@
   "top_seller": "A1OP1VM2RL4MM0",
   "won_pct": 45.059414
  },
+ "easycare": {
+  "amazon_only": false,
+  "asin": "B003IE7XWI",
+  "brand": "EASYCARE",
+  "country": "US",
+  "seller_name": "ShipNeasy",
+  "sellers": 20,
+  "top_seller": "A1KR7UJ2502W5Y",
+  "won_pct": 40.823303
+ },
  "easywox": {
   "amazon_only": true,
   "asin": "B0HFMLPK1Y",
@@ -2849,6 +3609,16 @@
   "top_seller": "A771F9Y7EG3PZ",
   "won_pct": 100.0
  },
+ "ebm-papst": {
+  "amazon_only": false,
+  "asin": "B002GCOR68",
+  "brand": "ebm-papst",
+  "country": "US",
+  "seller_name": "ePest",
+  "sellers": 9,
+  "top_seller": "A1L0J6J9ZYHA6P",
+  "won_pct": 57.196762
+ },
  "ecarke": {
   "amazon_only": true,
   "asin": "B0CQ4Q6WB9",
@@ -2858,6 +3628,26 @@
   "sellers": 2,
   "top_seller": "AJEXGJULMG4NA",
   "won_pct": 50.11574
+ },
+ "ecohdt": {
+  "amazon_only": true,
+  "asin": "B0FH6HXG35",
+  "brand": "ECOHDT",
+  "country": "CN",
+  "seller_name": "YYCCUS",
+  "sellers": 3,
+  "top_seller": "A2IULAQ0A42A6Y",
+  "won_pct": 69.17747
+ },
+ "econour": {
+  "amazon_only": false,
+  "asin": "B08RJVMGP7",
+  "brand": "EcoNour",
+  "country": "US",
+  "seller_name": "EcoNour",
+  "sellers": 1,
+  "top_seller": "A3TC0WDGAJEARB",
+  "won_pct": 99.90895
  },
  "ecosmart": {
   "amazon_only": false,
@@ -2879,6 +3669,26 @@
   "top_seller": "AO4VBNPXW7KVG",
   "won_pct": 100.0
  },
+ "edco": {
+  "amazon_only": false,
+  "asin": "B003JJIEKC",
+  "brand": "Edco",
+  "country": "US",
+  "seller_name": "nartique_glass",
+  "sellers": 13,
+  "top_seller": "A2P0TAMG5PPFS1",
+  "won_pct": 36.395832
+ },
+ "edco supply corporation": {
+  "amazon_only": false,
+  "asin": "B01MPYH5EQ",
+  "brand": "Edco Supply Corporation",
+  "country": "US",
+  "seller_name": "No Limit Suppliess",
+  "sellers": 15,
+  "top_seller": "AMNCDLP37XWTQ",
+  "won_pct": 21.525463
+ },
  "eden": {
   "amazon_only": false,
   "asin": "B005YWOTGU",
@@ -2899,6 +3709,16 @@
   "top_seller": "A1KWJVS57NX03I",
   "won_pct": 32.10648
  },
+ "edhas": {
+  "amazon_only": false,
+  "asin": "B0BSXJQS9H",
+  "brand": "EDHAS",
+  "country": "IN",
+  "seller_name": "Kimona",
+  "sellers": 6,
+  "top_seller": "A3Q6K8ZRAKMUCO",
+  "won_pct": 59.539352
+ },
  "edihia": {
   "amazon_only": true,
   "asin": "B0HCYT8JC2",
@@ -2908,6 +3728,16 @@
   "sellers": 1,
   "top_seller": "A38VIVBNH39I8O",
   "won_pct": 94.676285
+ },
+ "effax": {
+  "amazon_only": false,
+  "asin": "B001YGWTL2",
+  "brand": "Effax",
+  "country": "GB",
+  "seller_name": "William Hunter Equestrian",
+  "sellers": 6,
+  "top_seller": "A3CGBLOTJ2W10L",
+  "won_pct": 64.97839
  },
  "egfki": {
   "amazon_only": true,
@@ -2929,6 +3759,16 @@
   "top_seller": "AQ6AJRM32J3W",
   "won_pct": 100.0
  },
+ "eidos": {
+  "amazon_only": false,
+  "asin": "B0CJDW8FZD",
+  "brand": "Eidos",
+  "country": "DE",
+  "seller_name": "Amazon Germany",
+  "sellers": 4,
+  "top_seller": "A2DKF1L73WUF4Q",
+  "won_pct": 80.46065
+ },
  "eightree": {
   "amazon_only": true,
   "asin": "B0C9GJJBR9",
@@ -2949,6 +3789,26 @@
   "top_seller": "AJN1L3R5ZY7O",
   "won_pct": 37.15355
  },
+ "electric quilt": {
+  "amazon_only": false,
+  "asin": "B000MTO39S",
+  "brand": "Electric Quilt",
+  "country": "US",
+  "seller_name": "Shop Notions",
+  "sellers": 7,
+  "top_seller": "A24SXDR1WDCSLK",
+  "won_pct": 36.66898
+ },
+ "electronic arts": {
+  "amazon_only": false,
+  "asin": "B0050SXEM8",
+  "brand": "Electronic Arts",
+  "country": "US",
+  "seller_name": "DealTavern USA (Serial Numbers Recorded)",
+  "sellers": 3,
+  "top_seller": "A19MO7RU63SWGR",
+  "won_pct": 96.1003
+ },
  "elegrp": {
   "amazon_only": true,
   "asin": "B094XXG14N",
@@ -2968,6 +3828,16 @@
   "sellers": 2,
   "top_seller": "A36KHQL7YNO41J",
   "won_pct": 60.513115
+ },
+ "emco": {
+  "amazon_only": false,
+  "asin": "B06X9XWX78",
+  "brand": "Emco",
+  "country": "US",
+  "seller_name": "Top Logistics & Marketing",
+  "sellers": 54,
+  "top_seller": "A162JEWKDNTVJA",
+  "won_pct": 19.50463
  },
  "encased": {
   "amazon_only": false,
@@ -3008,6 +3878,36 @@
   "sellers": 7,
   "top_seller": "A235XUT8R6E0JM",
   "won_pct": 67.91435
+ },
+ "ensenior": {
+  "amazon_only": true,
+  "asin": "B08QSHW9WP",
+  "brand": "Ensenior",
+  "country": "HK",
+  "seller_name": "Ensenior Direct",
+  "sellers": 1,
+  "top_seller": "A61CMNCK0JTGW",
+  "won_pct": 100.0
+ },
+ "enzeno": {
+  "amazon_only": true,
+  "asin": "B0G5234K4B",
+  "brand": "Enzeno",
+  "country": "CN",
+  "seller_name": "LBTrading-US",
+  "sellers": 2,
+  "top_seller": "A3KJJM44BTT326",
+  "won_pct": 86.762344
+ },
+ "eooku": {
+  "amazon_only": true,
+  "asin": "B0F9SJGNWR",
+  "brand": "EOOKU",
+  "country": "CN",
+  "seller_name": "maixi",
+  "sellers": 1,
+  "top_seller": "A1SH3U2SU678FE",
+  "won_pct": 100.0
  },
  "eosarcu": {
   "amazon_only": true,
@@ -3119,6 +4019,16 @@
   "top_seller": "A3H9LZ81PN5OB0",
   "won_pct": 64.08333
  },
+ "evelots": {
+  "amazon_only": false,
+  "asin": "B0B348V1G7",
+  "brand": "Evelots",
+  "country": "US",
+  "seller_name": "Evelots",
+  "sellers": 1,
+  "top_seller": "AJB8SU7IACWDN",
+  "won_pct": 100.0
+ },
  "everlasting heat": {
   "amazon_only": false,
   "asin": "B0DDWS65HV",
@@ -3159,6 +4069,16 @@
   "top_seller": "A1EFC9PCSKJBFW",
   "won_pct": 95.59876
  },
+ "ez oil drain valve": {
+  "amazon_only": false,
+  "asin": "B00HTV2N4E",
+  "brand": "EZ Oil Drain Valve",
+  "country": "US",
+  "seller_name": "oildrainvalve",
+  "sellers": 4,
+  "top_seller": "AW1BITT3UOQ37",
+  "won_pct": 60.6088
+ },
  "f": {
   "amazon_only": true,
   "asin": "B08TVV4YGK",
@@ -3169,6 +4089,16 @@
   "top_seller": "A2JZP6MR30M86U",
   "won_pct": 100.0
  },
+ "fair market trade co.": {
+  "amazon_only": false,
+  "asin": "B0CYHLT89H",
+  "brand": "Fair Market Trade Co.",
+  "country": "US",
+  "seller_name": "KC Goods and Supplies",
+  "sellers": 14,
+  "top_seller": "A102M9MAURPABJ",
+  "won_pct": 35.228394
+ },
  "falling in art": {
   "amazon_only": false,
   "asin": "B0DZ6RMGZ2",
@@ -3178,6 +4108,36 @@
   "sellers": 1,
   "top_seller": "A2FQ5TAI7OZGJX",
   "won_pct": 100.0
+ },
+ "farmina pet foods": {
+  "amazon_only": false,
+  "asin": "B07B7NSB9R",
+  "brand": "Farmina Pet Foods",
+  "country": "US",
+  "seller_name": "Monster Pets",
+  "sellers": 8,
+  "top_seller": "A3PNUN7H1KV96E",
+  "won_pct": 68.5841
+ },
+ "farnam": {
+  "amazon_only": false,
+  "asin": "B00F53Y2RY",
+  "brand": "Farnam",
+  "country": "US",
+  "seller_name": "BEYOND YOUR HOME",
+  "sellers": 11,
+  "top_seller": "A2FQL10UCAZUR8",
+  "won_pct": 58.876545
+ },
+ "fashion angels": {
+  "amazon_only": false,
+  "asin": "B0DT22XX9T",
+  "brand": "Fashion Angels",
+  "country": "US",
+  "seller_name": "Fashion Angels",
+  "sellers": 1,
+  "top_seller": "AQBN3PY7RI9NC",
+  "won_pct": 97.55556
  },
  "fastcap": {
   "amazon_only": false,
@@ -3198,6 +4158,16 @@
   "sellers": 1,
   "top_seller": "A154Z3BZB2CCWS",
   "won_pct": 100.0
+ },
+ "fat gripz": {
+  "amazon_only": false,
+  "asin": "B077H11LDG",
+  "brand": "Fat Gripz",
+  "country": "CA",
+  "seller_name": "Fat Gripz USA Official",
+  "sellers": 2,
+  "top_seller": "A29A3SUKSDMGWF",
+  "won_pct": 99.85494
  },
  "fbsport": {
   "amazon_only": true,
@@ -3309,6 +4279,16 @@
   "top_seller": "A1OGHQJ9CSJ2EQ",
   "won_pct": 52.124226
  },
+ "fiberglass supply depot": {
+  "amazon_only": false,
+  "asin": "B0BQCZ8C3K",
+  "brand": "Fiberglass Supply Depot",
+  "country": "US",
+  "seller_name": "National Hardware Supply",
+  "sellers": 3,
+  "top_seller": "AUEJ0SMSO197F",
+  "won_pct": 55.056328
+ },
  "figbush": {
   "amazon_only": true,
   "asin": "B0FFB4GP7N",
@@ -3398,6 +4378,26 @@
   "sellers": 2,
   "top_seller": "A14LOW2C2UQE28",
   "won_pct": 96.8696
+ },
+ "fl!pper": {
+  "amazon_only": false,
+  "asin": "B08BWSWXZ2",
+  "brand": "FL!PPER",
+  "country": "US",
+  "seller_name": "Fl!pper Aquarium Products",
+  "sellers": 4,
+  "top_seller": "AV0DPN8NT5YFM",
+  "won_pct": 90.546295
+ },
+ "flange wizard": {
+  "amazon_only": false,
+  "asin": "B00H897JZK",
+  "brand": "Flange Wizard",
+  "country": "US",
+  "seller_name": "The GangBox",
+  "sellers": 8,
+  "top_seller": "A3BVQL9NCV2WT5",
+  "won_pct": 55.9321
  },
  "flanur": {
   "amazon_only": false,
@@ -3489,6 +4489,16 @@
   "top_seller": "A136YUU8TQ2L2Q",
   "won_pct": 100.0
  },
+ "flybird": {
+  "amazon_only": true,
+  "asin": "B09ZP9TMW6",
+  "brand": "FLYBIRD",
+  "country": "CN",
+  "seller_name": "FLYBIRD Fitness",
+  "sellers": 2,
+  "top_seller": "A2HKE9FMRX8ZH4",
+  "won_pct": 99.87192
+ },
  "fnflm": {
   "amazon_only": true,
   "asin": "B0HDCMNR96",
@@ -3508,6 +4518,16 @@
   "sellers": 1,
   "top_seller": "A1FUIPAX33IG5W",
   "won_pct": 100.0
+ },
+ "foot sox": {
+  "amazon_only": false,
+  "asin": "B0084DWAQW",
+  "brand": "Foot Sox",
+  "country": "US",
+  "seller_name": "Shoe and Boot Accessories 4 U",
+  "sellers": 4,
+  "top_seller": "A1KXFPT9SH6LDA",
+  "won_pct": 51.60494
  },
  "for-bid": {
   "amazon_only": false,
@@ -3548,6 +4568,16 @@
   "sellers": 1,
   "top_seller": "A3UB46L7YYUHS1",
   "won_pct": 100.0
+ },
+ "form-a-funnel": {
+  "amazon_only": false,
+  "asin": "B017MTFIYE",
+  "brand": "Form-A-Funnel",
+  "country": "US",
+  "seller_name": "Antannas Store",
+  "sellers": 5,
+  "top_seller": "A323LJ42PGSEAQ",
+  "won_pct": 47.715275
  },
  "formula 707": {
   "amazon_only": false,
@@ -3599,6 +4629,16 @@
   "top_seller": "A2OALU224RVU92",
   "won_pct": 84.39738
  },
+ "fox 40": {
+  "amazon_only": false,
+  "asin": "B00020RN76",
+  "brand": "Fox 40",
+  "country": "US",
+  "seller_name": "Hunting_Stuff",
+  "sellers": 2,
+  "top_seller": "A2M0YF99V6731C",
+  "won_pct": 82.5247
+ },
  "foxmm": {
   "amazon_only": true,
   "asin": "B09Y5V3PQV",
@@ -3628,6 +4668,16 @@
   "sellers": 3,
   "top_seller": "A1E9MI7DA5VG1B",
   "won_pct": 68.96374
+ },
+ "frogtape": {
+  "amazon_only": false,
+  "asin": "B0134CGH2A",
+  "brand": "FrogTape",
+  "country": "US",
+  "seller_name": "EstBuy Trading",
+  "sellers": 7,
+  "top_seller": "A9PNVEYVLGW7N",
+  "won_pct": 37.353397
  },
  "frost buddy": {
   "amazon_only": false,
@@ -3729,6 +4779,16 @@
   "top_seller": "A2M0YF99V6731C",
   "won_pct": 35.395832
  },
+ "gagalay": {
+  "amazon_only": true,
+  "asin": "B0H86STSV6",
+  "brand": "Gagalay",
+  "country": "CN",
+  "seller_name": "ZHIROI",
+  "sellers": 3,
+  "top_seller": "A2VQ217FH5G3YU",
+  "won_pct": 75.68595
+ },
  "gamblin": {
   "amazon_only": false,
   "asin": "B0006IKCHC",
@@ -3738,6 +4798,26 @@
   "sellers": 3,
   "top_seller": "A03522952ZBEMO4MWAXFB",
   "won_pct": 68.166664
+ },
+ "game mill": {
+  "amazon_only": false,
+  "asin": "B0FM8WWZ6X",
+  "brand": "Game Mill",
+  "country": "US",
+  "seller_name": "DealTavern USA (Serial Numbers Recorded)",
+  "sellers": 8,
+  "top_seller": "A19MO7RU63SWGR",
+  "won_pct": 18.618826
+ },
+ "game source entertainment": {
+  "amazon_only": false,
+  "asin": "B0F4Z76Z5X",
+  "brand": "Game Source Entertainment",
+  "country": "US",
+  "seller_name": "Kawaii-World",
+  "sellers": 1,
+  "top_seller": "A1DJ6MDACRMZ7I",
+  "won_pct": 1.8479937
  },
  "games workshop": {
   "amazon_only": false,
@@ -3778,6 +4858,26 @@
   "sellers": 1,
   "top_seller": "A8NQZ9WQRBL5G",
   "won_pct": 100.0
+ },
+ "gane": {
+  "amazon_only": false,
+  "asin": "B000S10SNU",
+  "brand": "GANE",
+  "country": "US",
+  "seller_name": "IJ Trading INC",
+  "sellers": 10,
+  "top_seller": "A3RWV83T2KIEJV",
+  "won_pct": 37.647377
+ },
+ "gapbody": {
+  "amazon_only": false,
+  "asin": "B0DK1ZDGWW",
+  "brand": "GapBody",
+  "country": "US",
+  "seller_name": "Everyday Finds Me LLC",
+  "sellers": 14,
+  "top_seller": "A5MN1E1BG15JO",
+  "won_pct": 8.960648
  },
  "geargo": {
   "amazon_only": true,
@@ -3848,6 +4948,26 @@
   "sellers": 1,
   "top_seller": "A13DEO4J8P0JH2",
   "won_pct": 100.0
+ },
+ "ggr supplies": {
+  "amazon_only": false,
+  "asin": "B01D1SLEVQ",
+  "brand": "GGR Supplies",
+  "country": "US",
+  "seller_name": "GGR Supplies",
+  "sellers": 2,
+  "top_seller": "AM8ZQFT42QW5R",
+  "won_pct": 52.939045
+ },
+ "gh gate products": {
+  "amazon_only": false,
+  "asin": "B0CZPC36GT",
+  "brand": "GH Gate Products",
+  "country": "US",
+  "seller_name": "HomeSelects",
+  "sellers": 4,
+  "top_seller": "AJHOAJ1AGAY6D",
+  "won_pct": 69.29089
  },
  "ghirardelli": {
   "amazon_only": false,
@@ -4089,6 +5209,26 @@
   "top_seller": "A1BPQ5NXXQPYWK",
   "won_pct": 79.49074
  },
+ "goredi": {
+  "amazon_only": true,
+  "asin": "B09PHJ8MGC",
+  "brand": "GOREDI",
+  "country": "CN",
+  "seller_name": "GOREDI-US",
+  "sellers": 1,
+  "top_seller": "AG0F646R0L5JJ",
+  "won_pct": 100.0
+ },
+ "gorich": {
+  "amazon_only": true,
+  "asin": "B079MFSX6Z",
+  "brand": "Gorich",
+  "country": "CN",
+  "seller_name": "G-Outdoors",
+  "sellers": 1,
+  "top_seller": "A2PLL6QK7LGHLZ",
+  "won_pct": 100.0
+ },
  "gorilla supply": {
   "amazon_only": false,
   "asin": "B0CMF2W2KW",
@@ -4129,6 +5269,16 @@
   "top_seller": "A399NNYMU9AVAY",
   "won_pct": 99.854164
  },
+ "gpc image": {
+  "amazon_only": false,
+  "asin": "B01H6XZU1M",
+  "brand": "GPC Image",
+  "country": "US",
+  "seller_name": "Ink account",
+  "sellers": 5,
+  "top_seller": "A3L1WYGRXTUVLF",
+  "won_pct": 40.559414
+ },
  "grandstream": {
   "amazon_only": false,
   "asin": "B0DPZSNL8K",
@@ -4139,6 +5289,16 @@
   "top_seller": "A38KVARTU7EAOF",
   "won_pct": 54.2037
  },
+ "granite ware": {
+  "amazon_only": false,
+  "asin": "B000RA3Z0K",
+  "brand": "Granite Ware",
+  "country": "US",
+  "seller_name": "Kwik Retail",
+  "sellers": 6,
+  "top_seller": "AZ3IOW8ZC7Q2O",
+  "won_pct": 46.877316
+ },
  "green star": {
   "amazon_only": false,
   "asin": "B0058JLBEW",
@@ -4148,6 +5308,16 @@
   "sellers": 1,
   "top_seller": "ANQ24N180K4IU",
   "won_pct": 97.71836
+ },
+ "greetinglife(グリーティングライフ)": {
+  "amazon_only": false,
+  "asin": "B0HBQ1L2H3",
+  "brand": "GreetingLife(グリーティングライフ)",
+  "country": "JP",
+  "seller_name": "Hello Mikan",
+  "sellers": 4,
+  "top_seller": "A3RVDH92LEA0EB",
+  "won_pct": 83.38733
  },
  "grizzly pet products": {
   "amazon_only": false,
@@ -4189,6 +5359,16 @@
   "top_seller": "A3UNC1K1I08OA1",
   "won_pct": 18.844908
  },
+ "gypsy quilter": {
+  "amazon_only": false,
+  "asin": "B08RD9C722",
+  "brand": "Gypsy Quilter",
+  "country": "US",
+  "seller_name": "Shop Notions",
+  "sellers": 8,
+  "top_seller": "A24SXDR1WDCSLK",
+  "won_pct": 43.431328
+ },
  "gzsh": {
   "amazon_only": true,
   "asin": "B0DP6HVZD8",
@@ -4208,6 +5388,26 @@
   "sellers": 4,
   "top_seller": "A1NV4KWVETXT4D",
   "won_pct": 61.012344
+ },
+ "haceryc": {
+  "amazon_only": true,
+  "asin": "B0HC5WDPR9",
+  "brand": "Haceryc",
+  "country": "CN",
+  "seller_name": "Haceryc",
+  "sellers": 1,
+  "top_seller": "A8L8145BS0U6M",
+  "won_pct": 100.0
+ },
+ "hagoromo": {
+  "amazon_only": false,
+  "asin": "B01HDNUXBW",
+  "brand": "Hagoromo",
+  "country": "KR",
+  "seller_name": "SEJONGMALL",
+  "sellers": 4,
+  "top_seller": "A3I15NI5R3MBNB",
+  "won_pct": 92.21682
  },
  "hahaland": {
   "amazon_only": true,
@@ -4299,6 +5499,16 @@
   "top_seller": "A18Z0TCR1RLUVF",
   "won_pct": 92.74537
  },
+ "happypo": {
+  "amazon_only": false,
+  "asin": "B07GBSQKL5",
+  "brand": "HappyPo",
+  "country": "US",
+  "seller_name": "HappyPo Products GmbH",
+  "sellers": 2,
+  "top_seller": "A17KCB7F0X2ZMC",
+  "won_pct": 82.8426
+ },
  "hardell": {
   "amazon_only": true,
   "asin": "B0G436NLTN",
@@ -4328,6 +5538,26 @@
   "sellers": 12,
   "top_seller": "ACNL0VARH4LBI",
   "won_pct": 33.699074
+ },
+ "hario": {
+  "amazon_only": false,
+  "asin": "B01IECMA1M",
+  "brand": "HARIO",
+  "country": "JP",
+  "seller_name": "RLC CO.,LTD JAPAN",
+  "sellers": 11,
+  "top_seller": "AHNUCA3AJA8CK",
+  "won_pct": 30.145832
+ },
+ "harris": {
+  "amazon_only": false,
+  "asin": "B07MS8C7LL",
+  "brand": "HARRIS",
+  "country": "US",
+  "seller_name": "ATREVO",
+  "sellers": 12,
+  "top_seller": "A25CYKBHDALWBK",
+  "won_pct": 35.68364
  },
  "harrison's bird foods": {
   "amazon_only": false,
@@ -4368,6 +5598,16 @@
   "sellers": 2,
   "top_seller": "A330ARAKE34KVU",
   "won_pct": 93.48843
+ },
+ "hdx": {
+  "amazon_only": false,
+  "asin": "B09PMNPMZY",
+  "brand": "HDX",
+  "country": "US",
+  "seller_name": "Birchshire",
+  "sellers": 10,
+  "top_seller": "A3OLYGEGN5TE2",
+  "won_pct": 61.729168
  },
  "hearthy foods": {
   "amazon_only": false,
@@ -4459,6 +5699,16 @@
   "top_seller": "A26A66JPQ71XI4",
   "won_pct": 43.797066
  },
+ "hestra": {
+  "amazon_only": false,
+  "asin": "B00HH33N8O",
+  "brand": "Hestra",
+  "country": "US",
+  "seller_name": "Hestra Gloves Official",
+  "sellers": 4,
+  "top_seller": "A3ICL5RFUD9H1B",
+  "won_pct": 54.97222
+ },
  "hi-tech": {
   "amazon_only": false,
   "asin": "B019YATN0O",
@@ -4468,6 +5718,16 @@
   "sellers": 1,
   "top_seller": "A2LNCY509J8KHJ",
   "won_pct": 100.0
+ },
+ "hiblow": {
+  "amazon_only": false,
+  "asin": "B00IASFPG8",
+  "brand": "Hiblow",
+  "country": "US",
+  "seller_name": "TradePros",
+  "sellers": 7,
+  "top_seller": "A1YM9WSKW41GK5",
+  "won_pct": 35.87654
  },
  "hieey": {
   "amazon_only": true,
@@ -4488,6 +5748,26 @@
   "sellers": 3,
   "top_seller": "A3PNUN7H1KV96E",
   "won_pct": 92.59182
+ },
+ "high road": {
+  "amazon_only": false,
+  "asin": "B0000UZ528",
+  "brand": "High Road",
+  "country": "US",
+  "seller_name": "High Road Organizers",
+  "sellers": 1,
+  "top_seller": "A3U1GDUUOHBU5Y",
+  "won_pct": 100.0
+ },
+ "higo no kami": {
+  "amazon_only": false,
+  "asin": "B00EU8MLQY",
+  "brand": "HIGO NO KAMI",
+  "country": "JP",
+  "seller_name": "YOROZUYA JAPAN 【Import Duty incl.】",
+  "sellers": 8,
+  "top_seller": "A3D3VH2RNBJ30R",
+  "won_pct": 83.00077
  },
  "hikari": {
   "amazon_only": false,
@@ -4519,6 +5799,16 @@
   "top_seller": "A2LJY16FZQYC38",
   "won_pct": 98.12191
  },
+ "hks": {
+  "amazon_only": false,
+  "asin": "B07JMLZM5Q",
+  "brand": "HKS",
+  "country": "US",
+  "seller_name": "ADC Retails",
+  "sellers": 9,
+  "top_seller": "A1XRRDOZEXT6R5",
+  "won_pct": 49.780865
+ },
  "hllnwb": {
   "amazon_only": true,
   "asin": "B0FV9B8RWP",
@@ -4527,6 +5817,16 @@
   "seller_name": "OHZH",
   "sellers": 1,
   "top_seller": "A2IR547UPDFGDC",
+  "won_pct": 100.0
+ },
+ "hlo lighting": {
+  "amazon_only": false,
+  "asin": "B01GKGHAJ6",
+  "brand": "HLO Lighting",
+  "country": "US",
+  "seller_name": "Holiday Lighting Outlet",
+  "sellers": 1,
+  "top_seller": "A23QWTRFL348OG",
   "won_pct": 100.0
  },
  "hmone": {
@@ -4599,6 +5899,16 @@
   "top_seller": "A1XME5V7EEICDB",
   "won_pct": 42.46528
  },
+ "homezy": {
+  "amazon_only": false,
+  "asin": "B0CFFBTTNJ",
+  "brand": "HOMEZY",
+  "country": "IN",
+  "seller_name": "MOHA TRADERS",
+  "sellers": 21,
+  "top_seller": "A3VDAPUMZNPQ0H",
+  "won_pct": 15.6049385
+ },
  "homy arty": {
   "amazon_only": true,
   "asin": "B0CC5HPPTN",
@@ -4619,6 +5929,16 @@
   "top_seller": "ATVPDKIKX0DER",
   "won_pct": 11.093364
  },
+ "honeyguaridan": {
+  "amazon_only": true,
+  "asin": "B0D4QCWM91",
+  "brand": "HoneyGuaridan",
+  "country": "HK",
+  "seller_name": "AIPETHK",
+  "sellers": 1,
+  "top_seller": "A2Z3UU8MHIZKCQ",
+  "won_pct": 100.0
+ },
  "hophorse fit": {
   "amazon_only": false,
   "asin": "B0GVYHN4SY",
@@ -4638,6 +5958,16 @@
   "sellers": 1,
   "top_seller": "A1X5VB13M06O56",
   "won_pct": 100.0
+ },
+ "hot world": {
+  "amazon_only": false,
+  "asin": "B073ZHH5ZW",
+  "brand": "Hot world",
+  "country": "US",
+  "seller_name": "MENARDS PRO SERVICES LLC",
+  "sellers": 24,
+  "top_seller": "A3V450B0HCA9ZX",
+  "won_pct": 36.925156
  },
  "hothands": {
   "amazon_only": false,
@@ -4709,6 +6039,16 @@
   "top_seller": "A322PT66PXHNK6",
   "won_pct": 54.5054
  },
+ "huggies ultraconfort": {
+  "amazon_only": true,
+  "asin": "B07JMM7SMS",
+  "brand": "Huggies UltraConfort",
+  "country": "HK",
+  "seller_name": "J&D Int. USA",
+  "sellers": 2,
+  "top_seller": "ATMF2AFOMI2H2",
+  "won_pct": 78.954475
+ },
  "humangear": {
   "amazon_only": false,
   "asin": "B077CQ467Z",
@@ -4738,6 +6078,26 @@
   "sellers": 1,
   "top_seller": "A3BFPRJML8HUXS",
   "won_pct": 100.0
+ },
+ "hydro dynamics": {
+  "amazon_only": false,
+  "asin": "B00CJIYPI4",
+  "brand": "HYDRO DYNAMICS",
+  "country": "US",
+  "seller_name": "THSHydro",
+  "sellers": 8,
+  "top_seller": "A34ZYRFBMEHIF5",
+  "won_pct": 49.96605
+ },
+ "hydro-gear": {
+  "amazon_only": false,
+  "asin": "B01MAV262S",
+  "brand": "Hydro-Gear",
+  "country": "US",
+  "seller_name": "E Stribute",
+  "sellers": 7,
+  "top_seller": "A1G2NZWFWD8BST",
+  "won_pct": 49.925156
  },
  "hydrojug": {
   "amazon_only": false,
@@ -4808,6 +6168,16 @@
   "sellers": 7,
   "top_seller": "ALF89L2DKORU2",
   "won_pct": 47.508488
+ },
+ "ilford": {
+  "amazon_only": false,
+  "asin": "B002IS0E76",
+  "brand": "Ilford",
+  "country": "US",
+  "seller_name": "CONTINENTAL SUPPLY",
+  "sellers": 9,
+  "top_seller": "ALUMRVS5CHL96",
+  "won_pct": 53.223766
  },
  "imipaw": {
   "amazon_only": true,
@@ -4919,6 +6289,16 @@
   "top_seller": "A3CXDCTU9MF8N",
   "won_pct": 49.685184
  },
+ "iris ohyama": {
+  "amazon_only": false,
+  "asin": "B004W4VDGA",
+  "brand": "Iris Ohyama",
+  "country": "JP",
+  "seller_name": "Thunder Japan",
+  "sellers": 6,
+  "top_seller": "AUBN54HLJKC0N",
+  "won_pct": 34.962963
+ },
  "iron bull strength": {
   "amazon_only": false,
   "asin": "B0DM9WFSHW",
@@ -4938,6 +6318,16 @@
   "sellers": 1,
   "top_seller": "A273TAR3MJML80",
   "won_pct": 100.0
+ },
+ "iroshizuku": {
+  "amazon_only": false,
+  "asin": "B0B72M4QG8",
+  "brand": "Iroshizuku",
+  "country": "JP",
+  "seller_name": "HAPPY SASHIMI",
+  "sellers": 5,
+  "top_seller": "A3UVC4W6KWSUPY",
+  "won_pct": 66.72376
  },
  "isinlive": {
   "amazon_only": true,
@@ -4959,6 +6349,16 @@
   "top_seller": "A17MLFLOLCLDB8",
   "won_pct": 98.43981
  },
+ "iulock": {
+  "amazon_only": true,
+  "asin": "B0B2MPW5QB",
+  "brand": "iulock",
+  "country": "HK",
+  "seller_name": "TALVTEC",
+  "sellers": 2,
+  "top_seller": "A3COSR0E5E5LGF",
+  "won_pct": 93.0625
+ },
  "ivtivfu": {
   "amazon_only": true,
   "asin": "B0CWXMN6NX",
@@ -4969,6 +6369,26 @@
   "top_seller": "A1GK6KB1784I1A",
   "won_pct": 65.168205
  },
+ "jack richeson": {
+  "amazon_only": false,
+  "asin": "B001DMMTJ4",
+  "brand": "Jack Richeson",
+  "country": "US",
+  "seller_name": "VirVentures",
+  "sellers": 7,
+  "top_seller": "A3SBDOAENTRT1F",
+  "won_pct": 60.317905
+ },
+ "jackson nemesis": {
+  "amazon_only": false,
+  "asin": "B06XT8465F",
+  "brand": "Jackson Nemesis",
+  "country": "US",
+  "seller_name": "Your Austin Store",
+  "sellers": 5,
+  "top_seller": "A4FKUX0RRJ699",
+  "won_pct": 69.58719
+ },
  "jacquard": {
   "amazon_only": false,
   "asin": "B0038DBQ54",
@@ -4978,6 +6398,16 @@
   "sellers": 12,
   "top_seller": "A3G2RBEZBLAJ53",
   "won_pct": 47.867283
+ },
+ "jada": {
+  "amazon_only": false,
+  "asin": "B0FVBFT2L6",
+  "brand": "Jada",
+  "country": "US",
+  "seller_name": "Ardent Wholesale",
+  "sellers": 9,
+  "top_seller": "A15IBQIC022W2F",
+  "won_pct": 34.672066
  },
  "jaenmsa": {
   "amazon_only": true,
@@ -5049,6 +6479,16 @@
   "top_seller": "A39U7AW8SHJO1P",
   "won_pct": 48.2446
  },
+ "jennifers mosaics": {
+  "amazon_only": false,
+  "asin": "B004BNCPY6",
+  "brand": "Jennifers Mosaics",
+  "country": "US",
+  "seller_name": "Wonder Wholesale Deals",
+  "sellers": 8,
+  "top_seller": "AEB5KF8DEYKV8",
+  "won_pct": 42.411266
+ },
  "jerky.com": {
   "amazon_only": false,
   "asin": "B012BA0VSM",
@@ -5068,6 +6508,16 @@
   "sellers": 2,
   "top_seller": "A3R7YHEE4KKKIP",
   "won_pct": 98.31713
+ },
+ "jill": {
+  "amazon_only": false,
+  "asin": "B073G288S7",
+  "brand": "JILL",
+  "country": "US",
+  "seller_name": "Undersun Premium Suppliers",
+  "sellers": 5,
+  "top_seller": "ASB84ZRP8GKI1",
+  "won_pct": 58.33256
  },
  "jinxuantang": {
   "amazon_only": true,
@@ -5089,6 +6539,16 @@
   "top_seller": "A25A1TC9EJB0AZ",
   "won_pct": 23.519289
  },
+ "jobsonslates": {
+  "amazon_only": true,
+  "asin": "B0F53L9JQH",
+  "brand": "Jobsonslates",
+  "country": "CN",
+  "seller_name": "lifenghlmz",
+  "sellers": 2,
+  "top_seller": "A3IR24L5AJF6C5",
+  "won_pct": 99.861885
+ },
  "joejoy": {
   "amazon_only": true,
   "asin": "B08VDL6LS6",
@@ -5097,6 +6557,16 @@
   "seller_name": "consent",
   "sellers": 1,
   "top_seller": "A1HR0I5KNMD6FN",
+  "won_pct": 100.0
+ },
+ "john deere": {
+  "amazon_only": false,
+  "asin": "B00852EALK",
+  "brand": "John Deere",
+  "country": "US",
+  "seller_name": "Heyesaki",
+  "sellers": 1,
+  "top_seller": "A122M96HB939J5",
   "won_pct": 100.0
  },
  "josmimic": {
@@ -5158,6 +6628,16 @@
   "sellers": 1,
   "top_seller": "ABYARX8PEMF3G",
   "won_pct": 100.0
+ },
+ "jp": {
+  "amazon_only": false,
+  "asin": "B0BBPJBG5K",
+  "brand": "JP",
+  "country": "US",
+  "seller_name": "A/C SmartChoice【S/N Recorded】",
+  "sellers": 3,
+  "top_seller": "A30Y7BR868UYF7",
+  "won_pct": 46.091824
  },
  "jt eaton": {
   "amazon_only": false,
@@ -5248,6 +6728,16 @@
   "sellers": 2,
   "top_seller": "A3TFD5FEZ99HNZ",
   "won_pct": 73.80927
+ },
+ "karen kay buckley": {
+  "amazon_only": false,
+  "asin": "B00580A138",
+  "brand": "Karen Kay Buckley",
+  "country": "US",
+  "seller_name": "Alter Vega",
+  "sellers": 7,
+  "top_seller": "A2L6LRE9FQSV40",
+  "won_pct": 60.214508
  },
  "kastking": {
   "amazon_only": true,
@@ -5369,6 +6859,16 @@
   "top_seller": "AXEOPIYA1GJUA",
   "won_pct": 53.65626
  },
+ "kester": {
+  "amazon_only": false,
+  "asin": "B00068IJPO",
+  "brand": "Kester",
+  "country": "US",
+  "seller_name": "CONCORDE ELECTRONICS",
+  "sellers": 5,
+  "top_seller": "A2IL677NNIZGYV",
+  "won_pct": 76.59182
+ },
  "ketar": {
   "amazon_only": false,
   "asin": "B08R3ZNG1B",
@@ -5449,6 +6949,16 @@
   "top_seller": "A1AUFI5NHGNZ61",
   "won_pct": 63.852627
  },
+ "kinesis yoga": {
+  "amazon_only": false,
+  "asin": "B06WD3HGJX",
+  "brand": "Kinesis Yoga",
+  "country": "US",
+  "seller_name": "Imspiring",
+  "sellers": 1,
+  "top_seller": "A3UOTU9Q0C77GD",
+  "won_pct": 100.0
+ },
  "king": {
   "amazon_only": false,
   "asin": "B07V96KH7M",
@@ -5499,6 +7009,16 @@
   "top_seller": "A1M48YLPLLBEIR",
   "won_pct": 100.0
  },
+ "kitaboshi": {
+  "amazon_only": false,
+  "asin": "B08C11C5F8",
+  "brand": "Kitaboshi",
+  "country": "JP",
+  "seller_name": "DigMartJP",
+  "sellers": 16,
+  "top_seller": "AZ063PEK73XJJ",
+  "won_pct": 32.661266
+ },
  "kitsure": {
   "amazon_only": true,
   "asin": "B0DYMVRN8N",
@@ -5529,6 +7049,16 @@
   "top_seller": "A29PPR04VJLIE5",
   "won_pct": 99.824844
  },
+ "kleenguard": {
+  "amazon_only": false,
+  "asin": "B082MSS522",
+  "brand": "KLEENGUARD",
+  "country": "US",
+  "seller_name": "Your Austin Store",
+  "sellers": 6,
+  "top_seller": "A4FKUX0RRJ699",
+  "won_pct": 51.89352
+ },
  "klever kutter": {
   "amazon_only": false,
   "asin": "B084GSTQPX",
@@ -5558,6 +7088,16 @@
   "sellers": 2,
   "top_seller": "A2WM2XJVDHYO0",
   "won_pct": 94.93519
+ },
+ "knitter's pride": {
+  "amazon_only": false,
+  "asin": "B01M07BL7N",
+  "brand": "Knitter's Pride",
+  "country": "US",
+  "seller_name": "Shop Notions",
+  "sellers": 5,
+  "top_seller": "A24SXDR1WDCSLK",
+  "won_pct": 71.266205
  },
  "koala paper": {
   "amazon_only": false,
@@ -5609,6 +7149,16 @@
   "top_seller": "A2L6SWOP0I3NUV",
   "won_pct": 24.152006
  },
+ "kool stop": {
+  "amazon_only": false,
+  "asin": "B001AYML7K",
+  "brand": "Kool Stop",
+  "country": "US",
+  "seller_name": "Trail This",
+  "sellers": 2,
+  "top_seller": "A2RNBXAVQ4OOHG",
+  "won_pct": 68.16821
+ },
  "kosmos q": {
   "amazon_only": false,
   "asin": "B076B7X745",
@@ -5618,6 +7168,16 @@
   "sellers": 3,
   "top_seller": "A354FCSUWANHLF",
   "won_pct": 89.23071
+ },
+ "koyo orient japan co.,ltd.": {
+  "amazon_only": false,
+  "asin": "B09J94Y744",
+  "brand": "KOYO ORIENT JAPAN CO.,LTD.",
+  "country": "US",
+  "seller_name": "Classic Essential Brands",
+  "sellers": 10,
+  "top_seller": "AQFNQQB2YIXO3",
+  "won_pct": 26.55324
  },
  "kpop heaven": {
   "amazon_only": false,
@@ -5629,6 +7189,16 @@
   "top_seller": "A3O40YB8JE8SDT",
   "won_pct": 22.46682
  },
+ "krati exports": {
+  "amazon_only": false,
+  "asin": "B09YNSPFJV",
+  "brand": "Krati Exports",
+  "country": "IN",
+  "seller_name": "Shree expo Inc",
+  "sellers": 5,
+  "top_seller": "A2XRLQ8GV8ZTWU",
+  "won_pct": 45.771606
+ },
  "kropbom": {
   "amazon_only": true,
   "asin": "B0GH6TT52F",
@@ -5638,6 +7208,26 @@
   "sellers": 1,
   "top_seller": "A2NON0WO45RIN1",
   "won_pct": 100.0
+ },
+ "krosa": {
+  "amazon_only": true,
+  "asin": "B09MCL1CQM",
+  "brand": "krosa",
+  "country": "HK",
+  "seller_name": "Jayvens",
+  "sellers": 1,
+  "top_seller": "A2AZJCFH3IFIOC",
+  "won_pct": 100.0
+ },
+ "ktm": {
+  "amazon_only": false,
+  "asin": "B07H1KNZWF",
+  "brand": "KTM",
+  "country": "US",
+  "seller_name": "Pags Powersports",
+  "sellers": 7,
+  "top_seller": "AWH1WR5M0ODD9",
+  "won_pct": 90.42978
  },
  "kuhn rikon": {
   "amazon_only": false,
@@ -5698,6 +7288,16 @@
   "sellers": 17,
   "top_seller": "AYRCZ90M2OD6P",
   "won_pct": 21.12423
+ },
+ "kuru toga": {
+  "amazon_only": false,
+  "asin": "B0F1D24SFT",
+  "brand": "Kuru Toga",
+  "country": "JP",
+  "seller_name": "KOCORONO HOUSE",
+  "sellers": 8,
+  "top_seller": "A1U44ZUNDULUWG",
+  "won_pct": 37.46991
  },
  "kwik wire": {
   "amazon_only": false,
@@ -5799,6 +7399,16 @@
   "top_seller": "A208NATLN9W7P5",
   "won_pct": 100.0
  },
+ "le pen": {
+  "amazon_only": false,
+  "asin": "B01N14P6L6",
+  "brand": "Le Pen",
+  "country": "JP",
+  "seller_name": "OSTFAM",
+  "sellers": 7,
+  "top_seller": "A2P3OHQVOWAH2S",
+  "won_pct": 44.083332
+ },
  "le'raze": {
   "amazon_only": false,
   "asin": "B06Y17858J",
@@ -5859,6 +7469,16 @@
   "top_seller": "AIVNKK5E0ABND",
   "won_pct": 100.0
  },
+ "leki": {
+  "amazon_only": false,
+  "asin": "B0029CHE3I",
+  "brand": "LEKI",
+  "country": "DE",
+  "seller_name": "intervisio-shop",
+  "sellers": 8,
+  "top_seller": "A2WU79CV5BYKXK",
+  "won_pct": 34.12114
+ },
  "lemax": {
   "amazon_only": false,
   "asin": "B01MXE5HYA",
@@ -5899,6 +7519,16 @@
   "top_seller": "A1YCMDUOW4P9DE",
   "won_pct": 100.0
  },
+ "leuchtturm1917": {
+  "amazon_only": false,
+  "asin": "B002TSIMW4",
+  "brand": "LEUCHTTURM1917",
+  "country": "US",
+  "seller_name": "LIGHTHOUSE PUBLICATIONS, INC.",
+  "sellers": 5,
+  "top_seller": "A2LB5I1U16RCD4",
+  "won_pct": 48.685955
+ },
  "liberfeel": {
   "amazon_only": true,
   "asin": "B0HMHSY3BL",
@@ -5907,6 +7537,16 @@
   "seller_name": "Liberfeel",
   "sellers": 1,
   "top_seller": "A3H21ACLOQT93R",
+  "won_pct": 100.0
+ },
+ "lifetrim": {
+  "amazon_only": false,
+  "asin": "B0CKTX5LFX",
+  "brand": "LifeTrim",
+  "country": "US",
+  "seller_name": "Kiggos",
+  "sellers": 1,
+  "top_seller": "AKA6Q1L336CIG",
   "won_pct": 100.0
  },
  "lift": {
@@ -5949,6 +7589,16 @@
   "top_seller": "ANSSUHP7HNEWB",
   "won_pct": 42.738426
  },
+ "lindor": {
+  "amazon_only": false,
+  "asin": "B07SR6QLVS",
+  "brand": "Lindor",
+  "country": "US",
+  "seller_name": "ZK-INC",
+  "sellers": 3,
+  "top_seller": "A2BHMA3GTYX2GC",
+  "won_pct": 4.091049
+ },
  "lindt": {
   "amazon_only": false,
   "asin": "B00654DUJI",
@@ -5968,6 +7618,16 @@
   "sellers": 10,
   "top_seller": "A3TI0JB352VNFP",
   "won_pct": 69.97608
+ },
+ "link dream": {
+  "amazon_only": true,
+  "asin": "B0D46VMX32",
+  "brand": "Link Dream",
+  "country": "CN",
+  "seller_name": "yaanl",
+  "sellers": 1,
+  "top_seller": "A1OUG9Z8HGSQG9",
+  "won_pct": 100.0
  },
  "linkdocs": {
   "amazon_only": false,
@@ -6149,6 +7809,26 @@
   "top_seller": "A1LXA4W4LHBX4Y",
   "won_pct": 71.951385
  },
+ "magna-glide": {
+  "amazon_only": false,
+  "asin": "B003P5CPB4",
+  "brand": "Magna-Glide",
+  "country": "US",
+  "seller_name": "Universal Sewing Supply",
+  "sellers": 8,
+  "top_seller": "A2IGZ09LPUKLVH",
+  "won_pct": 50.85262
+ },
+ "maisto": {
+  "amazon_only": false,
+  "asin": "B01C8WY9A4",
+  "brand": "Maisto",
+  "country": "US",
+  "seller_name": "K&R Deals",
+  "sellers": 5,
+  "top_seller": "A3EAZUK8M4N7WA",
+  "won_pct": 47.65355
+ },
  "makedo": {
   "amazon_only": false,
   "asin": "B08X4ZJQT2",
@@ -6168,6 +7848,26 @@
   "sellers": 5,
   "top_seller": "A16T5LELTUDHM9",
   "won_pct": 95.479935
+ },
+ "mansfield": {
+  "amazon_only": false,
+  "asin": "B0113QEFS2",
+  "brand": "Mansfield",
+  "country": "US",
+  "seller_name": "EstBuy Trading",
+  "sellers": 5,
+  "top_seller": "A9PNVEYVLGW7N",
+  "won_pct": 49.986885
+ },
+ "mapei": {
+  "amazon_only": false,
+  "asin": "B0DC1KZ3G4",
+  "brand": "Mapei",
+  "country": "US",
+  "seller_name": "Certified Wholesale Supply",
+  "sellers": 9,
+  "top_seller": "A1L987OQZSDIXN",
+  "won_pct": 30.552467
  },
  "marlig industries": {
   "amazon_only": false,
@@ -6209,6 +7909,16 @@
   "top_seller": "A1RYP75HASDMLC",
   "won_pct": 71.71605
  },
+ "marvy uchida": {
+  "amazon_only": false,
+  "asin": "B005987DYE",
+  "brand": "Marvy Uchida",
+  "country": "US",
+  "seller_name": "BestSource OfficeSupplies",
+  "sellers": 8,
+  "top_seller": "A3G2RBEZBLAJ53",
+  "won_pct": 24.280092
+ },
  "marwan sports": {
   "amazon_only": false,
   "asin": "B09JVGBFKH",
@@ -6229,6 +7939,16 @@
   "top_seller": "A10F9OQ3GVL66T",
   "won_pct": 96.36806
  },
+ "masterpieces": {
+  "amazon_only": false,
+  "asin": "B0829CWWCC",
+  "brand": "Masterpieces",
+  "country": "US",
+  "seller_name": "Zero Pack",
+  "sellers": 6,
+  "top_seller": "A15ZGM5WL7XH3P",
+  "won_pct": 34.021603
+ },
  "masterson": {
   "amazon_only": false,
   "asin": "B000C18GTE",
@@ -6248,6 +7968,36 @@
   "sellers": 2,
   "top_seller": "A1L4ZFAXR6JLXG",
   "won_pct": 99.79784
+ },
+ "maxi": {
+  "amazon_only": false,
+  "asin": "B083FJWMBX",
+  "brand": "Maxi",
+  "country": "US",
+  "seller_name": "The Fitter Critter",
+  "sellers": 18,
+  "top_seller": "A3V0TGU62IMMRI",
+  "won_pct": 46.29784
+ },
+ "maxi-guard": {
+  "amazon_only": false,
+  "asin": "B08DG796BW",
+  "brand": "Maxi-Guard",
+  "country": "US",
+  "seller_name": "GNS Products Limited",
+  "sellers": 6,
+  "top_seller": "A3C4EEF1TM2LGE",
+  "won_pct": 41.108025
+ },
+ "maximum entertainment": {
+  "amazon_only": false,
+  "asin": "B0DFX3DQLY",
+  "brand": "Maximum Entertainment",
+  "country": "US",
+  "seller_name": "The Great Choice Seller",
+  "sellers": 11,
+  "top_seller": "A2J8TSIWM8QVDG",
+  "won_pct": 28.131172
  },
  "mayco": {
   "amazon_only": false,
@@ -6319,6 +8069,16 @@
   "top_seller": "A3KQ8DTOXECPV",
   "won_pct": 81.42593
  },
+ "medicom": {
+  "amazon_only": false,
+  "asin": "B0FF993TQ6",
+  "brand": "medicom",
+  "country": "JP",
+  "seller_name": "Ninja Express",
+  "sellers": 4,
+  "top_seller": "ASJYOOTY48U8O",
+  "won_pct": 81.70911
+ },
  "medinatura": {
   "amazon_only": false,
   "asin": "B08BJCBJGD",
@@ -6357,6 +8117,16 @@
   "seller_name": "Meikulermall",
   "sellers": 1,
   "top_seller": "A2F06A1DTVXHL7",
+  "won_pct": 100.0
+ },
+ "mellobello": {
+  "amazon_only": true,
+  "asin": "B0FJ2W9F1Q",
+  "brand": "mellobello",
+  "country": "CN",
+  "seller_name": "Mellobello",
+  "sellers": 1,
+  "top_seller": "A21KJ4CIC4ADSU",
   "won_pct": 100.0
  },
  "menzerna": {
@@ -6399,6 +8169,26 @@
   "top_seller": "A1KWJVS57NX03I",
   "won_pct": 44.472992
  },
+ "merck": {
+  "amazon_only": false,
+  "asin": "B000HHSHI8",
+  "brand": "MERCK",
+  "country": "US",
+  "seller_name": "Midwest Ag Supply LLC",
+  "sellers": 3,
+  "top_seller": "A3PELWCCIJ322O",
+  "won_pct": 57.221447
+ },
+ "merge games": {
+  "amazon_only": false,
+  "asin": "B09CHR6BD3",
+  "brand": "Merge Games",
+  "country": "US",
+  "seller_name": "DealTavern USA (Serial Numbers Recorded)",
+  "sellers": 4,
+  "top_seller": "A19MO7RU63SWGR",
+  "won_pct": 32.246914
+ },
  "meuymeu": {
   "amazon_only": true,
   "asin": "B0H69KTP71",
@@ -6408,6 +8198,26 @@
   "sellers": 1,
   "top_seller": "A26GZ09OHS3GZP",
   "won_pct": 100.0
+ },
+ "mfeesyob": {
+  "amazon_only": true,
+  "asin": "B0DD2VWL3L",
+  "brand": "MFEESYOB",
+  "country": "CN",
+  "seller_name": "Xingyc-Tech",
+  "sellers": 2,
+  "top_seller": "A1DRKC7SGSJHIB",
+  "won_pct": 63.25154
+ },
+ "mg": {
+  "amazon_only": false,
+  "asin": "B0B353CYST",
+  "brand": "MG",
+  "country": "US",
+  "seller_name": "Clicknpak (Serial Numbers Recorded)",
+  "sellers": 2,
+  "top_seller": "A3PE9OVK81Q8LB",
+  "won_pct": 44.491512
  },
  "mg chemicals": {
   "amazon_only": false,
@@ -6429,6 +8239,16 @@
   "top_seller": "A2LAQCGO768CFF",
   "won_pct": 36.281635
  },
+ "michigan motorsports": {
+  "amazon_only": false,
+  "asin": "B08LW4H26W",
+  "brand": "Michigan Motorsports",
+  "country": "US",
+  "seller_name": "Michigan Motorsports",
+  "sellers": 2,
+  "top_seller": "AZ0MQOUK533GU",
+  "won_pct": 56.89969
+ },
  "micro ingredients": {
   "amazon_only": false,
   "asin": "B08PY5ZJTX",
@@ -6449,6 +8269,16 @@
   "top_seller": "A7O51HGOUZ91S",
   "won_pct": 67.26003
  },
+ "microdyn": {
+  "amazon_only": false,
+  "asin": "B07FBBPF7N",
+  "brand": "microdyn",
+  "country": "MX",
+  "seller_name": "Nestua",
+  "sellers": 10,
+  "top_seller": "A1CFI7YDP4RQC5",
+  "won_pct": 39.289352
+ },
  "microjig": {
   "amazon_only": false,
   "asin": "B0D6RYQWXQ",
@@ -6458,6 +8288,16 @@
   "sellers": 4,
   "top_seller": "A2M6TE0A199TV4",
   "won_pct": 88.049385
+ },
+ "midori": {
+  "amazon_only": false,
+  "asin": "B0BT489BJ8",
+  "brand": "Midori",
+  "country": "JP",
+  "seller_name": "BEAUTY & YOUTH STORE",
+  "sellers": 8,
+  "top_seller": "A6B4SLY48X5P7",
+  "won_pct": 22.527779
  },
  "midwest snips": {
   "amazon_only": false,
@@ -6489,6 +8329,16 @@
   "top_seller": "A29P802DGSGI7W",
   "won_pct": 100.0
  },
+ "mika and sammy's gourmet pet treats": {
+  "amazon_only": false,
+  "asin": "B08W3YMFVP",
+  "brand": "Mika and Sammy's Gourmet Pet Treats",
+  "country": "US",
+  "seller_name": "Endlessmart",
+  "sellers": 13,
+  "top_seller": "A3DSQ0IUPNA58P",
+  "won_pct": 41.354168
+ },
  "mike holt enterprises": {
   "amazon_only": false,
   "asin": "1960005901",
@@ -6519,6 +8369,16 @@
   "top_seller": "AWTAZK1P0JCKQ",
   "won_pct": 100.0
  },
+ "miracle-gro": {
+  "amazon_only": false,
+  "asin": "B07PPVPFRX",
+  "brand": "Miracle-Gro",
+  "country": "US",
+  "seller_name": "SportingDoc",
+  "sellers": 10,
+  "top_seller": "A5W198TSQJIXA",
+  "won_pct": 34.364197
+ },
  "misfans": {
   "amazon_only": true,
   "asin": "B0F5N62CZS",
@@ -6548,6 +8408,16 @@
   "sellers": 1,
   "top_seller": "A2LR08Q3PF8KCD",
   "won_pct": 100.0
+ },
+ "modtion": {
+  "amazon_only": false,
+  "asin": "B0FV3SL1PH",
+  "brand": "MODTION",
+  "country": "US",
+  "seller_name": "Sellcros USA",
+  "sellers": 3,
+  "top_seller": "A3NTQB7LYMSJ7E",
+  "won_pct": 86.892746
  },
  "moenich coins & collectibles": {
   "amazon_only": false,
@@ -6689,6 +8559,16 @@
   "top_seller": "A3AJIXSCMJU12Y",
   "won_pct": 100.0
  },
+ "mpc": {
+  "amazon_only": false,
+  "asin": "B00B4UKLEK",
+  "brand": "MPC",
+  "country": "US",
+  "seller_name": "BEYOND YOUR HOME",
+  "sellers": 4,
+  "top_seller": "A2FQL10UCAZUR8",
+  "won_pct": 61.665123
+ },
  "mr zogs sex wax": {
   "amazon_only": false,
   "asin": "B08745X2HY",
@@ -6738,6 +8618,16 @@
   "sellers": 1,
   "top_seller": "AYA3HOWFZ0YB7",
   "won_pct": 73.83756
+ },
+ "msa": {
+  "amazon_only": false,
+  "asin": "B00QXU27BQ",
+  "brand": "MSA",
+  "country": "US",
+  "seller_name": "Homegoods Shop",
+  "sellers": 12,
+  "top_seller": "A1BHSMIW6A86AG",
+  "won_pct": 24.996914
  },
  "mudtools": {
   "amazon_only": false,
@@ -6799,6 +8689,16 @@
   "top_seller": "A3LQ708Y3Z2IJP",
   "won_pct": 55.618828
  },
+ "muzzy": {
+  "amazon_only": false,
+  "asin": "B0197DB61M",
+  "brand": "Muzzy",
+  "country": "US",
+  "seller_name": "Forza Sports",
+  "sellers": 5,
+  "top_seller": "A6R3MV8PEIEMD",
+  "won_pct": 88.30787
+ },
  "mxvol": {
   "amazon_only": true,
   "asin": "B0G2XKYJ8D",
@@ -6808,6 +8708,26 @@
   "sellers": 2,
   "top_seller": "A34UCB5OEDAUBW",
   "won_pct": 84.84953
+ },
+ "my party shirt": {
+  "amazon_only": false,
+  "asin": "B00FH7OT0I",
+  "brand": "My Party Shirt",
+  "country": "US",
+  "seller_name": "Gadgets Experience",
+  "sellers": 22,
+  "top_seller": "A3DZUTDOPDUEF2",
+  "won_pct": 37.724537
+ },
+ "mycartridge": {
+  "amazon_only": false,
+  "asin": "B0D7L9R8PV",
+  "brand": "myCartridge",
+  "country": "HK",
+  "seller_name": "InkDepot Co., Limited",
+  "sellers": 3,
+  "top_seller": "A1DAAIIYGENO9Y",
+  "won_pct": 38.17207
  },
  "mycartridge suprint": {
   "amazon_only": true,
@@ -6848,6 +8768,16 @@
   "sellers": 2,
   "top_seller": "A387PXJDUHUUXC",
   "won_pct": 65.80788
+ },
+ "mölnlycke": {
+  "amazon_only": false,
+  "asin": "B001SIH9VQ",
+  "brand": "Mölnlycke",
+  "country": "US",
+  "seller_name": "Preferred Pharmacy Plus",
+  "sellers": 20,
+  "top_seller": "A7H37HS2706TH",
+  "won_pct": 32.881172
  },
  "n&d": {
   "amazon_only": false,
@@ -6898,6 +8828,16 @@
   "sellers": 1,
   "top_seller": "A2GB0T0Z517LEH",
   "won_pct": 100.0
+ },
+ "nalgene": {
+  "amazon_only": false,
+  "asin": "B0BS1MFP6Z",
+  "brand": "Nalgene",
+  "country": "US",
+  "seller_name": "SB Outdoor",
+  "sellers": 10,
+  "top_seller": "A2KSBKZ7ZUNY2T",
+  "won_pct": 21.704475
  },
  "namsan": {
   "amazon_only": true,
@@ -7029,6 +8969,26 @@
   "top_seller": "A1XM2ILDPKFASW",
   "won_pct": 98.15201
  },
+ "new era": {
+  "amazon_only": false,
+  "asin": "B07FDRHFWM",
+  "brand": "New Era",
+  "country": "US",
+  "seller_name": "Brothers 441 Brands",
+  "sellers": 15,
+  "top_seller": "A2EFU3OG2NJH8W",
+  "won_pct": 20.517748
+ },
+ "new life spectrum": {
+  "amazon_only": false,
+  "asin": "B077MRGYPD",
+  "brand": "New Life Spectrum",
+  "country": "US",
+  "seller_name": "Hour Loop",
+  "sellers": 8,
+  "top_seller": "A1TWYVWG4QDVKK",
+  "won_pct": 45.746143
+ },
  "newray": {
   "amazon_only": false,
   "asin": "B0C6TBH38S",
@@ -7038,6 +8998,16 @@
   "sellers": 13,
   "top_seller": "A1TWYVWG4QDVKK",
   "won_pct": 27.335648
+ },
+ "nexgen": {
+  "amazon_only": false,
+  "asin": "B084DCCLTF",
+  "brand": "Nexgen",
+  "country": "US",
+  "seller_name": "NexGen Global",
+  "sellers": 1,
+  "top_seller": "A1TJ85UAQF97B6",
+  "won_pct": 100.0
  },
  "nextdaylabels": {
   "amazon_only": false,
@@ -7129,6 +9099,16 @@
   "top_seller": "A3C6CPVE8LDG5F",
   "won_pct": 74.46142
  },
+ "nitro": {
+  "amazon_only": false,
+  "asin": "B01NCYQHMQ",
+  "brand": "NITRO",
+  "country": "US",
+  "seller_name": "Outdoor Daily CRAM",
+  "sellers": 36,
+  "top_seller": "A2JYB0NCD0A5QB",
+  "won_pct": 13.353395
+ },
  "nitto": {
   "amazon_only": false,
   "asin": "B0D72CMQZM",
@@ -7159,6 +9139,16 @@
   "top_seller": "A1KWJVS57NX03I",
   "won_pct": 74.06944
  },
+ "noodler's": {
+  "amazon_only": false,
+  "asin": "B000MVZ2E6",
+  "brand": "NOODLER'S",
+  "country": "US",
+  "seller_name": "BIGFLY",
+  "sellers": 7,
+  "top_seller": "A2UDNPGKURPVSY",
+  "won_pct": 36.90355
+ },
  "nootie": {
   "amazon_only": false,
   "asin": "B08DG5TCLT",
@@ -7179,6 +9169,16 @@
   "top_seller": "A2UDNPGKURPVSY",
   "won_pct": 57.98534
  },
+ "novacan industries": {
+  "amazon_only": false,
+  "asin": "B000N6KR90",
+  "brand": "Novacan Industries",
+  "country": "US",
+  "seller_name": "Stop Shop Llc",
+  "sellers": 13,
+  "top_seller": "AODDWF4Y9OZVT",
+  "won_pct": 37.713734
+ },
  "numhosai": {
   "amazon_only": true,
   "asin": "B0HCBWBGMJ",
@@ -7198,6 +9198,16 @@
   "sellers": 15,
   "top_seller": "A1NXNQNJRGVNQ",
   "won_pct": 38.863426
+ },
+ "nurturecalm 24/7": {
+  "amazon_only": false,
+  "asin": "B00IUJDROY",
+  "brand": "NurtureCALM 24/7",
+  "country": "US",
+  "seller_name": "Kwik Retail",
+  "sellers": 10,
+  "top_seller": "AZ3IOW8ZC7Q2O",
+  "won_pct": 28.35031
  },
  "nutribullet": {
   "amazon_only": false,
@@ -7239,6 +9249,16 @@
   "top_seller": "A325Z71X4X0G7J",
   "won_pct": 100.0
  },
+ "odi": {
+  "amazon_only": false,
+  "asin": "B07FB4WWZW",
+  "brand": "Odi",
+  "country": "US",
+  "seller_name": "Avid Cycles",
+  "sellers": 7,
+  "top_seller": "A17WVCKSHX0ZX6",
+  "won_pct": 73.15586
+ },
  "oemtools": {
   "amazon_only": false,
   "asin": "B08XN7576H",
@@ -7279,6 +9299,26 @@
   "top_seller": "AREGJ1F7EEAFV",
   "won_pct": 49.128086
  },
+ "old dutch international": {
+  "amazon_only": false,
+  "asin": "B07NQ13MKH",
+  "brand": "Old Dutch International",
+  "country": "US",
+  "seller_name": "Zrappy",
+  "sellers": 6,
+  "top_seller": "A1W8KC24W2WLNI",
+  "won_pct": 84.34953
+ },
+ "old timer": {
+  "amazon_only": false,
+  "asin": "B0DP5QDWYT",
+  "brand": "Old Timer",
+  "country": "US",
+  "seller_name": "Stealth Rabbit",
+  "sellers": 11,
+  "top_seller": "A2M1W6RQC7V8KB",
+  "won_pct": 33.440586
+ },
  "olfa": {
   "amazon_only": false,
   "asin": "B000BNLLHW",
@@ -7288,6 +9328,16 @@
   "sellers": 8,
   "top_seller": "A2MP5F2KKFKPYI",
   "won_pct": 73.91281
+ },
+ "omega one": {
+  "amazon_only": false,
+  "asin": "B002JB7VPU",
+  "brand": "Omega One",
+  "country": "US",
+  "seller_name": "One Way Pet",
+  "sellers": 3,
+  "top_seller": "A2A02U6YIW6LGE",
+  "won_pct": 62.676697
  },
  "one beat": {
   "amazon_only": true,
@@ -7319,6 +9369,16 @@
   "top_seller": "AJB0RFCBIHUOY",
   "won_pct": 86.84491
  },
+ "oniguard": {
+  "amazon_only": false,
+  "asin": "B0CN5CGV7S",
+  "brand": "Oniguard",
+  "country": null,
+  "seller_name": null,
+  "sellers": 0,
+  "top_seller": null,
+  "won_pct": null
+ },
  "ooly": {
   "amazon_only": false,
   "asin": "B09C3RSG6W",
@@ -7338,6 +9398,16 @@
   "sellers": 2,
   "top_seller": "A1ACPWUUVNDD75",
   "won_pct": 95.294754
+ },
+ "openroad": {
+  "amazon_only": true,
+  "asin": "B081SQ51JF",
+  "brand": "OPENROAD",
+  "country": "HK",
+  "seller_name": "OPENROAD-4WD",
+  "sellers": 1,
+  "top_seller": "AEJIOZ5NYY961",
+  "won_pct": 100.0
  },
  "opinel": {
   "amazon_only": false,
@@ -7389,6 +9459,16 @@
   "top_seller": "A2CNAL74DCBZ71",
   "won_pct": 75.69676
  },
+ "orijen": {
+  "amazon_only": false,
+  "asin": "B07ZZL5ZQV",
+  "brand": "ORIJEN",
+  "country": "US",
+  "seller_name": "Spray and Pray LLC",
+  "sellers": 9,
+  "top_seller": "AT49NB6OPEIMC",
+  "won_pct": 46.54938
+ },
  "orion motor tech": {
   "amazon_only": true,
   "asin": "B01FW3U26G",
@@ -7399,6 +9479,16 @@
   "top_seller": "A1R5RH6SRZN4Q4",
   "won_pct": 100.0
  },
+ "ortiny": {
+  "amazon_only": true,
+  "asin": "B0FHN8G21S",
+  "brand": "Ortiny",
+  "country": "CN",
+  "seller_name": "lvzhaoshi",
+  "sellers": 2,
+  "top_seller": "A3KHR27SMW3X94",
+  "won_pct": 69.99229
+ },
  "ortri": {
   "amazon_only": true,
   "asin": "B0FKNC6ZNR",
@@ -7408,6 +9498,16 @@
   "sellers": 1,
   "top_seller": "A14JJY9H721646",
   "won_pct": 97.527
+ },
+ "osi": {
+  "amazon_only": false,
+  "asin": "B08JP18Z98",
+  "brand": "OSI",
+  "country": "US",
+  "seller_name": "BEYOND YOUR HOME",
+  "sellers": 8,
+  "top_seller": "A2FQL10UCAZUR8",
+  "won_pct": 40.904324
  },
  "osk": {
   "amazon_only": false,
@@ -7509,6 +9609,36 @@
   "top_seller": "A3OX7DKNIG05LV",
   "won_pct": 100.0
  },
+ "paine's": {
+  "amazon_only": false,
+  "asin": "B017ZFDI24",
+  "brand": "Paine's",
+  "country": "US",
+  "seller_name": "Kaizen8",
+  "sellers": 7,
+  "top_seller": "A19F6PAPNJBCO3",
+  "won_pct": 62.54784
+ },
+ "paint puck": {
+  "amazon_only": false,
+  "asin": "B0CMY4SNVS",
+  "brand": "Paint Puck",
+  "country": "US",
+  "seller_name": "Paint Puck Products",
+  "sellers": 1,
+  "top_seller": "A2A5R19D2OC860",
+  "won_pct": 100.0
+ },
+ "painted arrow": {
+  "amazon_only": false,
+  "asin": "B0BZGTQB3H",
+  "brand": "PAINTED ARROW",
+  "country": "US",
+  "seller_name": "Focus Camera LLC",
+  "sellers": 7,
+  "top_seller": "AXCB29L39I26U",
+  "won_pct": 53.51235
+ },
  "pakaboo": {
   "amazon_only": false,
   "asin": "B08P9XMT34",
@@ -7529,6 +9659,16 @@
   "top_seller": "ABNK601BJFBRQ",
   "won_pct": 95.94489
  },
+ "paladone": {
+  "amazon_only": false,
+  "asin": "B0DYK7N5LN",
+  "brand": "Paladone",
+  "country": "US",
+  "seller_name": "Paladone US",
+  "sellers": 18,
+  "top_seller": "AG0KEWJFYJC3M",
+  "won_pct": 92.48534
+ },
  "panasonic": {
   "amazon_only": false,
   "asin": "B06W2LB17J",
@@ -7539,6 +9679,16 @@
   "top_seller": "A2O5KH22APDXN1",
   "won_pct": 42.781635
  },
+ "park tool": {
+  "amazon_only": false,
+  "asin": "B07Z8JH85V",
+  "brand": "Park Tool",
+  "country": "US",
+  "seller_name": "Evernow Online",
+  "sellers": 5,
+  "top_seller": "A386IER85LFQA",
+  "won_pct": 48.054012
+ },
  "parker": {
   "amazon_only": false,
   "asin": "985601235X",
@@ -7548,6 +9698,16 @@
   "sellers": 4,
   "top_seller": "A1OFF4FBVILKIH",
   "won_pct": 42.75
+ },
+ "parkez": {
+  "amazon_only": false,
+  "asin": "B004Z87ZYW",
+  "brand": "Parkez",
+  "country": "US",
+  "seller_name": "KIVOX STORE",
+  "sellers": 4,
+  "top_seller": "A35NO8HBZ6S6IT",
+  "won_pct": 71.6821
  },
  "partanna": {
   "amazon_only": false,
@@ -7769,6 +9929,16 @@
   "top_seller": "A1UWLDVGZSXGKG",
   "won_pct": 72.21682
  },
+ "pip": {
+  "amazon_only": false,
+  "asin": "B00746NVOU",
+  "brand": "Pip",
+  "country": "US",
+  "seller_name": "Safety4Home & Work",
+  "sellers": 6,
+  "top_seller": "AM5R5P090UBH4",
+  "won_pct": 27.323303
+ },
  "pitooler": {
   "amazon_only": true,
   "asin": "B08YJDCQ1Q",
@@ -7799,6 +9969,16 @@
   "top_seller": "A3GMBSXF8XL5PX",
   "won_pct": 99.31481
  },
+ "pkuyg": {
+  "amazon_only": true,
+  "asin": "B0HMFZDHTV",
+  "brand": "PKUYG",
+  "country": "CN",
+  "seller_name": "YIWU US",
+  "sellers": 2,
+  "top_seller": "A1W923A5ZLW9VE",
+  "won_pct": 63.584625
+ },
  "plantional": {
   "amazon_only": true,
   "asin": "B08X6LDW38",
@@ -7827,6 +10007,16 @@
   "seller_name": "Joyful Auto & Holiday Decor",
   "sellers": 1,
   "top_seller": "A1FNCGH9YLL261",
+  "won_pct": 100.0
+ },
+ "plugtul": {
+  "amazon_only": true,
+  "asin": "B0B8Z6YHPD",
+  "brand": "PLUGTUL",
+  "country": "CN",
+  "seller_name": "PLUGTUL",
+  "sellers": 1,
+  "top_seller": "A6QMJ485U4REV",
   "won_pct": 100.0
  },
  "poanes": {
@@ -7879,6 +10069,26 @@
   "top_seller": "AZEJGKDMCJCMH",
   "won_pct": 84.9892
  },
+ "polono": {
+  "amazon_only": false,
+  "asin": "B08TC7TRRW",
+  "brand": "POLONO",
+  "country": "US",
+  "seller_name": "POLONO Store",
+  "sellers": 2,
+  "top_seller": "A2KJS9KY43KEDL",
+  "won_pct": 60.48997
+ },
+ "polyform": {
+  "amazon_only": false,
+  "asin": "B01AMMG34C",
+  "brand": "Polyform",
+  "country": "US",
+  "seller_name": "HAVE A GREAT DAY!",
+  "sellers": 3,
+  "top_seller": "A3NPETRNJ3Z014",
+  "won_pct": 84.68441
+ },
  "polyp lab": {
   "amazon_only": false,
   "asin": "B009XTC4CG",
@@ -7888,6 +10098,16 @@
   "sellers": 3,
   "top_seller": "A1K8COY9WNUVGG",
   "won_pct": 93.07253
+ },
+ "ponatia": {
+  "amazon_only": true,
+  "asin": "B0F4K7PX1J",
+  "brand": "ponatia",
+  "country": "CN",
+  "seller_name": "Ponatia Wedding Stationery",
+  "sellers": 1,
+  "top_seller": "A33ZDOMI3YSTAX",
+  "won_pct": 100.0
  },
  "pooperws": {
   "amazon_only": true,
@@ -7919,6 +10139,16 @@
   "top_seller": "A209GW0OIUQO99",
   "won_pct": 53.385033
  },
+ "popsunny": {
+  "amazon_only": false,
+  "asin": "B079T6ML7X",
+  "brand": "Popsunny",
+  "country": "US",
+  "seller_name": "Skyline Merchants LLC",
+  "sellers": 2,
+  "top_seller": "A1J5B5TIUQNVN2",
+  "won_pct": 5.4891973
+ },
  "portal": {
   "amazon_only": true,
   "asin": "B0G5WZ9CXQ",
@@ -7938,6 +10168,16 @@
   "sellers": 4,
   "top_seller": "A1L2QDFOUCR9IW",
   "won_pct": 84.13349
+ },
+ "powermax": {
+  "amazon_only": false,
+  "asin": "B08THZ1PQB",
+  "brand": "PowerMax",
+  "country": "US",
+  "seller_name": "Lake View RV",
+  "sellers": 2,
+  "top_seller": "A20YAR76NI6QP4",
+  "won_pct": 73.015434
  },
  "powgrn": {
   "amazon_only": true,
@@ -7959,6 +10199,16 @@
   "top_seller": "A2OSC8ZOWFBOCB",
   "won_pct": 99.645836
  },
+ "precision lock": {
+  "amazon_only": false,
+  "asin": "B098R9MQQD",
+  "brand": "Precision Lock",
+  "country": "US",
+  "seller_name": "Sunpath Lighting Inc",
+  "sellers": 28,
+  "top_seller": "A1Z9AIJP352ETB",
+  "won_pct": 28.141975
+ },
  "preciva": {
   "amazon_only": true,
   "asin": "B0FWXTN5FX",
@@ -7979,6 +10229,16 @@
   "top_seller": "AX8XPMV97JWX4",
   "won_pct": 99.90663
  },
+ "presto": {
+  "amazon_only": false,
+  "asin": "B010GVN1JY",
+  "brand": "Presto",
+  "country": "US",
+  "seller_name": "Kwik Retail",
+  "sellers": 5,
+  "top_seller": "AZ3IOW8ZC7Q2O",
+  "won_pct": 37.51235
+ },
  "pretty litter": {
   "amazon_only": false,
   "asin": "B0GQ66J7LN",
@@ -7998,6 +10258,16 @@
   "sellers": 1,
   "top_seller": "AUDAIMX3GT161",
   "won_pct": 100.0
+ },
+ "princeton art & brush company": {
+  "amazon_only": false,
+  "asin": "B008PWP9OM",
+  "brand": "Princeton Art & Brush Company",
+  "country": "US",
+  "seller_name": "Hyatt's All Things Creative",
+  "sellers": 7,
+  "top_seller": "ACD4013XBS5C9",
+  "won_pct": 40.56173
  },
  "printers jack": {
   "amazon_only": false,
@@ -8028,6 +10298,16 @@
   "sellers": 6,
   "top_seller": "A1W8KC24W2WLNI",
   "won_pct": 89.88812
+ },
+ "pro1 iaq": {
+  "amazon_only": false,
+  "asin": "B0DVM1YR5K",
+  "brand": "PRO1 IAQ",
+  "country": "US",
+  "seller_name": "Toy Expert",
+  "sellers": 6,
+  "top_seller": "A20ZK0L0FJYSI0",
+  "won_pct": 66.89043
  },
  "probios": {
   "amazon_only": false,
@@ -8078,6 +10358,16 @@
   "sellers": 1,
   "top_seller": "A1BI12FKTY9TTX",
   "won_pct": 100.0
+ },
+ "pulluty": {
+  "amazon_only": true,
+  "asin": "B0FZK1NK7K",
+  "brand": "Pulluty",
+  "country": "HK",
+  "seller_name": "RUITUO ELECTRONIC",
+  "sellers": 2,
+  "top_seller": "A26WXXTF8MN51Z",
+  "won_pct": 53.094906
  },
  "pura": {
   "amazon_only": false,
@@ -8289,6 +10579,16 @@
   "top_seller": "AM7POEJN815MU",
   "won_pct": 78.08333
  },
+ "ranger": {
+  "amazon_only": false,
+  "asin": "B000S15HGS",
+  "brand": "Ranger",
+  "country": "US",
+  "seller_name": "HAVE A GREAT DAY!",
+  "sellers": 16,
+  "top_seller": "A3NPETRNJ3Z014",
+  "won_pct": 19.569445
+ },
  "ravin": {
   "amazon_only": false,
   "asin": "B083PZS3BQ",
@@ -8319,6 +10619,36 @@
   "top_seller": "A2XY3SNST25IU1",
   "won_pct": 92.20602
  },
+ "raz imports": {
+  "amazon_only": false,
+  "asin": "B0BVW43CNF",
+  "brand": "RAZ Imports",
+  "country": "US",
+  "seller_name": "Bristow & Ball",
+  "sellers": 16,
+  "top_seller": "AQF9LMITR9ZYW",
+  "won_pct": 25.47608
+ },
+ "rcj": {
+  "amazon_only": true,
+  "asin": "B0CSPGSYD9",
+  "brand": "RCJ",
+  "country": "HK",
+  "seller_name": "RCJ LightCraft",
+  "sellers": 3,
+  "top_seller": "AWQ8QMB6CWHDL",
+  "won_pct": 80.21682
+ },
+ "re-ment": {
+  "amazon_only": false,
+  "asin": "B0CB5ZJPQR",
+  "brand": "Re-Ment",
+  "country": "US",
+  "seller_name": "Natty Japan",
+  "sellers": 8,
+  "top_seller": "A7D6N2OE19ZK7",
+  "won_pct": 65.99537
+ },
  "reart": {
   "amazon_only": true,
   "asin": "B0BNPYGQD2",
@@ -8339,6 +10669,16 @@
   "top_seller": "A2JO8BTM36242C",
   "won_pct": 44.24035
  },
+ "red heart": {
+  "amazon_only": false,
+  "asin": "B096PQNF7Z",
+  "brand": "Red Heart",
+  "country": "US",
+  "seller_name": "Java Global",
+  "sellers": 5,
+  "top_seller": "A9C58E8NE7VHD",
+  "won_pct": 59.19059
+ },
  "red line": {
   "amazon_only": false,
   "asin": "B00NQB7OM2",
@@ -8348,6 +10688,16 @@
   "sellers": 13,
   "top_seller": "A2IS69AN9A0OWP",
   "won_pct": 84.00308
+ },
+ "red rabbits": {
+  "amazon_only": false,
+  "asin": "B0CQG7ML64",
+  "brand": "Red Rabbits",
+  "country": "CN",
+  "seller_name": "huoyanyu",
+  "sellers": 11,
+  "top_seller": "ARJP1JS1113KK",
+  "won_pct": 35.030094
  },
  "redaw": {
   "amazon_only": true,
@@ -8379,6 +10729,26 @@
   "top_seller": "A1NPH0H6ZGMBBD",
   "won_pct": 80.43441
  },
+ "regin": {
+  "amazon_only": false,
+  "asin": "B0086WZJ4Q",
+  "brand": "Regin",
+  "country": "US",
+  "seller_name": "Radiant Edge",
+  "sellers": 16,
+  "top_seller": "ANPD8G5HZT469",
+  "won_pct": 35.72145
+ },
+ "reidea": {
+  "amazon_only": true,
+  "asin": "B077Z4DRMS",
+  "brand": "REIDEA",
+  "country": "HK",
+  "seller_name": "REIDHK",
+  "sellers": 2,
+  "top_seller": "A3TB0TXMK0P413",
+  "won_pct": 57.44985
+ },
  "rekopi": {
   "amazon_only": true,
   "asin": "B0DBZF5MTR",
@@ -8399,6 +10769,16 @@
   "top_seller": "AM2ZOYKW81DYI",
   "won_pct": 100.0
  },
+ "reliance": {
+  "amazon_only": false,
+  "asin": "B01KILCQDE",
+  "brand": "Reliance",
+  "country": "US",
+  "seller_name": "Vento Distribution",
+  "sellers": 39,
+  "top_seller": "A7TS31C4TYASR",
+  "won_pct": 21.25
+ },
  "reluen": {
   "amazon_only": false,
   "asin": "B0FN5M9BC8",
@@ -8408,6 +10788,26 @@
   "sellers": 1,
   "top_seller": "A1ISM1SHHZ3ZFJ",
   "won_pct": 85.829475
+ },
+ "renaissance": {
+  "amazon_only": false,
+  "asin": "B0012S1XBO",
+  "brand": "RENAISSANCE",
+  "country": "US",
+  "seller_name": "ShopBeesWax",
+  "sellers": 39,
+  "top_seller": "A3113N9EMB5IN1",
+  "won_pct": 11.773149
+ },
+ "rendwp": {
+  "amazon_only": true,
+  "asin": "B0HJNGN1J8",
+  "brand": "RENDWP",
+  "country": "CN",
+  "seller_name": "Lixiaoxia Store",
+  "sellers": 1,
+  "top_seller": "AS4IDBWJXLNRS",
+  "won_pct": 100.0
  },
  "renegade products": {
   "amazon_only": false,
@@ -8429,6 +10829,16 @@
   "top_seller": "A1QE35XFXR3Y5E",
   "won_pct": 92.85108
  },
+ "renranring": {
+  "amazon_only": true,
+  "asin": "B0CSK9KCM8",
+  "brand": "RENRANRING",
+  "country": "CN",
+  "seller_name": "YouWu Trade",
+  "sellers": 1,
+  "top_seller": "A38JJYC0WKUS7S",
+  "won_pct": 100.0
+ },
  "reolink": {
   "amazon_only": false,
   "asin": "B0GXFNC2JS",
@@ -8439,6 +10849,16 @@
   "top_seller": "A22EYB2OIILVQA",
   "won_pct": 100.0
  },
+ "retro 1951": {
+  "amazon_only": false,
+  "asin": "B006QRCHG6",
+  "brand": "Retro 1951",
+  "country": "US",
+  "seller_name": "MetaRetail",
+  "sellers": 4,
+  "top_seller": "A1VAOWZNDCV6C6",
+  "won_pct": 41.82639
+ },
  "rexbeti": {
   "amazon_only": true,
   "asin": "B07MVW7CLM",
@@ -8448,6 +10868,16 @@
   "sellers": 2,
   "top_seller": "A1FS8W6H9OOIF2",
   "won_pct": 97.58951
+ },
+ "reynolds": {
+  "amazon_only": false,
+  "asin": "B08FNKDVGF",
+  "brand": "Reynolds",
+  "country": "US",
+  "seller_name": "eValley Shop",
+  "sellers": 2,
+  "top_seller": "AHZWXPVL044OH",
+  "won_pct": 87.73148
  },
  "rhino usa": {
   "amazon_only": false,
@@ -8529,6 +10959,26 @@
   "top_seller": "A1JVMRW4DEZ56W",
   "won_pct": 100.0
  },
+ "rooster booster": {
+  "amazon_only": false,
+  "asin": "B003Z2ZJ1U",
+  "brand": "Rooster Booster",
+  "country": "US",
+  "seller_name": "J & M COLLECTIBLES",
+  "sellers": 6,
+  "top_seller": "A1GD4LR25P9QFR",
+  "won_pct": 34.508488
+ },
+ "rotring": {
+  "amazon_only": false,
+  "asin": "B09JG5LB69",
+  "brand": "Rotring",
+  "country": "DE",
+  "seller_name": "Amazon Germany",
+  "sellers": 15,
+  "top_seller": "A2DKF1L73WUF4Q",
+  "won_pct": 29.354939
+ },
  "rottogoon": {
   "amazon_only": true,
   "asin": "B086ZLGLV3",
@@ -8558,6 +11008,16 @@
   "sellers": 4,
   "top_seller": "A1FR2QOD1SWVOH",
   "won_pct": 97.1983
+ },
+ "rowhalf": {
+  "amazon_only": true,
+  "asin": "B0BH223MPZ",
+  "brand": "Rowhalf",
+  "country": "CN",
+  "seller_name": "Rowhalf Store-US",
+  "sellers": 4,
+  "top_seller": "A2KZCGAWHQMW0X",
+  "won_pct": 50.485336
  },
  "roxon": {
   "amazon_only": false,
@@ -8599,6 +11059,26 @@
   "top_seller": "A1UVJ4F4C13YBQ",
   "won_pct": 66.704475
  },
+ "ruikang power": {
+  "amazon_only": true,
+  "asin": "B0H4546HNW",
+  "brand": "RUIKANG POWER",
+  "country": "CN",
+  "seller_name": "RUIKANG POWER",
+  "sellers": 1,
+  "top_seller": "A3G7357GO2D1P4",
+  "won_pct": 51.369602
+ },
+ "rusepin": {
+  "amazon_only": false,
+  "asin": "B078SYK9N2",
+  "brand": "rusepin",
+  "country": "US",
+  "seller_name": "E-Pawz & Friends",
+  "sellers": 3,
+  "top_seller": "A2O4VAQLJYCREM",
+  "won_pct": 74.422066
+ },
  "rutland products": {
   "amazon_only": false,
   "asin": "B00138MO16",
@@ -8628,6 +11108,16 @@
   "sellers": 2,
   "top_seller": "AX8EWDVIFN31T",
   "won_pct": 86.59947
+ },
+ "safe-guard": {
+  "amazon_only": false,
+  "asin": "B01N3UNLK4",
+  "brand": "SAFE-GUARD",
+  "country": "US",
+  "seller_name": "AbsolutelyPets",
+  "sellers": 14,
+  "top_seller": "AL2S9BXODQ6UO",
+  "won_pct": 26.420525
  },
  "safetypup xd": {
   "amazon_only": false,
@@ -8709,6 +11199,36 @@
   "top_seller": "AWGW6N6L679QW",
   "won_pct": 49.564816
  },
+ "sanrio": {
+  "amazon_only": false,
+  "asin": "B0HCCKP7J4",
+  "brand": "SANRIO",
+  "country": "JP",
+  "seller_name": "Japan Big Mall",
+  "sellers": 7,
+  "top_seller": "A3KPXS4FVGCNYX",
+  "won_pct": 33.907406
+ },
+ "saral": {
+  "amazon_only": false,
+  "asin": "B01MT9U188",
+  "brand": "Saral",
+  "country": "US",
+  "seller_name": "MetaRetail",
+  "sellers": 3,
+  "top_seller": "A1VAOWZNDCV6C6",
+  "won_pct": 42.640434
+ },
+ "sarasa clip": {
+  "amazon_only": false,
+  "asin": "B0D4YVQVCF",
+  "brand": "Sarasa Clip",
+  "country": "JP",
+  "seller_name": "COOL-JAPAN-STORE",
+  "sellers": 6,
+  "top_seller": "AIJ9X7WYASVB9",
+  "won_pct": 49.62577
+ },
  "sc": {
   "amazon_only": false,
   "asin": "B081TSSZJ3",
@@ -8778,6 +11298,26 @@
   "sellers": 5,
   "top_seller": "A1T1TJ3N3N7LT8",
   "won_pct": 37.149693
+ },
+ "scotty peeler": {
+  "amazon_only": false,
+  "asin": "B0068QIQVA",
+  "brand": "Scotty Peeler",
+  "country": "US",
+  "seller_name": "Better service stores",
+  "sellers": 11,
+  "top_seller": "AOUT97QIB451U",
+  "won_pct": 54.4321
+ },
+ "scovee": {
+  "amazon_only": false,
+  "asin": "B01MZCO5D9",
+  "brand": "SCOVEE",
+  "country": "US",
+  "seller_name": "Favorite Choice Inc",
+  "sellers": 33,
+  "top_seller": "A3GQHYXVV5UXIL",
+  "won_pct": 30.034721
  },
  "sculpey": {
   "amazon_only": false,
@@ -8859,6 +11399,16 @@
   "top_seller": "A1479IDXCYSG7B",
   "won_pct": 11.037037
  },
+ "sentrx animal care": {
+  "amazon_only": false,
+  "asin": "B09QK67NZK",
+  "brand": "Sentrx Animal Care",
+  "country": "US",
+  "seller_name": "EstBuy Trading",
+  "sellers": 4,
+  "top_seller": "A9PNVEYVLGW7N",
+  "won_pct": 67.93056
+ },
  "seven sparta": {
   "amazon_only": true,
   "asin": "B09NBKXSLL",
@@ -8879,6 +11429,26 @@
   "top_seller": "A211YLPFLJJW98",
   "won_pct": 100.0
  },
+ "sewline": {
+  "amazon_only": false,
+  "asin": "B07286KMZG",
+  "brand": "Sewline",
+  "country": "CA",
+  "seller_name": "Top Itemz",
+  "sellers": 4,
+  "top_seller": "AVLJE7JFARN4G",
+  "won_pct": 41.97068
+ },
+ "shaco": {
+  "amazon_only": true,
+  "asin": "B082YSW4TS",
+  "brand": "SHACO",
+  "country": "CN",
+  "seller_name": "SHACO HOME",
+  "sellers": 1,
+  "top_seller": "A2656RZEDGRNVF",
+  "won_pct": 100.0
+ },
  "shapley's": {
   "amazon_only": false,
   "asin": "B00MENLSS4",
@@ -8888,6 +11458,16 @@
   "sellers": 4,
   "top_seller": "A3NPETRNJ3Z014",
   "won_pct": 89.177475
+ },
+ "shapton": {
+  "amazon_only": false,
+  "asin": "B001TPFT0G",
+  "brand": "Shapton",
+  "country": "JP",
+  "seller_name": "Zanshin-us",
+  "sellers": 36,
+  "top_seller": "A41G262B2KBYS",
+  "won_pct": 29.744598
  },
  "sheengo": {
   "amazon_only": true,
@@ -8928,6 +11508,16 @@
   "sellers": 2,
   "top_seller": "A2898HKLRH8DEA",
   "won_pct": 62.956017
+ },
+ "shinto": {
+  "amazon_only": false,
+  "asin": "B004DIHDU0",
+  "brand": "Shinto",
+  "country": "JP",
+  "seller_name": "SDG Mart",
+  "sellers": 13,
+  "top_seller": "AEH9A3TROA9N2",
+  "won_pct": 23.674383
  },
  "shnbxtnd": {
   "amazon_only": true,
@@ -9008,6 +11598,26 @@
   "sellers": 1,
   "top_seller": "A297QD6LXTM60M",
   "won_pct": 100.0
+ },
+ "siksog": {
+  "amazon_only": true,
+  "asin": "B0DRVB6CP7",
+  "brand": "SikSog",
+  "country": "CN",
+  "seller_name": "JuSan",
+  "sellers": 3,
+  "top_seller": "ANXEX4JDWB027",
+  "won_pct": 86.45833
+ },
+ "silky": {
+  "amazon_only": false,
+  "asin": "B000CE8RLS",
+  "brand": "Silky",
+  "country": "JP",
+  "seller_name": "Amazon Japan",
+  "sellers": 7,
+  "top_seller": "A3GZEOQINOCL0Y",
+  "won_pct": 62.164352
  },
  "sillbird": {
   "amazon_only": true,
@@ -9129,6 +11739,16 @@
   "top_seller": "AUOURK381OML2",
   "won_pct": 100.0
  },
+ "skydo": {
+  "amazon_only": true,
+  "asin": "B0HGWLTL9Q",
+  "brand": "Skydo",
+  "country": "CN",
+  "seller_name": "XuCai ShangWu-US",
+  "sellers": 2,
+  "top_seller": "A15WKLQK0P5G7C",
+  "won_pct": 60.028545
+ },
  "slate": {
   "amazon_only": false,
   "asin": "B096L9LBXX",
@@ -9229,6 +11849,16 @@
   "top_seller": "AD6RFAAQRI8WI",
   "won_pct": 65.12654
  },
+ "snow peak": {
+  "amazon_only": false,
+  "asin": "B000AR2N6W",
+  "brand": "Snow Peak",
+  "country": "US",
+  "seller_name": "Snow Peak USA, Inc.",
+  "sellers": 1,
+  "top_seller": "A3LV44X24WWFVZ",
+  "won_pct": 100.0
+ },
  "snuggle puppie": {
   "amazon_only": false,
   "asin": "B000S753WK",
@@ -9269,6 +11899,16 @@
   "top_seller": "A1341VYTOO2MPH",
   "won_pct": 68.25463
  },
+ "soft flex": {
+  "amazon_only": false,
+  "asin": "B011CJG9XE",
+  "brand": "Soft Flex",
+  "country": "US",
+  "seller_name": "BIGFLY",
+  "sellers": 7,
+  "top_seller": "A2UDNPGKURPVSY",
+  "won_pct": 53.141975
+ },
  "soft99": {
   "amazon_only": false,
   "asin": "B095WFVKC4",
@@ -9299,6 +11939,16 @@
   "top_seller": "A2ABVZLOC93CW8",
   "won_pct": 52.655094
  },
+ "sonic": {
+  "amazon_only": false,
+  "asin": "B0DX1639GM",
+  "brand": "Sonic",
+  "country": "JP",
+  "seller_name": "Otakara JP",
+  "sellers": 14,
+  "top_seller": "A3STWP092H65NZ",
+  "won_pct": 78.05633
+ },
  "soucolor": {
   "amazon_only": true,
   "asin": "B08GK7DLZJ",
@@ -9308,6 +11958,26 @@
   "sellers": 2,
   "top_seller": "A1956RL64RHFC2",
   "won_pct": 71.80247
+ },
+ "source": {
+  "amazon_only": false,
+  "asin": "B00W9O2Q0W",
+  "brand": "Source",
+  "country": "US",
+  "seller_name": "Courage Tactical",
+  "sellers": 4,
+  "top_seller": "AD9CARPP6CEBI",
+  "won_pct": 55.02778
+ },
+ "spaguard": {
+  "amazon_only": false,
+  "asin": "B007ZU4GLC",
+  "brand": "SpaGuard",
+  "country": "US",
+  "seller_name": "Level_Brands",
+  "sellers": 7,
+  "top_seller": "A29DJKNC70Y2A6",
+  "won_pct": 67.75154
  },
  "spartan industrial": {
   "amazon_only": false,
@@ -9338,6 +12008,26 @@
   "sellers": 3,
   "top_seller": "A4IH2UW3N1FIU",
   "won_pct": 98.1142
+ },
+ "spirit": {
+  "amazon_only": false,
+  "asin": "B08M6FYYFT",
+  "brand": "Spirit",
+  "country": "US",
+  "seller_name": "Koko's outlet",
+  "sellers": 9,
+  "top_seller": "ADBGSQK07482S",
+  "won_pct": 73.41821
+ },
+ "spongebob squarepants": {
+  "amazon_only": false,
+  "asin": "B07PV778JR",
+  "brand": "SPONGEBOB SQUAREPANTS",
+  "country": "US",
+  "seller_name": "FunPlush",
+  "sellers": 4,
+  "top_seller": "A2J7WCINGH3CG9",
+  "won_pct": 11.209877
  },
  "sportneer": {
   "amazon_only": false,
@@ -9409,6 +12099,16 @@
   "top_seller": "A4ZSBADJP7DJM",
   "won_pct": 64.53318
  },
+ "squiggle wiggle writer": {
+  "amazon_only": false,
+  "asin": "B008SFHR1Y",
+  "brand": "Squiggle Wiggle Writer",
+  "country": "PK",
+  "seller_name": "JAMMY GOODS LLC",
+  "sellers": 5,
+  "top_seller": "A7EPUKNJ8EQED",
+  "won_pct": 33.49074
+ },
  "st@r ink": {
   "amazon_only": true,
   "asin": "B09PVCB8JL",
@@ -9418,6 +12118,36 @@
   "sellers": 2,
   "top_seller": "A1DL9YA4WDBPK2",
   "won_pct": 56.719135
+ },
+ "sta-brite": {
+  "amazon_only": false,
+  "asin": "B0015H6JYS",
+  "brand": "STA-BRITE",
+  "country": "US",
+  "seller_name": "Big Frog Supply",
+  "sellers": 5,
+  "top_seller": "A1IVTRUG8CLJ6E",
+  "won_pct": 47.169754
+ },
+ "stafford": {
+  "amazon_only": false,
+  "asin": "B07W9FLT9C",
+  "brand": "Stafford",
+  "country": "US",
+  "seller_name": "Cartanova",
+  "sellers": 16,
+  "top_seller": "A2DDML5HHWDS2F",
+  "won_pct": 16.473766
+ },
+ "stalogy": {
+  "amazon_only": false,
+  "asin": "B00TYDSQS2",
+  "brand": "Stalogy",
+  "country": "JP",
+  "seller_name": "Tenjin BIG ONE",
+  "sellers": 18,
+  "top_seller": "AZ825H3UM778W",
+  "won_pct": 17.425154
  },
  "statago": {
   "amazon_only": true,
@@ -9469,6 +12199,16 @@
   "top_seller": "A2K6E5NASH359C",
   "won_pct": 73.97839
  },
+ "stingray instant spot remover": {
+  "amazon_only": false,
+  "asin": "B01JFLR3S6",
+  "brand": "STINGRAY INSTANT SPOT REMOVER",
+  "country": "US",
+  "seller_name": "Jezero Products",
+  "sellers": 4,
+  "top_seller": "AVLMZLM093MEN",
+  "won_pct": 50.233025
+ },
  "stonemaier games": {
   "amazon_only": false,
   "asin": "B07YQ641NQ",
@@ -9489,6 +12229,16 @@
   "top_seller": "A1AUFI5NHGNZ61",
   "won_pct": 77.550156
  },
+ "storico": {
+  "amazon_only": true,
+  "asin": "B0F1N7B341",
+  "brand": "Storico",
+  "country": "CN",
+  "seller_name": "StorBin-US",
+  "sellers": 2,
+  "top_seller": "APAYVEFJ7XCOD",
+  "won_pct": 87.199844
+ },
  "storycoast": {
   "amazon_only": true,
   "asin": "B0B67WBKDY",
@@ -9498,6 +12248,16 @@
   "sellers": 1,
   "top_seller": "AAGNV1AERKJ1I",
   "won_pct": 100.0
+ },
+ "strathmore": {
+  "amazon_only": false,
+  "asin": "B00VQULYUS",
+  "brand": "Strathmore",
+  "country": "US",
+  "seller_name": "Hyatt's All Things Creative",
+  "sellers": 4,
+  "top_seller": "ACD4013XBS5C9",
+  "won_pct": 69.175156
  },
  "strellalab": {
   "amazon_only": false,
@@ -9609,6 +12369,16 @@
   "top_seller": "AUIVU4EDI2YO0",
   "won_pct": 88.46219
  },
+ "sunnylith": {
+  "amazon_only": true,
+  "asin": "B0FBWV975H",
+  "brand": "SunnyLith",
+  "country": "CN",
+  "seller_name": "SunnyLith US",
+  "sellers": 2,
+  "top_seller": "AV9K3CSLO3IG5",
+  "won_pct": 66.77161
+ },
  "sunprint": {
   "amazon_only": false,
   "asin": "B001KOGY3M",
@@ -9638,6 +12408,16 @@
   "sellers": 14,
   "top_seller": "A3EPGNAQUGG6DD",
   "won_pct": 47.847996
+ },
+ "supeasy": {
+  "amazon_only": true,
+  "asin": "B0BRD317M9",
+  "brand": "SUPEASY",
+  "country": "CN",
+  "seller_name": "SUPEASY",
+  "sellers": 1,
+  "top_seller": "A2M9F9V9WCOFDZ",
+  "won_pct": 100.0
  },
  "super joy": {
   "amazon_only": false,
@@ -9709,6 +12489,26 @@
   "top_seller": "A1VM57DI5OVL9Z",
   "won_pct": 44.579475
  },
+ "swig life": {
+  "amazon_only": false,
+  "asin": "B0CYP979ZS",
+  "brand": "Swig Life",
+  "country": "US",
+  "seller_name": "Quirky Corner Finds",
+  "sellers": 4,
+  "top_seller": "A1ZQNC8KMRHJ7B",
+  "won_pct": 48.722996
+ },
+ "swiss safe": {
+  "amazon_only": false,
+  "asin": "B07JP4HDKW",
+  "brand": "Swiss Safe",
+  "country": "US",
+  "seller_name": "FourCity Brands",
+  "sellers": 1,
+  "top_seller": "A1OBTA5VH6VKJK",
+  "won_pct": 100.0
+ },
  "synthcore": {
   "amazon_only": true,
   "asin": "B0GXTJVR8S",
@@ -9729,6 +12529,16 @@
   "top_seller": "A3043OA4PDCS6L",
   "won_pct": 100.0
  },
+ "tabeke": {
+  "amazon_only": true,
+  "asin": "B0D2XWGJRR",
+  "brand": "TABEKE",
+  "country": "CN",
+  "seller_name": "PEDAL LIFE",
+  "sellers": 1,
+  "top_seller": "A25N9AUZPZS6K",
+  "won_pct": 100.0
+ },
  "tajima": {
   "amazon_only": false,
   "asin": "B001TH8DIO",
@@ -9738,6 +12548,16 @@
   "sellers": 4,
   "top_seller": "A4ZSBADJP7DJM",
   "won_pct": 99.69135
+ },
+ "tamiya": {
+  "amazon_only": false,
+  "asin": "B00CTC7I34",
+  "brand": "TAMIYA",
+  "country": "JP",
+  "seller_name": "Distribution Network",
+  "sellers": 14,
+  "top_seller": "A2XOFXSC23UD7S",
+  "won_pct": 36.989197
  },
  "tanstrider": {
   "amazon_only": true,
@@ -9829,6 +12649,16 @@
   "top_seller": "A352IW8IQ94XVT",
   "won_pct": 24.165895
  },
+ "taylor of london": {
+  "amazon_only": false,
+  "asin": "B003VZORS2",
+  "brand": "Taylor of London",
+  "country": "US",
+  "seller_name": "Jamlyn-Supply",
+  "sellers": 11,
+  "top_seller": "A1AJDJ0H6GF3H",
+  "won_pct": 33.262344
+ },
  "tbwu": {
   "amazon_only": false,
   "asin": "B006C3PAQ8",
@@ -9868,6 +12698,26 @@
   "sellers": 1,
   "top_seller": "AUBTI470VTMGB",
   "won_pct": 100.0
+ },
+ "team fitzgerald": {
+  "amazon_only": false,
+  "asin": "B0000AVXWJ",
+  "brand": "Team Fitzgerald",
+  "country": "US",
+  "seller_name": "✅ Erie Canal Traders",
+  "sellers": 12,
+  "top_seller": "A1E37BGCNNUTL3",
+  "won_pct": 29.106483
+ },
+ "tear-aid": {
+  "amazon_only": false,
+  "asin": "B09DTLSB47",
+  "brand": "TEAR-AID",
+  "country": "TR",
+  "seller_name": "ProDrive Supplies",
+  "sellers": 15,
+  "top_seller": "A1WP4D2TIC3HZ5",
+  "won_pct": 23.344908
  },
  "teckkin": {
   "amazon_only": false,
@@ -10009,6 +12859,16 @@
   "top_seller": "A20D9R6ZLRV8AV",
   "won_pct": 45.901237
  },
+ "the honest kitchen": {
+  "amazon_only": false,
+  "asin": "B08PPSPKX8",
+  "brand": "The Honest Kitchen",
+  "country": "US",
+  "seller_name": "Monster Pets",
+  "sellers": 7,
+  "top_seller": "A3PNUN7H1KV96E",
+  "won_pct": 34.15355
+ },
  "the metal magician": {
   "amazon_only": false,
   "asin": "B07Z7TL3KT",
@@ -10129,6 +12989,16 @@
   "top_seller": "A1FFBCX67YXLU5",
   "won_pct": 70.487656
  },
+ "tillman": {
+  "amazon_only": false,
+  "asin": "B01N6I37BP",
+  "brand": "Tillman",
+  "country": "US",
+  "seller_name": "APEX Group",
+  "sellers": 11,
+  "top_seller": "A65XHN95ZBI0Z",
+  "won_pct": 25.078705
+ },
  "tilswall": {
   "amazon_only": true,
   "asin": "B08BR662LH",
@@ -10159,6 +13029,26 @@
   "top_seller": "A697QPPHL3LRA",
   "won_pct": 35.214508
  },
+ "tipsy land": {
+  "amazon_only": false,
+  "asin": "B0BRL9CJL3",
+  "brand": "TIPSY LAND",
+  "country": "US",
+  "seller_name": "617Sellz",
+  "sellers": 15,
+  "top_seller": "AH47RWES04KRE",
+  "won_pct": 24.044754
+ },
+ "tkenpro": {
+  "amazon_only": true,
+  "asin": "B0CF5B94X2",
+  "brand": "TKENPRO",
+  "country": "HK",
+  "seller_name": "Onesong Tech",
+  "sellers": 2,
+  "top_seller": "A2AG3QSRTS0CVR",
+  "won_pct": 94.46296
+ },
  "tlc sport": {
   "amazon_only": true,
   "asin": "B0G64KD7KZ",
@@ -10178,6 +13068,16 @@
   "sellers": 2,
   "top_seller": "AM8U684BB8EL1",
   "won_pct": 60.905094
+ },
+ "tnpgh": {
+  "amazon_only": true,
+  "asin": "B0HH96Z586",
+  "brand": "TNPGH",
+  "country": "CN",
+  "seller_name": "TUOYUANWENHUA",
+  "sellers": 2,
+  "top_seller": "A3894P8M72H3QN",
+  "won_pct": 89.31012
  },
  "tombow": {
   "amazon_only": false,
@@ -10239,6 +13139,16 @@
   "top_seller": "AVIB205R00FTI",
   "won_pct": 47.708332
  },
+ "tonic studios": {
+  "amazon_only": false,
+  "asin": "B0013JNERS",
+  "brand": "Tonic Studios",
+  "country": "US",
+  "seller_name": "HnB Market LLC",
+  "sellers": 6,
+  "top_seller": "A2HMS4CXH2KKZ3",
+  "won_pct": 49.919754
+ },
  "tonies": {
   "amazon_only": false,
   "asin": "B09VW6R964",
@@ -10258,6 +13168,16 @@
   "sellers": 15,
   "top_seller": "A42RLHP12DEXD",
   "won_pct": 29.30247
+ },
+ "top fin": {
+  "amazon_only": false,
+  "asin": "B084QK8XXQ",
+  "brand": "Top Fin",
+  "country": "US",
+  "seller_name": "Ridgeline Retail",
+  "sellers": 36,
+  "top_seller": "A19CK1UURMS23F",
+  "won_pct": 26.265434
  },
  "topdiag": {
   "amazon_only": true,
@@ -10379,6 +13299,16 @@
   "top_seller": "A3U2GPXV9J2W2G",
   "won_pct": 100.0
  },
+ "tree topper": {
+  "amazon_only": false,
+  "asin": "B08LSNW3YH",
+  "brand": "Tree Topper",
+  "country": "US",
+  "seller_name": "Blueprint Brands",
+  "sellers": 27,
+  "top_seller": "A3AP7ZB92N6OXV",
+  "won_pct": 36.93596
+ },
  "treefrog": {
   "amazon_only": false,
   "asin": "B071L9MB43",
@@ -10388,6 +13318,16 @@
   "sellers": 4,
   "top_seller": "A31HCFF5FVEJ48",
   "won_pct": 55.972225
+ },
+ "trex": {
+  "amazon_only": false,
+  "asin": "B0GJD6VG9N",
+  "brand": "TREX",
+  "country": "US",
+  "seller_name": "TERRA & TIDE",
+  "sellers": 47,
+  "top_seller": "A190Y72OIBYQGS",
+  "won_pct": 67.21836
  },
  "tri-sworker": {
   "amazon_only": true,
@@ -10529,6 +13469,16 @@
   "top_seller": "A1K8XNI1B00UZI",
   "won_pct": 74.1875
  },
+ "tulip": {
+  "amazon_only": false,
+  "asin": "B0F5W21P6S",
+  "brand": "Tulip",
+  "country": "US",
+  "seller_name": "Weave Got Yarn LLC",
+  "sellers": 6,
+  "top_seller": "A3VSINYYXY99VG",
+  "won_pct": 42.36034
+ },
  "tunnkit": {
   "amazon_only": true,
   "asin": "B0CSNGKZ89",
@@ -10548,6 +13498,26 @@
   "sellers": 2,
   "top_seller": "A2W6A0YE8Q6XWD",
   "won_pct": 94.420525
+ },
+ "tuzoc": {
+  "amazon_only": false,
+  "asin": "B0BWJV1Y7H",
+  "brand": "Tuzoc",
+  "country": "HK",
+  "seller_name": "MyDelon Market",
+  "sellers": 5,
+  "top_seller": "A20XE5V85XK06G",
+  "won_pct": 34.63966
+ },
+ "tweco": {
+  "amazon_only": false,
+  "asin": "B000LDHF5O",
+  "brand": "Tweco",
+  "country": "US",
+  "seller_name": "Torch And Welding Supply",
+  "sellers": 14,
+  "top_seller": "A1QZKSFGQN5HY7",
+  "won_pct": 48.74846
  },
  "twinings": {
   "amazon_only": false,
@@ -10599,6 +13569,16 @@
   "top_seller": "A11FOI6BBMRH8P",
   "won_pct": 81.89429
  },
+ "u&i entertainment": {
+  "amazon_only": false,
+  "asin": "B0BJL43H8Z",
+  "brand": "U&I Entertainment",
+  "country": "IE",
+  "seller_name": "The Game Warehouse",
+  "sellers": 1,
+  "top_seller": "A3ITSY67779XS0",
+  "won_pct": 8.875
+ },
  "ubinki": {
   "amazon_only": true,
   "asin": "B0B6V2VKVQ",
@@ -10618,6 +13598,16 @@
   "sellers": 2,
   "top_seller": "A6XKQGWN1YBNY",
   "won_pct": 98.079475
+ },
+ "uchida": {
+  "amazon_only": false,
+  "asin": "B09W438QRR",
+  "brand": "Uchida",
+  "country": "US",
+  "seller_name": "Hour Loop",
+  "sellers": 4,
+  "top_seller": "A1TWYVWG4QDVKK",
+  "won_pct": 74.31636
  },
  "uco": {
   "amazon_only": false,
@@ -10669,6 +13659,16 @@
   "top_seller": "A3KDVC8RNRWR5R",
   "won_pct": 99.667435
  },
+ "uline": {
+  "amazon_only": false,
+  "asin": "B00FU9SZTY",
+  "brand": "ULINE",
+  "country": "US",
+  "seller_name": "Gourmet Foods & Grocery",
+  "sellers": 35,
+  "top_seller": "AUYOUA3MMIQY0",
+  "won_pct": 16.168982
+ },
  "ultra oil skin & coat supplement": {
   "amazon_only": false,
   "asin": "B0048Z93NS",
@@ -10719,6 +13719,26 @@
   "top_seller": "A3GT89UEVACGU6",
   "won_pct": 93.7608
  },
+ "uni": {
+  "amazon_only": false,
+  "asin": "B06XBLV957",
+  "brand": "uni",
+  "country": "JP",
+  "seller_name": "UPB JAPAN",
+  "sellers": 9,
+  "top_seller": "A2L391ZYVR2VBI",
+  "won_pct": 31.093365
+ },
+ "uni japan": {
+  "amazon_only": false,
+  "asin": "B08ZN6DNF7",
+  "brand": "Uni Japan",
+  "country": "JP",
+  "seller_name": "Leadra",
+  "sellers": 7,
+  "top_seller": "ABENDQPSD7T6R",
+  "won_pct": 46.027004
+ },
  "uniball zento": {
   "amazon_only": false,
   "asin": "B0GFCD3WSN",
@@ -10738,6 +13758,16 @@
   "sellers": 5,
   "top_seller": "A2GV2Y600FO6X7",
   "won_pct": 59.771603
+ },
+ "unique metals": {
+  "amazon_only": false,
+  "asin": "B0DQVMDMYC",
+  "brand": "Unique Metals",
+  "country": "US",
+  "seller_name": "Unique Metals",
+  "sellers": 1,
+  "top_seller": "A1CDY3A1E4XCHN",
+  "won_pct": 100.0
  },
  "uniwork": {
   "amazon_only": false,
@@ -10768,6 +13798,16 @@
   "sellers": 1,
   "top_seller": "A3C5LR1IEEMNCQ",
   "won_pct": 100.0
+ },
+ "urban tokyo": {
+  "amazon_only": false,
+  "asin": "B0D7X1634D",
+  "brand": "Urban Tokyo",
+  "country": "US",
+  "seller_name": "Hour Loop",
+  "sellers": 3,
+  "top_seller": "A1TWYVWG4QDVKK",
+  "won_pct": 98.017746
  },
  "urnex": {
   "amazon_only": false,
@@ -10828,6 +13868,16 @@
   "sellers": 1,
   "top_seller": "A1ISTH69AXVIDQ",
   "won_pct": 99.84413
+ },
+ "valinkso": {
+  "amazon_only": true,
+  "asin": "B0GY1F741N",
+  "brand": "Valinkso",
+  "country": "CN",
+  "seller_name": "Chuangyuanhui",
+  "sellers": 4,
+  "top_seller": "A9HD2XNCF6M7D",
+  "won_pct": 50.587963
  },
  "vallejo": {
   "amazon_only": false,
@@ -11029,6 +14079,16 @@
   "top_seller": "A1DNUDBPYQFB24",
   "won_pct": 99.18827
  },
+ "vgce": {
+  "amazon_only": false,
+  "asin": "B00UB1ZH1K",
+  "brand": "VGCE",
+  "country": "US",
+  "seller_name": "Steric Resources",
+  "sellers": 9,
+  "top_seller": "AKCXQPPQ1G8EO",
+  "won_pct": 47.761574
+ },
  "victoper": {
   "amazon_only": true,
   "asin": "B0CLVCMLCK",
@@ -11048,6 +14108,16 @@
   "sellers": 5,
   "top_seller": "A1VXXWE5IFXYV3",
   "won_pct": 56.01312
+ },
+ "victron energy": {
+  "amazon_only": false,
+  "asin": "B0856PHNLX",
+  "brand": "Victron Energy",
+  "country": "US",
+  "seller_name": "Inverters-R-US",
+  "sellers": 10,
+  "top_seller": "A2VHGGOHXF24LJ",
+  "won_pct": 41.64043
  },
  "vigor": {
   "amazon_only": false,
@@ -11129,6 +14199,16 @@
   "top_seller": "A2JJ9351XSHRCB",
   "won_pct": 100.0
  },
+ "vonforn": {
+  "amazon_only": false,
+  "asin": "B0H6FGJT42",
+  "brand": "VONFORN",
+  "country": "HK",
+  "seller_name": "Five elder brothers",
+  "sellers": 5,
+  "top_seller": "A178N1195FQ93Y",
+  "won_pct": 48.833336
+ },
  "voredo": {
   "amazon_only": true,
   "asin": "B0BYMFK8HQ",
@@ -11148,6 +14228,16 @@
   "sellers": 2,
   "top_seller": "A13L4XEZE7QM0B",
   "won_pct": 87.794754
+ },
+ "vrshmb": {
+  "amazon_only": true,
+  "asin": "B0FP9D5QFD",
+  "brand": "VRSHMB",
+  "country": "CN",
+  "seller_name": "VRSHMB",
+  "sellers": 1,
+  "top_seller": "A2MH0L6X9T8NCC",
+  "won_pct": 97.93519
  },
  "vvivid": {
   "amazon_only": false,
@@ -11179,6 +14269,26 @@
   "top_seller": "AO9N0B7PPXTIQ",
   "won_pct": 89.53472
  },
+ "wagon international": {
+  "amazon_only": false,
+  "asin": "B0FV512M9X",
+  "brand": "Wagon International",
+  "country": "US",
+  "seller_name": "Bojorquez Supply Co",
+  "sellers": 27,
+  "top_seller": "A1M3BPO406QRM2",
+  "won_pct": 23.106482
+ },
+ "wakeman": {
+  "amazon_only": false,
+  "asin": "B0DZRG856K",
+  "brand": "Wakeman",
+  "country": null,
+  "seller_name": "Amazon.com",
+  "sellers": 1,
+  "top_seller": "ATVPDKIKX0DER",
+  "won_pct": 100.0
+ },
  "waldywop": {
   "amazon_only": true,
   "asin": "B0DF7Q6P5J",
@@ -11199,6 +14309,16 @@
   "top_seller": "A28VCZ338A4VYL",
   "won_pct": 54.89429
  },
+ "wanpool": {
+  "amazon_only": false,
+  "asin": "B08GLD9PN1",
+  "brand": "WANPOOL",
+  "country": "US",
+  "seller_name": "MyTradeWorld",
+  "sellers": 4,
+  "top_seller": "A16ESXFXLY645R",
+  "won_pct": 50.074078
+ },
  "warhammer": {
   "amazon_only": false,
   "asin": "B0H9V7H6K5",
@@ -11208,6 +14328,26 @@
   "sellers": 11,
   "top_seller": "A1QWUAOXSIC0O8",
   "won_pct": 32.74074
+ },
+ "warmhandgift": {
+  "amazon_only": true,
+  "asin": "B0H8SNCHVV",
+  "brand": "Warmhandgift",
+  "country": "CN",
+  "seller_name": "Best Gifts For Kids",
+  "sellers": 4,
+  "top_seller": "AF2T2DR92696F",
+  "won_pct": 55.950592
+ },
+ "warner bros": {
+  "amazon_only": false,
+  "asin": "B00T57U7UM",
+  "brand": "WARNER BROS",
+  "country": "US",
+  "seller_name": "DealTavern USA (Serial Numbers Recorded)",
+  "sellers": 3,
+  "top_seller": "A19MO7RU63SWGR",
+  "won_pct": 85.836426
  },
  "warner games": {
   "amazon_only": false,
@@ -11259,6 +14399,16 @@
   "top_seller": "AIES2Q7907HYJ",
   "won_pct": 99.13966
  },
+ "weatherproof vintage": {
+  "amazon_only": false,
+  "asin": "B0DW4MD1VK",
+  "brand": "Weatherproof Vintage",
+  "country": "US",
+  "seller_name": "Fitline Supply",
+  "sellers": 20,
+  "top_seller": "A3GS21TNXF11JA",
+  "won_pct": 27.861113
+ },
  "weaver leather": {
   "amazon_only": false,
   "asin": "B00YVG8S94",
@@ -11288,6 +14438,16 @@
   "sellers": 1,
   "top_seller": "A39TVE2CW56UYD",
   "won_pct": 100.0
+ },
+ "weiman": {
+  "amazon_only": false,
+  "asin": "B07MFMF124",
+  "brand": "Weiman",
+  "country": "US",
+  "seller_name": "Neptune's Marketplace",
+  "sellers": 16,
+  "top_seller": "A25HD1G078CMCF",
+  "won_pct": 75.72222
  },
  "wellokb": {
   "amazon_only": false,
@@ -11419,6 +14579,16 @@
   "top_seller": "A2E74GVAPCA1SI",
   "won_pct": 11.25
  },
+ "wiggles and wags": {
+  "amazon_only": false,
+  "asin": "B0DYQ7593T",
+  "brand": "wiggles and wags",
+  "country": "US",
+  "seller_name": "AccessiPets",
+  "sellers": 59,
+  "top_seller": "A1Q2NRNT7DNQ81",
+  "won_pct": 14.06713
+ },
  "wigzi": {
   "amazon_only": false,
   "asin": "B0FR5927XF",
@@ -11529,6 +14699,36 @@
   "top_seller": "AP294RS68YCK4",
   "won_pct": 100.0
  },
+ "wiss": {
+  "amazon_only": false,
+  "asin": "B07YD6NYVL",
+  "brand": "Wiss",
+  "country": "US",
+  "seller_name": "Pattern Professional",
+  "sellers": 5,
+  "top_seller": "A2O5KH22APDXN1",
+  "won_pct": 79.62114
+ },
+ "wlr industries": {
+  "amazon_only": false,
+  "asin": "B0D9C3NGD5",
+  "brand": "WLR Industries",
+  "country": "US",
+  "seller_name": "First Quality Pets",
+  "sellers": 7,
+  "top_seller": "A277OYSL3E4ZVV",
+  "won_pct": 24.401234
+ },
+ "wogoboo": {
+  "amazon_only": true,
+  "asin": "B08FT4WSZ1",
+  "brand": "Wogoboo",
+  "country": "CN",
+  "seller_name": "WooobUS",
+  "sellers": 4,
+  "top_seller": "A3U6FYAKN9DBRJ",
+  "won_pct": 82.84028
+ },
  "wolfbox": {
   "amazon_only": false,
   "asin": "B0D6BFFNKC",
@@ -11538,6 +14738,26 @@
   "sellers": 3,
   "top_seller": "A231G84C6TPLAD",
   "won_pct": 55.265434
+ },
+ "wollz": {
+  "amazon_only": true,
+  "asin": "B0H152Z6CR",
+  "brand": "wollz",
+  "country": "CN",
+  "seller_name": "Ruimaiqi",
+  "sellers": 2,
+  "top_seller": "A27IPHYFN1Z5NK",
+  "won_pct": 69.263115
+ },
+ "wonder wafers": {
+  "amazon_only": false,
+  "asin": "B011J54UEG",
+  "brand": "Wonder Wafers",
+  "country": "US",
+  "seller_name": "Better service stores",
+  "sellers": 6,
+  "top_seller": "AOUT97QIB451U",
+  "won_pct": 62.59491
  },
  "woodhaven": {
   "amazon_only": false,
@@ -11578,6 +14798,26 @@
   "sellers": 1,
   "top_seller": "A3QC2EO9XPH8Y4",
   "won_pct": 91.46451
+ },
+ "wooster": {
+  "amazon_only": false,
+  "asin": "B099KL78FB",
+  "brand": "Wooster",
+  "country": "US",
+  "seller_name": "EstBuy Trading",
+  "sellers": 10,
+  "top_seller": "A9PNVEYVLGW7N",
+  "won_pct": 34.96682
+ },
+ "wowtoner": {
+  "amazon_only": true,
+  "asin": "B0GXF1TVQZ",
+  "brand": "WOWTONER",
+  "country": "HK",
+  "seller_name": "Weinkjoy",
+  "sellers": 3,
+  "top_seller": "A208XQ58Z9PBWD",
+  "won_pct": 53.918983
  },
  "wrap buddies": {
   "amazon_only": false,
@@ -11637,6 +14877,16 @@
   "seller_name": "X-bet MAGNET",
   "sellers": 1,
   "top_seller": "AHDDZPM0CQ1RJ",
+  "won_pct": 100.0
+ },
+ "x-cosrack": {
+  "amazon_only": true,
+  "asin": "B0FCS7C7M7",
+  "brand": "X-cosrack",
+  "country": "CN",
+  "seller_name": "KINDEN",
+  "sellers": 1,
+  "top_seller": "A1JZ864PSK2M7I",
   "won_pct": 100.0
  },
  "x-sense": {
@@ -11708,6 +14958,16 @@
   "sellers": 1,
   "top_seller": "A28DET7AF84CII",
   "won_pct": 37.309414
+ },
+ "xyron": {
+  "amazon_only": false,
+  "asin": "B0711ZL88H",
+  "brand": "Xyron",
+  "country": "US",
+  "seller_name": "Zbeem",
+  "sellers": 6,
+  "top_seller": "A29PFSLE3D9XFX",
+  "won_pct": 58.668983
  },
  "yagud": {
   "amazon_only": false,
@@ -11829,6 +15089,26 @@
   "top_seller": "A2NER3OKCBYMJD",
   "won_pct": 100.0
  },
+ "yohoolyo": {
+  "amazon_only": true,
+  "asin": "B0D1K649FT",
+  "brand": "YOHOOLYO",
+  "country": "CN",
+  "seller_name": "L-Right",
+  "sellers": 3,
+  "top_seller": "AST4QFQA7GL47",
+  "won_pct": 80.6821
+ },
+ "yolafe": {
+  "amazon_only": true,
+  "asin": "B0HD83VQZX",
+  "brand": "Yolafe",
+  "country": "CN",
+  "seller_name": "Luminous Essentials Shop",
+  "sellers": 3,
+  "top_seller": "A1SBOXRH2TCQV4",
+  "won_pct": 50.831787
+ },
  "yoto": {
   "amazon_only": false,
   "asin": "B0DGTKXCQ6",
@@ -11838,6 +15118,16 @@
   "sellers": 3,
   "top_seller": "A1PKMSPS30B9RZ",
   "won_pct": 77.62422
+ },
+ "yuqi": {
+  "amazon_only": false,
+  "asin": "B0BY63TMF3",
+  "brand": "YUQI",
+  "country": "US",
+  "seller_name": "WIEVEM",
+  "sellers": 3,
+  "top_seller": "A1IMO3ZLVKALN4",
+  "won_pct": 62.2446
  },
  "yusheng": {
   "amazon_only": true,
@@ -11868,6 +15158,16 @@
   "sellers": 3,
   "top_seller": "A1CIWZ2XOO9EU0",
   "won_pct": 38.151234
+ },
+ "zak designs": {
+  "amazon_only": false,
+  "asin": "B004IX005K",
+  "brand": "Zak Designs",
+  "country": "US",
+  "seller_name": "Courage Tactical",
+  "sellers": 4,
+  "top_seller": "AD9CARPP6CEBI",
+  "won_pct": 88.64506
  },
  "zakkart": {
   "amazon_only": true,
@@ -11909,6 +15209,16 @@
   "top_seller": "A3VM3U4ZW1UBDO",
   "won_pct": 100.0
  },
+ "zebra technologies": {
+  "amazon_only": false,
+  "asin": "B084T58VHJ",
+  "brand": "Zebra Technologies",
+  "country": "JP",
+  "seller_name": "Neo field of Japan",
+  "sellers": 7,
+  "top_seller": "A3IMVM17EAURSO",
+  "won_pct": 40.497684
+ },
  "zelus": {
   "amazon_only": true,
   "asin": "B0DJZZ8P5V",
@@ -11929,6 +15239,16 @@
   "top_seller": "A561I76NRAT9N",
   "won_pct": 41.877316
  },
+ "zenokard": {
+  "amazon_only": true,
+  "asin": "B0HGQNXKX6",
+  "brand": "ZENOKARD",
+  "country": "CN",
+  "seller_name": "HanJieGongYiGV",
+  "sellers": 1,
+  "top_seller": "A8ETZO1RXAI4B",
+  "won_pct": 100.0
+ },
  "zevo": {
   "amazon_only": false,
   "asin": "B0C3PDTYYX",
@@ -11948,6 +15268,16 @@
   "sellers": 1,
   "top_seller": "ADQUMYILGYOVI",
   "won_pct": 100.0
+ },
+ "zig": {
+  "amazon_only": false,
+  "asin": "B07BKY2KF1",
+  "brand": "Zig",
+  "country": "JP",
+  "seller_name": "Kuretake-Arts",
+  "sellers": 4,
+  "top_seller": "ASULSRCIGYBHT",
+  "won_pct": 45.766975
  },
  "zip system": {
   "amazon_only": false,
@@ -11989,6 +15319,46 @@
   "top_seller": "AUE9GCZLF2ATP",
   "won_pct": 89.0324
  },
+ "zuke's": {
+  "amazon_only": false,
+  "asin": "B09M465CDC",
+  "brand": "Zuke's",
+  "country": "US",
+  "seller_name": "Monster Pets",
+  "sellers": 7,
+  "top_seller": "A3PNUN7H1KV96E",
+  "won_pct": 52.415894
+ },
+ "ほぼ日": {
+  "amazon_only": false,
+  "asin": "B0H7HGMQSS",
+  "brand": "ほぼ日",
+  "country": "JP",
+  "seller_name": "Hobonichi Co., Ltd. [Official",
+  "sellers": 5,
+  "top_seller": "A2HG22EPTK8H5A",
+  "won_pct": 72.980705
+ },
+ "オート": {
+  "amazon_only": false,
+  "asin": "B0GT7CT81N",
+  "brand": "オート",
+  "country": "JP",
+  "seller_name": "Hello Mikan",
+  "sellers": 14,
+  "top_seller": "A3RVDH92LEA0EB",
+  "won_pct": 26.997684
+ },
+ "セーラー万年筆": {
+  "amazon_only": false,
+  "asin": "B002U0SOLU",
+  "brand": "セーラー万年筆",
+  "country": "JP",
+  "seller_name": "saitaniya",
+  "sellers": 19,
+  "top_seller": "A1HVIJ1V5RR5QA",
+  "won_pct": 14.0841055
+ },
  "三菱鉛筆": {
   "amazon_only": false,
   "asin": "B0BY27S6YK",
@@ -11998,5 +15368,15 @@
   "sellers": 11,
   "top_seller": "A3SBRDY32GCMZ5",
   "won_pct": 65.44212
+ },
+ "共栄プラスチック": {
+  "amazon_only": false,
+  "asin": "B09WZQJYND",
+  "brand": "共栄プラスチック",
+  "country": "JP",
+  "seller_name": "UJC Mart Japan",
+  "sellers": 25,
+  "top_seller": "A3TCNCNGLOHBSA",
+  "won_pct": 33.023922
  }
 }

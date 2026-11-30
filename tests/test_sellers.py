@@ -92,3 +92,14 @@ def test_big_brands_left_out_unless_you_can_sell():
     df = pd.DataFrame({"brand": ["Milwaukee", "Lincoln Electric", "Whitman"],
                        "can_you_sell": ["No - approval required", "Yes", "No - approval required"]})
     assert list(without_big_brands(df, "brand", "can_you_sell")["brand"]) == ["Lincoln Electric", "Whitman"]
+
+
+def test_amazon_only_verdict_and_lookup(tmp_path):
+    from sourcing.origin import is_amazon_only, top_seller, verdict
+    assert verdict(90, "CN") and verdict(55, "HK")
+    assert not verdict(40, "CN") and not verdict(95, "US") and not verdict(None, "CN")
+    p = {"stats": {"buyBoxStats": {"A": {"percentageWon": 10}, "B": {"percentageWon": 85}}}}
+    assert top_seller(p) == ("B", 85, 2)
+    data = {"teeho": {"amazon_only": True}, "homeopet": {"amazon_only": False}}
+    assert is_amazon_only("TEEHO ", data) and not is_amazon_only("HomeoPet", data)
+    assert not is_amazon_only("Unknown Brand", data)

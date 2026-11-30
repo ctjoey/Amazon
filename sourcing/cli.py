@@ -331,6 +331,26 @@ def cmd_sections(a) -> int:
     return 0
 
 
+def cmd_brand_check(a) -> int:
+    from .origin import check_brands, load
+    t = pd.read_excel(a.master, sheet_name=None)
+    brand_asins: dict[str, str] = {}
+    for tab, col in (("Buy First", "Best ASIN"), ("Apply To Sell", "Best ASIN to Apply With")):
+        d = t.get(tab)
+        if d is not None and col in d:
+            for b, asin in zip(d["Brand"], d[col]):
+                brand_asins.setdefault(str(b), str(asin).strip())
+    data = load()
+    todo = {b: x for b, x in brand_asins.items() if b.strip().lower() not in data}
+    todo = dict(list(todo.items())[:a.limit]) if a.limit else todo
+    print(f"Checking {len(todo)} brands (about {len(todo) * 4} tokens); "
+          f"{len(brand_asins) - len(todo)} already checked or skipped.")
+    data = check_brands(_client(), todo, data)
+    flagged = sorted(v["brand"] for v in data.values() if v["amazon_only"])
+    print(f"Amazon-only Chinese brands found so far: {len(flagged)} of {len(data)} checked.")
+    return 0
+
+
 def cmd_amazon(a) -> int:
     from .amazon_api import AmazonClient
     client = AmazonClient()
@@ -459,6 +479,11 @@ def main(argv: list[str] | None = None) -> int:
     sc2.add_argument("--no-amazon-check", dest="amazon", action="store_false")
     _add_settings(sc2)
 
+    bc = sub.add_parser("brand-check",
+                        help="Find Amazon-only Chinese brands on Buy First / Apply To Sell")
+    bc.add_argument("--master", default="master_brand_leads.xlsx")
+    bc.add_argument("--limit", type=int, default=0, help="Check at most this many brands now")
+
     am = sub.add_parser("amazon", help="Check that the Amazon seller connection works")
     am.add_argument("--asin", help="ASIN to test (default: one from the brand leads)")
 
@@ -477,7 +502,8 @@ def main(argv: list[str] | None = None) -> int:
     try:
         return {"tokens": cmd_tokens, "score": cmd_score, "find": cmd_find,
                 "master": cmd_master, "amazon": cmd_amazon, "check": cmd_check,
-                "sellers": cmd_sellers, "sections": cmd_sections}[a.cmd](a)
+                "sellers": cmd_sellers, "sections": cmd_sections,
+                "brand-check": cmd_brand_check}[a.cmd](a)
     except Exception as e:  # show a plain message instead of a traceback for expected errors
         from .amazon_api import AmazonError
         from .keepa_api import KeepaError

@@ -132,6 +132,8 @@ def lookup_products(client: KeepaClient, asins: list[str], s: Settings, buybox: 
         keep &= products["monthly_sales"].fillna(0) <= max_monthly_sold
     if drop is not None:  # extra rule from the caller: True = leave the product out
         keep &= ~drop(products).astype(bool)
+    from .origin import is_amazon_only  # brands already found to be Amazon-only Chinese stores
+    keep &= ~products["brand"].map(is_amazon_only)
     products = products[keep].sort_values("monthly_sales", ascending=False).reset_index(drop=True)
     if amazon is not None and not products.empty:
         client.log(f"Asking Amazon whether you can sell {len(products)} products...")

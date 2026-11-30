@@ -147,9 +147,10 @@ def apply_list(tabs: dict[str, pd.DataFrame]) -> pd.DataFrame:
     price = pd.to_numeric(p["Sell Price"], errors="coerce")
     pay = pd.to_numeric(p["Max You Can Pay"], errors="coerce")
     from .big_brands import is_big_brand
+    from .origin import is_amazon_only
     keep = (asks & ~cat.isin(SKIP_CATEGORIES) & ~brand.str.lower().isin(NOT_REAL_BRANDS)
             & ~_key(brand).isin(approved) & (pay / price >= MIN_MAX_PAY_PCT)
-            & ~brand.map(is_big_brand))
+            & ~brand.map(is_big_brand) & ~brand.map(is_amazon_only))
     d = p[keep].assign(_brand=brand[keep], _price=price[keep], _pay=pay[keep],
                        _sales=pd.to_numeric(p.loc[keep, "Your Est. Sales/Mo"], errors="coerce")
                        .fillna(0).clip(upper=CAP_SALES_PER_PRODUCT), _cat=cat[keep])
@@ -191,8 +192,10 @@ def buy_list(tabs: dict[str, pd.DataFrame]) -> pd.DataFrame:
     cat = p["Category"].astype(str) if "Category" in p else pd.Series("", index=p.index)
     price = pd.to_numeric(p["Sell Price"], errors="coerce")
     pay = pd.to_numeric(p["Max You Can Pay"], errors="coerce")
+    from .origin import is_amazon_only
     keep = (yes & ~cat.isin(SKIP_CATEGORIES) & ~brand.str.lower().isin(NOT_REAL_BRANDS)
-            & (price >= MIN_SELL_PRICE) & (pay / price >= MIN_MAX_PAY_PCT))
+            & (price >= MIN_SELL_PRICE) & (pay / price >= MIN_MAX_PAY_PCT)
+            & ~brand.map(is_amazon_only))
     d = p[keep].assign(_brand=brand[keep], _price=price[keep], _pay=pay[keep],
                        _sales=pd.to_numeric(p.loc[keep, "Your Est. Sales/Mo"], errors="coerce")
                        .fillna(0).clip(upper=CAP_SALES_PER_PRODUCT), _cat=cat[keep])

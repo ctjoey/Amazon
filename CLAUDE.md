@@ -27,7 +27,9 @@
   brand's written OK, and Amazon doesn't accept Faire invoices for approval). Brands on Faire are
   NOT removed: contact them directly and ask for written permission to sell on Amazon.
 - AMAZON-ONLY CHINESE BRANDS are left out (owner, 2026-11-30): `python -m sourcing brand-check`
-  checks one ASIN per brand on Buy First/Apply To Sell; if the top buy-box seller wins >=50% and
+  checks one ASIN per brand on Buy First/Apply To Sell (2026-11-30: 1,200 of ~1,540 checked,
+  481 flagged; master uploaded with them removed: Buy First 42, Apply To Sell 1,015; run it again
+  to finish the rest); if the top buy-box seller wins >=50% and
   its address is CN/HK, the brand is flagged in owner_data/brand_origin.json and dropped from
   Buy First, Apply To Sell and future searches (kept in Products as a record).
 - NO health or beauty products (owner's rule, 2026-11-29). Don't search the `health` or
@@ -127,8 +129,8 @@
   with "Date Added" and "Search" columns plus Approved / Restricted / Contacted (Yes/No,
   filled in by the owner; Products has Approved / Restricted). Brands/ASINs already in it
   are not re-added.
-- Current Drive copy: "Master Brand Leads", file ID `1SFcX5gIa0PdPvgWqBPSqtmjGVF1A0fLReT3DXkZjqL8`,
-  modifiedTime after last upload `2026-11-30T15:44:22.214Z`.
+- Current Drive copy: "Master Brand Leads", file ID `1b5C9FzKtCrBIZJLOAuosZZjemOm0B3yPErByUdBkbMg`,
+  modifiedTime after last upload `2026-11-30T20:04:53.649Z`.
 - The Drive tool can't edit a sheet in place, so after every `find` or `check` run:
   1. BEFORE running `find`: look up the Drive master's modifiedTime (search_files). If it's
      newer than the time above, the owner edited it: download it (download_file_content,

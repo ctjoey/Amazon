@@ -3,231 +3,231 @@
     "searched": "2026-11-29",
     "products": 10,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Wholesale-reseller brands (16): HVAC, farm/hardware, auto, coin supplies; $12-100; 300+ sold/mo; 2-20 FBA"
   },
   "tools/hvac": {
     "searched": "2026-11-29",
     "products": 22,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Tools > HVAC; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "tools/plumbing": {
     "searched": "2026-11-29",
     "products": 16,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Tools > Plumbing; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "tools/electrical": {
     "searched": "2026-11-29",
     "products": 100,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Tools > Electrical; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "tools/hardware": {
     "searched": "2026-11-29",
     "products": 142,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Tools > Hardware; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "tools/measuring": {
     "searched": "2026-11-30",
     "products": 9,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Tools > Measuring & Layout Tools; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "tools/welding": {
     "searched": "2026-11-30",
     "products": 39,
     "you_can_sell": 1,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Tools > Welding & Soldering; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "tools/safety": {
     "searched": "2026-11-30",
     "products": 79,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Tools > Safety & Security; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "tools/power-hand-tools": {
     "searched": "2026-11-30",
     "products": 143,
     "you_can_sell": 6,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Tools > Power & Hand Tools; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "office/labels": {
     "searched": "2026-11-30",
     "products": 15,
     "you_can_sell": 1,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Office > Labels, Indexes & Stamps; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "office/writing": {
     "searched": "2026-11-30",
     "products": 80,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Office > Writing & Correction Supplies; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "office/desk": {
     "searched": "2026-11-30",
     "products": 51,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Office > Desk Accessories & Organizers; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "office/shipping": {
     "searched": "2026-11-30",
     "products": 45,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Office > Envelopes, Mailers & Shipping; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "office/tape": {
     "searched": "2026-11-30",
     "products": 19,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Office > Tape, Adhesives & Fasteners; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "office/filing": {
     "searched": "2026-11-30",
     "products": 9,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Office > Filing Products; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "office/electronics": {
     "searched": "2026-11-30",
     "products": 193,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Office > Office Electronics; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "crafts/beading": {
     "searched": "2026-11-30",
     "products": 31,
     "you_can_sell": 1,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Crafts > Beading & Jewelry Making; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "crafts/sewing": {
     "searched": "2026-11-30",
     "products": 84,
     "you_can_sell": 1,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Crafts > Sewing; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "crafts/painting": {
     "searched": "2026-11-30",
     "products": 138,
     "you_can_sell": 1,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Crafts > Painting, Drawing & Art Supplies; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "crafts/scrapbooking": {
     "searched": "2026-11-30",
     "products": 11,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Crafts > Scrapbooking & Stamping; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "crafts/knitting": {
     "searched": "2026-11-30",
     "products": 32,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Crafts > Knitting & Crochet; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "crafts/crafting": {
     "searched": "2026-11-30",
     "products": 148,
     "you_can_sell": 1,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Crafts > Crafting; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "crafts/model-hobby": {
     "searched": "2026-11-30",
     "products": 34,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Crafts > Model & Hobby Building; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "crafts/needlework": {
     "searched": "2026-11-30",
     "products": 6,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Crafts > Needlework; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "crafts/storage": {
     "searched": "2026-11-30",
     "products": 18,
     "you_can_sell": 2,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Crafts > Organization & Storage; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "sports/fishing": {
     "searched": "2026-11-30",
     "products": 24,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Sports > Fishing; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "sports/hunting": {
     "searched": "2026-11-30",
     "products": 43,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Sports > Hunting; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "sports/archery": {
     "searched": "2026-11-30",
     "products": 21,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Sports > Archery; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "sports/camping": {
     "searched": "2026-11-30",
     "products": 143,
     "you_can_sell": 1,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Sports > Camping & Hiking; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "sports/fitness": {
     "searched": "2026-11-30",
     "products": 156,
     "you_can_sell": 3,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Sports > Exercise & Fitness; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "sports/accessories": {
     "searched": "2026-11-30",
     "products": 45,
     "you_can_sell": 0,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Sports > Sports & Outdoor Accessories; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "pets/dogs": {
     "searched": "2026-11-30",
     "products": 188,
     "you_can_sell": 3,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Pets > Dogs; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "pets/cats": {
     "searched": "2026-11-30",
     "products": 208,
     "you_can_sell": 5,
-    "in_master": false,
+    "in_master": true,
     "label": "Section: Pets > Cats; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   }
 }

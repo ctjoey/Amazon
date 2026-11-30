@@ -23,6 +23,13 @@
   lists them; searches and Apply To Sell leave them out unless Amazon already says Yes. Owner
   wants to revisit big brands later (option A: keep them with a "Big brand" label). Amazon-only
   (Chinese private-label) brand check via buy-box ownership was offered; owner said keep it simple.
+- FAIRE (2026-11-30): never buy through Faire (its terms ban reselling on Amazon without the
+  brand's written OK, and Amazon doesn't accept Faire invoices for approval). Brands on Faire are
+  NOT removed: contact them directly and ask for written permission to sell on Amazon.
+- AMAZON-ONLY CHINESE BRANDS are left out (owner, 2026-11-30): `python -m sourcing brand-check`
+  checks one ASIN per brand on Buy First/Apply To Sell; if the top buy-box seller wins >=50% and
+  its address is CN/HK, the brand is flagged in owner_data/brand_origin.json and dropped from
+  Buy First, Apply To Sell and future searches (kept in Products as a record).
 - NO health or beauty products (owner's rule, 2026-11-29). Don't search the `health` or
   `beauty` categories, and leave those products out of suggestions.
 - Tools live in `sourcing/` (see README.md; `python -m sourcing --help`). Keepa key is in the `KEEPA_API_KEY`

@@ -75,6 +75,10 @@ BUY_COLS = [("Rank", "0"), ("Brand", None), ("Notes", None),
             ("Top Products", None), ("Amazon Link", None)]
 AMAZON_URL = "https://www.amazon.com/dp/{}"
 MIN_SELL_PRICE = 12.0
+# Suppliers tab: brands/companies to contact, researched by Claude, tracked by the owner.
+SUPPLIERS_TAB = "Suppliers"
+SUPPLIER_FMT = [("Typical Amazon Price", "$"), ("Your Max Cost", "$"), ("Max Cost % of Price", "%")]
+SUPPLIER_STATUS = '"Not contacted,Contacted,Replied,Price list received,Account open,Not a fit"'
 # Columns the owner fills in on the generated tabs; kept (by brand) when a tab is rebuilt,
 # along with any column the owner adds (e.g. a minimum-order column).
 OWNER_COLS = {APPLY_TAB: ["Applied?"], BUY_TAB: ["Notes"]}
@@ -322,6 +326,8 @@ def _write(path: Path, tabs: dict[str, pd.DataFrame]) -> None:
                              {"Applied?": '"Yes,No,Approved,Denied,Needs invoice"'})
             if name == BUY_TAB:
                 _format_list(w.sheets[name], df, BUY_COLS, {})
+            if name == SUPPLIERS_TAB:
+                _format_list(w.sheets[name], df, SUPPLIER_FMT, {"Status": SUPPLIER_STATUS})
             if name not in TABS:
                 continue
             fmt = {h: f for _, h, f in TABS[name][1]}

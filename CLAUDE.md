@@ -81,6 +81,15 @@
   Ivtivfu marked "Approved" by the owner, but the API still said approval required at 22:18
   UTC; re-check it later. Any column the owner adds to Apply To Sell or Buy First is kept by
   brand when the tab is rebuilt. ALWAYS download the Drive master before saving it.
+- "Suppliers" tab (added 2026-11-30, first tab): companies to contact, researched with web search
+  (how to open an account, phone/email/website, terms, watch-outs), ranked by Max Cost % of Price
+  (>=50% good, 40-50% needs a good deal, <40% unlikely). Owner tracks Status / Date Contacted /
+  Notes. The owner wants to find manufacturers/distributors from our results and reach out
+  directly (wholesale prices are behind logins; we can't look them up). Score any price list
+  they get with `score`.
+- Big-brand rows removed from Apply To Sell (32 brands, incl. the owner's Applied?/min-order
+  entries for 3M, Honda, Stihl, SINGER, GE, YETI) are saved in
+  `owner_data/apply_to_sell_big_brands_2026-11-29.csv` for when the owner revisits big brands.
 - "Buy First" tab (rebuilt on every save): brands you can already sell, best first, with an
   owner "Notes" column (seeded from `marketing/buy_first_notes.json`). "Sellers" tab: sellers
   found by `sellers` (Store Type: single brand / importer / multi brand), owner Notes kept.
@@ -104,8 +113,8 @@
   with "Date Added" and "Search" columns plus Approved / Restricted / Contacted (Yes/No,
   filled in by the owner; Products has Approved / Restricted). Brands/ASINs already in it
   are not re-added.
-- Current Drive copy: "Master Brand Leads", file ID `1oMk6OgykVW9imGestj7fLpp7KwWu62EjCCx0w_IQ7TQ`,
-  modifiedTime after last upload `2026-11-29T22:19:50.438Z`.
+- Current Drive copy: "Master Brand Leads", file ID `1d0lO8aAFKicAhluKICGWwsfsIzFhwMP1qZofZzbKsw8`,
+  modifiedTime after last upload `2026-11-30T04:00:15.304Z`.
 - The Drive tool can't edit a sheet in place, so after every `find` or `check` run:
   1. BEFORE running `find`: look up the Drive master's modifiedTime (search_files). If it's
      newer than the time above, the owner edited it: download it (download_file_content,

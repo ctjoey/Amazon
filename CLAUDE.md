@@ -64,9 +64,9 @@
   the files). Scheduled task "Hourly section search" (trig_01M8WLYXANsfhLHVJgSD45PS, :14 past the hour,
   7:14 AM-10:14 PM Eastern only, this session) runs the next batch and commits; delete it when all
   sections are done. QUIET HOURS (owner, 2026-11-30): no updates/messages 11 PM-7 AM Eastern, but
-  keep searching: the 10:14 PM run starts `scripts/overnight_sections.sh` (detached, one batch
-  an hour, commits each, stops at 7 AM, logs to results_pending/overnight.log); the 7:14 AM run
-  sends one summary of the night.
+  the detached overnight script (`scripts/overnight_sections.sh`) did NOT work: the container
+  sleeps when the session is idle, so the job died after starting (2026-11-30). Searches now
+  run 7:14 AM-10:14 PM only.
   `sections --list` shows progress. Merge only after downloading the owner's Drive master.
 - Category search pets, grocery, toys ($12-100, 30+ sold/mo, 2-20 FBA, 600 products) on
   2026-11-29: 0 Yes of 468 (toys mostly "not eligible", likely holiday toy rules). Don't

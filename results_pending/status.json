@@ -61,5 +61,33 @@
     "you_can_sell": 6,
     "in_master": false,
     "label": "Section: Tools > Power & Hand Tools; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "office/labels": {
+    "searched": "2026-11-30",
+    "products": 15,
+    "you_can_sell": 1,
+    "in_master": false,
+    "label": "Section: Office > Labels, Indexes & Stamps; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "office/writing": {
+    "searched": "2026-11-30",
+    "products": 80,
+    "you_can_sell": 0,
+    "in_master": false,
+    "label": "Section: Office > Writing & Correction Supplies; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "office/desk": {
+    "searched": "2026-11-30",
+    "products": 51,
+    "you_can_sell": 0,
+    "in_master": false,
+    "label": "Section: Office > Desk Accessories & Organizers; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "office/shipping": {
+    "searched": "2026-11-30",
+    "products": 45,
+    "you_can_sell": 0,
+    "in_master": false,
+    "label": "Section: Office > Envelopes, Mailers & Shipping; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   }
 }

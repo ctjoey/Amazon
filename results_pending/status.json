@@ -145,5 +145,33 @@
     "you_can_sell": 0,
     "in_master": false,
     "label": "Section: Crafts > Knitting & Crochet; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "crafts/crafting": {
+    "searched": "2026-11-30",
+    "products": 148,
+    "you_can_sell": 1,
+    "in_master": false,
+    "label": "Section: Crafts > Crafting; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "crafts/model-hobby": {
+    "searched": "2026-11-30",
+    "products": 34,
+    "you_can_sell": 0,
+    "in_master": false,
+    "label": "Section: Crafts > Model & Hobby Building; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "crafts/needlework": {
+    "searched": "2026-11-30",
+    "products": 6,
+    "you_can_sell": 0,
+    "in_master": false,
+    "label": "Section: Crafts > Needlework; $12-$100; 300-3000 sold/mo; 2-20 FBA"
+  },
+  "crafts/storage": {
+    "searched": "2026-11-30",
+    "products": 18,
+    "you_can_sell": 2,
+    "in_master": false,
+    "label": "Section: Crafts > Organization & Storage; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   }
 }

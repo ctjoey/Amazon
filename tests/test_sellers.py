@@ -83,3 +83,12 @@ def test_sections_queue_and_status(tmp_path):
     with pd.ExcelWriter(result_file("tools/hvac", tmp_path)) as w:
         pd.DataFrame({"ASIN": ["B1", "B2"]}).to_excel(w, sheet_name="Products", index=False)
     assert pending_asins(tmp_path) == {"B1", "B2"}
+
+
+def test_big_brands_left_out_unless_you_can_sell():
+    from sourcing.big_brands import is_big_brand
+    from sourcing.finder import without_big_brands
+    assert is_big_brand("Milwaukee Tool") and is_big_brand("3M") and not is_big_brand("Echo Valley")
+    df = pd.DataFrame({"brand": ["Milwaukee", "Lincoln Electric", "Whitman"],
+                       "can_you_sell": ["No - approval required", "Yes", "No - approval required"]})
+    assert list(without_big_brands(df, "brand", "can_you_sell")["brand"]) == ["Lincoln Electric", "Whitman"]

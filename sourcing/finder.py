@@ -110,7 +110,7 @@ def lookup_products(client: KeepaClient, asins: list[str], s: Settings, buybox: 
                     amazon=None, exclude_categories: tuple[str, ...] = (),
                     min_price: float | None = None, max_price: float | None = None,
                     min_monthly_sold: float | None = None, max_monthly_sold: float | None = None,
-                    drop=None) -> pd.DataFrame:
+                    drop=None, drop_big_brands: bool = True) -> pd.DataFrame:
     """Look up ASINs on Keepa, drop ones you shouldn't buy (Amazon sells it, hazmat, generic
     brand, skipped category, outside the price/sales limits) and ask Amazon about the rest."""
     if not asins:
@@ -136,7 +136,17 @@ def lookup_products(client: KeepaClient, asins: list[str], s: Settings, buybox: 
     if amazon is not None and not products.empty:
         client.log(f"Asking Amazon whether you can sell {len(products)} products...")
         products["can_you_sell"] = products["asin"].map(amazon.check_many(products["asin"]))
+    if drop_big_brands and not products.empty:
+        products = without_big_brands(products, "brand", "can_you_sell")
     return products
+
+
+def without_big_brands(df: pd.DataFrame, brand_col: str, sell_col: str) -> pd.DataFrame:
+    """Leave out big national brands (see big_brands.py), except products you can already sell."""
+    from .big_brands import is_big_brand
+    big = df[brand_col].map(is_big_brand)
+    can = df[sell_col].astype(str).eq(YES) if sell_col in df else False
+    return df[~big | can].reset_index(drop=True)
 
 
 def brand_table(products: pd.DataFrame) -> pd.DataFrame:

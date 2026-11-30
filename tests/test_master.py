@@ -76,7 +76,7 @@ def test_apply_tab_ranks_brands_and_keeps_applied(tmp_path):
     from sourcing.master import APPLY_TAB, add_tracking_columns
     m = tmp_path / "master.xlsx"
     pd.DataFrame({
-        "Brand": ["Tonies", "Tonies", "3M", "Olay", "Keurig", "Keurig", "Cheap"],
+        "Brand": ["Tonies", "Tonies", "Acme", "Olay", "Keurig", "Keurig", "Cheap"],
         "ASIN": ["T1", "T2", "M1", "O1", "K1", "K2", "C1"],
         "Category": ["toys", "toys", "tools", "beauty", "home", "home", "home"],
         "Sell Price": [20.0, 20.0, 18.0, 20.0, 20.0, 20.0, 20.0],
@@ -89,7 +89,7 @@ def test_apply_tab_ranks_brands_and_keeps_applied(tmp_path):
     add_tracking_columns(m)
     a = pd.read_excel(m, sheet_name=APPLY_TAB)
     # Olay = beauty, Keurig already approved, Cheap pays under 25% of price
-    assert list(a["Brand"]) == ["Tonies", "3M"]
+    assert list(a["Brand"]) == ["Tonies", "Acme"]
     assert a.loc[0, "Your Est. Sales/Mo"] == 600  # 9000 capped at 500, plus 100
     assert a.loc[0, "Best ASIN to Apply With"] == "T1"
     assert a.loc[0, "Apply Link"].endswith("q=T1")
@@ -102,7 +102,7 @@ def test_apply_tab_ranks_brands_and_keeps_applied(tmp_path):
             v.to_excel(w, sheet_name=k, index=False)
     add_tracking_columns(m)
     a = pd.read_excel(m, sheet_name=APPLY_TAB)
-    assert a.set_index("Brand").loc["3M", "Applied?"] == "Yes"
+    assert a.set_index("Brand").loc["Acme", "Applied?"] == "Yes"
 
 
 def test_buy_tab_and_owner_columns_survive_rebuild(tmp_path):

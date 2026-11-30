@@ -126,7 +126,8 @@ def approved_brands(master: str | Path, exclude_categories: tuple[str, ...] = ()
 def apply_list(tabs: dict[str, pd.DataFrame]) -> pd.DataFrame:
     """Brands worth asking Amazon to approve you for, best first. Uses products Amazon says
     need approval (not "not eligible", not brands closed to applications), skips health and
-    beauty and brands you're already approved for. Keeps the owner's "Applied?" answers."""
+    beauty, big national brands (big_brands.py) and brands you're already approved for.
+    Keeps the owner's "Applied?" answers."""
     p = tabs.get("Products", pd.DataFrame())
     cols = [c for c, _ in APPLY_COLS]
     need = {"Brand", "ASIN", "Can You Sell?", "Your Est. Sales/Mo", "Sell Price", "Max You Can Pay"}
@@ -141,8 +142,10 @@ def apply_list(tabs: dict[str, pd.DataFrame]) -> pd.DataFrame:
     cat = p["Category"].astype(str) if "Category" in p else pd.Series("", index=p.index)
     price = pd.to_numeric(p["Sell Price"], errors="coerce")
     pay = pd.to_numeric(p["Max You Can Pay"], errors="coerce")
+    from .big_brands import is_big_brand
     keep = (asks & ~cat.isin(SKIP_CATEGORIES) & ~brand.str.lower().isin(NOT_REAL_BRANDS)
-            & ~_key(brand).isin(approved) & (pay / price >= MIN_MAX_PAY_PCT))
+            & ~_key(brand).isin(approved) & (pay / price >= MIN_MAX_PAY_PCT)
+            & ~brand.map(is_big_brand))
     d = p[keep].assign(_brand=brand[keep], _price=price[keep], _pay=pay[keep],
                        _sales=pd.to_numeric(p.loc[keep, "Your Est. Sales/Mo"], errors="coerce")
                        .fillna(0).clip(upper=CAP_SALES_PER_PRODUCT), _cat=cat[keep])

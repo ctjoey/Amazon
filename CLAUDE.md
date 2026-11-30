@@ -19,6 +19,10 @@
   Simply Organic / Frontier Co-op spices (grocery). Skip Aura Cacia/health/beauty items.
 - SALES RULE (owner, 2026-11-29): products must sell 300-3,000 a month (whole listing). This is
   the default for `find`, `sellers` and `sections`.
+- NO BIG BRANDS (owner, 2026-11-30: "using this to get in the door"): `sourcing/big_brands.py`
+  lists them; searches and Apply To Sell leave them out unless Amazon already says Yes. Owner
+  wants to revisit big brands later (option A: keep them with a "Big brand" label). Amazon-only
+  (Chinese private-label) brand check via buy-box ownership was offered; owner said keep it simple.
 - NO health or beauty products (owner's rule, 2026-11-29). Don't search the `health` or
   `beauty` categories, and leave those products out of suggestions.
 - Tools live in `sourcing/` (see README.md; `python -m sourcing --help`). Keepa key is in the `KEEPA_API_KEY`

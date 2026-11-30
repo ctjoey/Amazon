@@ -1,14 +1,14 @@
 {
   "brands/16-wholesale": {
     "searched": "2026-11-29",
-    "products": 89,
+    "products": 10,
     "you_can_sell": 0,
     "in_master": false,
-    "label": "Wholesale-reseller brands (16): HVAC, farm/hardware, auto, coin supplies; $12-100; 30+ sold/mo; 2-20 FBA"
+    "label": "Wholesale-reseller brands (16): HVAC, farm/hardware, auto, coin supplies; $12-100; 300+ sold/mo; 2-20 FBA"
   },
   "tools/hvac": {
     "searched": "2026-11-29",
-    "products": 32,
+    "products": 22,
     "you_can_sell": 0,
     "in_master": false,
     "label": "Section: Tools > HVAC; $12-$100; 300-3000 sold/mo; 2-20 FBA"
@@ -22,42 +22,42 @@
   },
   "tools/electrical": {
     "searched": "2026-11-29",
-    "products": 125,
+    "products": 100,
     "you_can_sell": 0,
     "in_master": false,
     "label": "Section: Tools > Electrical; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "tools/hardware": {
     "searched": "2026-11-29",
-    "products": 146,
+    "products": 142,
     "you_can_sell": 0,
     "in_master": false,
     "label": "Section: Tools > Hardware; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "tools/measuring": {
     "searched": "2026-11-30",
-    "products": 19,
+    "products": 9,
     "you_can_sell": 0,
     "in_master": false,
     "label": "Section: Tools > Measuring & Layout Tools; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "tools/welding": {
     "searched": "2026-11-30",
-    "products": 40,
+    "products": 39,
     "you_can_sell": 1,
     "in_master": false,
     "label": "Section: Tools > Welding & Soldering; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "tools/safety": {
     "searched": "2026-11-30",
-    "products": 94,
+    "products": 79,
     "you_can_sell": 0,
     "in_master": false,
     "label": "Section: Tools > Safety & Security; $12-$100; 300-3000 sold/mo; 2-20 FBA"
   },
   "tools/power-hand-tools": {
     "searched": "2026-11-30",
-    "products": 200,
+    "products": 143,
     "you_can_sell": 6,
     "in_master": false,
     "label": "Section: Tools > Power & Hand Tools; $12-$100; 300-3000 sold/mo; 2-20 FBA"

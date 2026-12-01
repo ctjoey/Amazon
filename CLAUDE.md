@@ -66,7 +66,11 @@
   = $670.05 (+ $58 packing supplies from Amazon); Kole SO355963 in Drive folder "Orders"
   (1VU3pP7wlLk7YhgBJZKsVkd8lOMn2spXd; sales order only, LOA requested in notes; Bill To Paul Capozza =
   Seller Central legal name/address, OK). NEXT: invoice arrives at ship -> apply for 4 brands;
-  Barocity 82, Leisure Arts 18, Sigalux 24, LitezAll 24; ~$1,057 profit after freight. Ships to the
+  Barocity 82, Leisure Arts 18, Sigalux 24, LitezAll 24; ~$940 profit after ALL costs.
+  "Inventory & Sales Tracker" Google Sheet in Orders folder (1lvIwEyZYyJEQ89jnu0c0tkr-4C5sfTaWSQfP1T7pCOI):
+  tabs Inventory (per line, formulas: landed cost incl. freight/ship-to-Amazon/supplies split by weight,
+  profit, ROI, status, approval, units sold), Orders, Summary, How To Use. Owner edits it directly;
+  add new orders there (read it before changing; Drive can't edit in place). Ships to the
   owner in Painesville OH (temporary home; owner preps/labels himself); bills to Fort Pierce.
 - NO health or beauty products (owner's rule, 2026-11-29). Don't search the `health` or
   `beauty` categories, and leave those products out of suggestions.

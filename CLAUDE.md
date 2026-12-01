@@ -63,7 +63,9 @@
   6. Supplier stock and lot sizes on the live site (catalog feeds can be wrong: Lion lantern lots of 5).
   7. Freight and sell-through time at your share; health/beauty, licensed (IP risk) and hazmat out.
   KOLE FIRST ORDER PLACED 2026-12-01, order #2000383271: 7 items, 148 units, $501.90 + $168.15 freight
-  = $670.05 (+ $58 packing supplies from Amazon); NEXT: invoice arrives at ship -> apply for 5 brands;
+  = $670.05 (+ $58 packing supplies from Amazon); Kole SO355963 in Drive folder "Orders"
+  (1VU3pP7wlLk7YhgBJZKsVkd8lOMn2spXd; sales order only, LOA requested in notes; Bill To Paul Capozza =
+  Seller Central legal name/address, OK). NEXT: invoice arrives at ship -> apply for 4 brands;
   Barocity 82, Leisure Arts 18, Sigalux 24, LitezAll 24; ~$1,057 profit after freight. Ships to the
   owner in Painesville OH (temporary home; owner preps/labels himself); bills to Fort Pierce.
 - NO health or beauty products (owner's rule, 2026-11-29). Don't search the `health` or
@@ -164,7 +166,7 @@
   filled in by the owner; Products has Approved / Restricted). Brands/ASINs already in it
   are not re-added.
 - Current Drive copy: "Master Brand Leads", file ID `10OhSxed0krppEb98m9t3gc3Ks_7sib7up6xyn-_Wr_M`,
-  modifiedTime after last upload `2026-12-01T03:57:13.751Z`.
+  modifiedTime after last upload `2026-12-01T03:57:13.751Z` (owner edited it 2026-12-01T18:15Z: download before next save).
   2026-12-01 03:57 UTC: owner's Apply To Sell edits (all 957 "No" + min-order units) and Suppliers
   notes merged; storefront-stalking + supplier cross-check results merged (master 5,575 products,
   222 Yes; Apply To Sell 1,042, 85 new brands not yet origin-checked: run `brand-check`). Old copies trashed.

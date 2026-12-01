@@ -34,6 +34,15 @@
   Buy First, Apply To Sell and future searches (kept in Products as a record).
 - ROYALMARK DISTRIBUTOR is a scam (owner, 2026-11-30): never suggest it. Keurig descaler
   (B085112R85) has no trusted supplier yet.
+- SUPPLIER OUTREACH BOARD (owner, 2026-12-01; contacted 2026-11-30): 21 contacted (TropiClean, Nelko,
+  Lang, Wrap-It, JT Eaton, Whitman, White House Hist. Assoc., Guittard, Lemax, Wholesome Yum, Kole
+  Imports, Kikkerland, RSVP Intl, Urnex, Totally Bamboo, drift, bambu, P&S Detail, Sweets Indeed,
+  E-Z Ink, Stencil Ease = do not pursue). Import Crate (Treefrog) not contacted: form broken.
+  REAL CHANCES: Whitman (Amazon OK, no MAP, cards; needs W-9 + FL resale cert; price sheet to score),
+  Kole Imports (FBA program, $500 min, authorization letter; catalog to score), Lemax ($500 min,
+  Feb-Jul window; Amazon OK not confirmed). DEAD: bambu (bans Amazon); published Amazon bans or
+  closed: HomeoPet, Vetnique, Spin Master, Toysmith, P&G/ZEVO, LINCOLN ELECTRIC; scams: Royalmark,
+  Nations Distributor. Amazon side: no brand formally applied for yet (the 298 "No" were checks).
 - NO health or beauty products (owner's rule, 2026-11-29). Don't search the `health` or
   `beauty` categories, and leave those products out of suggestions.
 - Tools live in `sourcing/` (see README.md; `python -m sourcing --help`). Keepa key is in the `KEEPA_API_KEY`

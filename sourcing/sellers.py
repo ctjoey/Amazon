@@ -154,3 +154,49 @@ def find_from_sellers(client: KeepaClient, seeds: list[str], n_sellers: int, max
         client.log(f"  {row['Seller Name'] or r['seller_id']}: {row['Storefront Size']} products "
                    f"({client.tokens_left} tokens left)")
     return pd.DataFrame(rows), candidate_asins(stores, skip | set(seeds), max_products)
+
+
+# --- Storefront stalking (2026-12-01): Keepa's product finder can filter by seller, so one
+# query (~10 tokens) returns only the products in a seller's store that meet the owner's
+# rules, instead of looking up every product in the store.
+
+def storefront_matches(client: KeepaClient, seller_id: str, selection: dict,
+                       pages: int = 1) -> list[str]:
+    """ASINs that seller has an offer on and that match the finder selection."""
+    out: list[str] = []
+    for page in range(pages):
+        got = client.finder({**selection, "sellerIds": [seller_id]}, per_page=100, page=page)
+        out += got
+        if len(got) < 100:
+            break
+    return list(dict.fromkeys(a.upper() for a in out))
+
+
+def seller_info(client: KeepaClient, seller_ids: list[str]) -> dict[str, dict]:
+    """Basic seller details (name, address, rating), 1 token per seller, 100 per request."""
+    out: dict[str, dict] = {}
+    ids = list(dict.fromkeys(seller_ids))
+    for i in range(0, len(ids), 100):
+        got = client._get("seller", {"domain": client.domain, "seller": ",".join(ids[i:i + 100])})
+        out.update(got.get("sellers") or {})
+    return out
+
+
+def country(info: dict) -> str:
+    addr = info.get("address") or []
+    return str(addr[-1]).upper() if addr else ""
+
+
+def discover_sellers(client: KeepaClient, asins: list[str], skip: set[str],
+                     min_won_pct: float = 5.0) -> pd.DataFrame:
+    """New FBA sellers who win the buy box on these products, with name and country."""
+    bb = buybox_sellers(client.products(asins, by="asin", buybox=True), min_won_pct)
+    ranked = rank_sellers(bb[~bb["seller_id"].isin(skip)])
+    if ranked.empty:
+        return ranked
+    info = seller_info(client, ranked["seller_id"].tolist())
+    ranked["Seller Name"] = ranked["seller_id"].map(lambda s: (info.get(s) or {}).get("sellerName") or "")
+    ranked["Country"] = ranked["seller_id"].map(lambda s: country(info.get(s) or {}))
+    ranked["Rating %"] = ranked["seller_id"].map(lambda s: (info.get(s) or {}).get("currentRating"))
+    ranked["Ratings"] = ranked["seller_id"].map(lambda s: (info.get(s) or {}).get("currentRatingCount"))
+    return ranked

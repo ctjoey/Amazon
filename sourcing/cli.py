@@ -37,6 +37,7 @@ from __future__ import annotations
 import argparse
 import sys
 from dataclasses import fields
+from datetime import date
 from pathlib import Path
 
 import pandas as pd
@@ -262,6 +263,104 @@ def cmd_sellers(a) -> int:
     return 0
 
 
+def cmd_stalk(a) -> int:
+    """Storefront stalking: find products in other sellers' stores that meet your rules."""
+    from .finder import brand_table, build_selection, lookup_products
+    from .master import known_asins
+    from .origin import is_amazon_only
+    from .sections import pending_asins
+    from .sellers import (discover_sellers, is_import_brand, seller_info, storefront_matches,
+                          country, AMAZON_SELLER_IDS)
+    from .big_brands import is_big_brand
+    s = _settings(a)
+    client = _client()
+    tab = pd.read_excel(a.master, sheet_name="Sellers") if "Sellers" in pd.ExcelFile(a.master).sheet_names else pd.DataFrame()
+    known_ids = set(tab["Seller ID"].astype(str)) if not tab.empty else set()
+    rows = []
+    ids = list(a.seller_ids or [])
+    if not ids and not a.discover:
+        ids = tab.loc[tab["Store Type"].eq("multi brand"), "Seller ID"].astype(str).tolist()
+    if a.discover:
+        p = pd.read_excel(a.master, sheet_name="Products")
+        brand = p["Brand"].astype(str).str.replace("\u200e", "").str.strip()
+        sold = pd.to_numeric(p["Sales/Mo (all sellers)"], errors="coerce")
+        fba = pd.to_numeric(p["FBA Sellers"], errors="coerce")
+        ok = (sold.ge(30)
+              & ~brand.map(is_amazon_only) & ~brand.map(is_big_brand) & ~brand.map(is_import_brand)
+              & ~p["Category"].astype(str).isin(a.exclude_categories or ()))
+        yes = p["Can You Sell?"].astype(str).str.startswith("Yes")
+        ok &= fba.ge(2) & (yes | fba.ge(3))
+        seeds = (p[ok].assign(_b=brand[ok], _s=sold[ok], _y=yes[ok])
+                 .sort_values(["_y", "_s"], ascending=False)
+                 .groupby("_b", sort=False).head(1)["ASIN"].astype(str).head(a.discover).tolist())
+        print(f"Finding new sellers on {len(seeds)} products (one per brand, ~3 tokens each)...")
+        found = discover_sellers(client, seeds, known_ids | set(ids) | AMAZON_SELLER_IDS)
+        found = found[found["Country"].eq("US")].head(a.max_new_sellers)
+        print(f"  {len(found)} new US sellers to look at.")
+        ids += found["seller_id"].tolist()
+        for _, r in found.iterrows():
+            rows.append({"Seller ID": r["seller_id"], "Seller Name": r["Seller Name"],
+                         "Country": r["Country"], "Rating %": r["Rating %"], "Ratings": r["Ratings"],
+                         "Your Products They Sell": int(r["your_products"])})
+    ids = list(dict.fromkeys(ids))
+    info = seller_info(client, [i for i in ids if i not in {r["Seller ID"] for r in rows}])
+    have = {r["Seller ID"] for r in rows}
+    for sid in ids:
+        if sid not in have:
+            i = info.get(sid) or {}
+            rows.append({"Seller ID": sid, "Seller Name": i.get("sellerName") or "", "Country": country(i),
+                         "Rating %": i.get("currentRating"), "Ratings": i.get("currentRatingCount"),
+                         "Your Products They Sell": None})
+    sel = build_selection([], a.min_price, a.max_price, a.min_monthly_sold, a.min_fba, a.max_fba,
+                          a.max_monthly_sold)
+    matches: dict[str, list[str]] = {}
+    for r in rows:
+        if client.tokens_left is not None and client.tokens_left < a.min_tokens:
+            print(f"Stopping: only {client.tokens_left} Keepa tokens left.")
+            break
+        m = storefront_matches(client, r["Seller ID"], sel, pages=a.pages)
+        matches[r["Seller ID"]] = m
+        r["Matching Products"] = len(m)
+        r["Storefront Link"] = f"https://www.amazon.com/s?me={r['Seller ID']}"
+        print(f"  {str(r['Seller Name'])[:30]:<31} {r['Country'] or '??':<3} {len(m)} products match your rules")
+    skip = known_asins(a.master) | pending_asins()
+    asins = [x for x in dict.fromkeys(x for m in matches.values() for x in m) if x not in skip]
+    print(f"Looking up {len(asins)} new products...")
+    products = lookup_products(client, asins, s, buybox=False, amazon=_amazon(a),
+                               exclude_categories=tuple(a.exclude_categories or ()),
+                               min_price=a.min_price, max_price=a.max_price,
+                               min_monthly_sold=a.min_monthly_sold, max_monthly_sold=a.max_monthly_sold,
+                               drop=lambda df: df["brand"].map(is_import_brand))
+    sellers = pd.DataFrame(rows)
+    if not products.empty:
+        who = {}
+        for sid, m in matches.items():
+            for x in m:
+                who.setdefault(x, []).append(sid)
+        yes = products.set_index("asin")["can_you_sell"].eq("Yes")
+        sellers["New Products You Can Sell"] = sellers["Seller ID"].map(
+            lambda sid: int(sum(yes.get(x, False) for x in matches.get(sid, []))))
+    brands = brand_table(products)
+    label = f"Storefront stalking ({len(matches)} sellers)"
+    criteria = pd.DataFrame(
+        [("searched", label), ("price", f"${a.min_price:.0f}-${a.max_price:.0f}"),
+         ("monthly sold", f"{a.min_monthly_sold}-{a.max_monthly_sold}"),
+         ("FBA sellers", f"{a.min_fba}-{a.max_fba}")], columns=["criteria", "value"])
+    out = Path(a.out)
+    out.parent.mkdir(exist_ok=True)
+    write_finder_workbook(out, brands, products, criteria)
+    with pd.ExcelWriter(out, engine="openpyxl", mode="a") as w:
+        sellers.to_excel(w, sheet_name="Sellers", index=False)
+    if not products.empty:
+        yes = products["can_you_sell"].eq("Yes")
+        print(f"\n{len(products)} new products from {len(brands)} brands; you can sell {int(yes.sum())}.")
+        for _, r in products[yes].head(25).iterrows():
+            print(f"  {r['asin']}  {str(r['brand'])[:22]:<23} ${r['sell_price']:.2f}  "
+                  f"pay <= ${r['max_unit_cost']:.2f}  {r['monthly_sales']:.0f}/mo  {str(r['title'])[:50]}")
+    print(f"\nSaved: {out} (add it to the master later with: python -m sourcing master --add {out})")
+    return 0
+
+
 def cmd_sections(a) -> int:
     from .finder import build_selection, find_brands
     from .master import add_to_master, known_asins
@@ -438,6 +537,24 @@ def main(argv: list[str] | None = None) -> int:
                     help="Don't add results to the master workbook")
     _add_settings(fd)
 
+    st = sub.add_parser("stalk", help="Storefront stalking: products in other sellers' stores that meet your rules")
+    st.add_argument("--master", default="master_brand_leads.xlsx")
+    st.add_argument("--seller-ids", nargs="*", help="Sellers to look at (default: multi-brand sellers on the Sellers tab)")
+    st.add_argument("--discover", type=int, default=0, help="Also find new sellers from this many master products (~3 tokens each)")
+    st.add_argument("--max-new-sellers", type=int, default=40)
+    st.add_argument("--pages", type=int, default=2, help="Up to 100 matching products per page per seller")
+    st.add_argument("--min-tokens", type=int, default=60)
+    st.add_argument("--min-price", type=float, default=12)
+    st.add_argument("--max-price", type=float, default=100)
+    st.add_argument("--min-monthly-sold", type=int, default=300)
+    st.add_argument("--max-monthly-sold", type=int, default=3000)
+    st.add_argument("--min-fba", type=int, default=2)
+    st.add_argument("--max-fba", type=int, default=20)
+    st.add_argument("--exclude-categories", nargs="*", default=["health", "beauty"])
+    st.add_argument("--no-amazon-check", dest="amazon", action="store_false")
+    st.add_argument("--out", default=f"results_pending/storefronts_{date.today().isoformat()}.xlsx")
+    _add_settings(st)
+
     sl = sub.add_parser("sellers", help="Find products from other sellers' storefronts")
     sl.add_argument("--master", default="master_brand_leads.xlsx",
                     help="Master workbook to start from and add results to")
@@ -502,7 +619,7 @@ def main(argv: list[str] | None = None) -> int:
     try:
         return {"tokens": cmd_tokens, "score": cmd_score, "find": cmd_find,
                 "master": cmd_master, "amazon": cmd_amazon, "check": cmd_check,
-                "sellers": cmd_sellers, "sections": cmd_sections,
+                "sellers": cmd_sellers, "stalk": cmd_stalk, "sections": cmd_sections,
                 "brand-check": cmd_brand_check}[a.cmd](a)
     except Exception as e:  # show a plain message instead of a traceback for expected errors
         from .amazon_api import AmazonError

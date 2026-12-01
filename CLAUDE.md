@@ -62,7 +62,8 @@
   5. Amazon approval minimum in Seller Central (owner checks) and that the order meets it per brand.
   6. Supplier stock and lot sizes on the live site (catalog feeds can be wrong: Lion lantern lots of 5).
   7. Freight and sell-through time at your share; health/beauty, licensed (IP risk) and hazmat out.
-  KOLE FIRST ORDER (2026-12-01, staged, not paid): 7 items, 148 units, $501.90 + $168.15 freight;
+  KOLE FIRST ORDER PLACED 2026-12-01, order #2000383271: 7 items, 148 units, $501.90 + $168.15 freight
+  = $670.05 (+ $58 packing supplies from Amazon); NEXT: invoice arrives at ship -> apply for 5 brands;
   Barocity 82, Leisure Arts 18, Sigalux 24, LitezAll 24; ~$1,057 profit after freight. Ships to the
   owner in Painesville OH (temporary home; owner preps/labels himself); bills to Fort Pierce.
 - NO health or beauty products (owner's rule, 2026-11-29). Don't search the `health` or

@@ -140,8 +140,8 @@
   with "Date Added" and "Search" columns plus Approved / Restricted / Contacted (Yes/No,
   filled in by the owner; Products has Approved / Restricted). Brands/ASINs already in it
   are not re-added.
-- Current Drive copy: "Master Brand Leads", file ID `1nDJkLiV0MamoC-FkFo8xafcaEgLAhqHwvelZoMKZfpY`,
-  modifiedTime after last upload `2026-11-30T21:11:20.666Z`.
+- Current Drive copy: "Master Brand Leads", file ID `1W8mP6PQJyG5Zq5MfB_nK6V_sXLy_Vz-XMiA6VBBHP0U`,
+  modifiedTime after last upload `2026-12-01T00:16:23.642Z`.
 - The Drive tool can't edit a sheet in place, so after every `find` or `check` run:
   1. BEFORE running `find`: look up the Drive master's modifiedTime (search_files). If it's
      newer than the time above, the owner edited it: download it (download_file_content,

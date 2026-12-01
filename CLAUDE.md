@@ -43,6 +43,13 @@
   Feb-Jul window; Amazon OK not confirmed). DEAD: bambu (bans Amazon); published Amazon bans or
   closed: HomeoPet, Vetnique, Spin Master, Toysmith, P&G/ZEVO, LINCOLN ELECTRIC; scams: Royalmark,
   Nations Distributor. Amazon side: no brand formally applied for yet (the 298 "No" were checks).
+- KOLE + WHITMAN SCORED (2026-12-01): Kole catalog (5,853 items; 4,088 in allowed categories) scored by
+  UPC: each UPC matches ~1-6 Amazon listings (~1.5 tokens/UPC). 10 profitable (Barocity soccer balls, Bone
+  Dry pet mats, Leisure Arts Aida cloth, Grip-Rite gloves, Handy Helpers lazy Susan, Sigalux bulbs, air
+  drumsticks; ~$528 order), all "approval required"; low volume (10-50/mo). Drive sheet "Kole Imports
+  Scored 2026-12-01" (1farSyWdEcX1JahlN-kKm5BCFxWQp65YKgoQ2GCEXEHY). Whitman Level 1 (55% of list):
+  300 ASINs checked; popular folders need 56-70% off; skip Whitman at Level 1. `score` now caches
+  lookups (--cache) and resumes; wrap long runs in `timeout 6600` (2-hour background limit).
 - NO health or beauty products (owner's rule, 2026-11-29). Don't search the `health` or
   `beauty` categories, and leave those products out of suggestions.
 - Tools live in `sourcing/` (see README.md; `python -m sourcing --help`). Keepa key is in the `KEEPA_API_KEY`

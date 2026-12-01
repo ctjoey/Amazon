@@ -50,6 +50,21 @@
   Scored 2026-12-01" (1farSyWdEcX1JahlN-kKm5BCFxWQp65YKgoQ2GCEXEHY). Whitman Level 1 (55% of list):
   300 ASINs checked; popular folders need 56-70% off; skip Whitman at Level 1. `score` now caches
   lookups (--cache) and resumes; wrap long runs in `timeout 6600` (2-hour background limit).
+- BUY VETTING STANDARD (owner, 2026-12-01: "This is the type of research I expect going forward").
+  Before calling any product a buy, check ALL of these with live data (not just the scored sheet):
+  1. Live Keepa price/buy box today (prices move: Lifelines fell $15.55 -> $11.03 in days).
+  2. Who wins the buy box (seller names, %, country); is a seller the brand owner or the supplier itself?
+  3. RESELLER TOLERANCE, brand-wide: pull offers (`offers=20`) on ALL the brand's ASINs (finder
+     brand=...) and count third-party NEW sellers, especially ones active this year/today. One listing
+     with only the brand selling proves nothing (LitezAll: 2 lanterns brand-only, but 50 resellers in 2026).
+  4. Invoice brand name: the supplier's own product name must contain the brand (Kole can't edit
+     invoices; "Tempered Glass Rotating Dish" can't unlock Handy Helpers).
+  5. Amazon approval minimum in Seller Central (owner checks) and that the order meets it per brand.
+  6. Supplier stock and lot sizes on the live site (catalog feeds can be wrong: Lion lantern lots of 5).
+  7. Freight and sell-through time at your share; health/beauty, licensed (IP risk) and hazmat out.
+  KOLE FIRST ORDER (2026-12-01, staged, not paid): 7 items, 148 units, $501.90 + $168.15 freight;
+  Barocity 82, Leisure Arts 18, Sigalux 24, LitezAll 24; ~$1,057 profit after freight. Ships to the
+  owner in Painesville OH (temporary home; owner preps/labels himself); bills to Fort Pierce.
 - NO health or beauty products (owner's rule, 2026-11-29). Don't search the `health` or
   `beauty` categories, and leave those products out of suggestions.
 - Tools live in `sourcing/` (see README.md; `python -m sourcing --help`). Keepa key is in the `KEEPA_API_KEY`

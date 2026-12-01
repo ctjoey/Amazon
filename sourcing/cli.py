@@ -141,7 +141,7 @@ def cmd_score(a) -> int:
         per = 3 if a.buybox else 1
         print(f"Looking up {len(codes)} UPCs and {len(asins)} ASINs on Keepa "
               f"(about {(len(codes) + len(asins)) * per} tokens)...")
-        prods = _cached_lookup(client, codes, asins, a.buybox, a.cache or (
+        prods = _cached_lookup(client, codes, asins, a.buybox, Path(a.cache) if a.cache else (
             Path(a.out or a.supplier).with_suffix(".keepa_cache.jsonl")))
         keepa = products_to_frame(prods)
         if a.save_keepa and not keepa.empty:

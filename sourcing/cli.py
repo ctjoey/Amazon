@@ -95,6 +95,31 @@ def cmd_tokens(a) -> int:
     return 0
 
 
+def _cached_lookup(client, codes, asins, buybox, cache: Path) -> list:
+    """Look up UPCs/ASINs 100 at a time, saving each batch to a cache file so a stopped
+    run picks up where it left off."""
+    import json
+    done, prods = set(), []
+    if cache.exists():
+        for line in cache.read_text().splitlines():
+            if line.strip():
+                d = json.loads(line)
+                done.update(d["items"])
+                prods += d["products"]
+        print(f"Resuming: {len(done)} already looked up (cache {cache})")
+    for by, items in (("code", codes), ("asin", asins)):
+        todo = [i for i in dict.fromkeys(items) if i not in done]
+        for start in range(0, len(todo), 100):
+            batch = todo[start:start + 100]
+            got = client.products(batch, by=by, buybox=buybox)
+            with cache.open("a") as f:
+                f.write(json.dumps({"items": batch, "products": got}) + "\n")
+            prods += got
+            print(f"Keepa: {by} {start + len(batch)}/{len(todo)} done "
+                  f"({client.tokens_left} tokens left)", flush=True)
+    return prods
+
+
 def cmd_score(a) -> int:
     s = _settings(a)
     supplier, scols = load_supplier(a.supplier, _pairs(a.supplier_col), a.cost_is_per_case)
@@ -116,11 +141,8 @@ def cmd_score(a) -> int:
         per = 3 if a.buybox else 1
         print(f"Looking up {len(codes)} UPCs and {len(asins)} ASINs on Keepa "
               f"(about {(len(codes) + len(asins)) * per} tokens)...")
-        prods = []
-        if codes:
-            prods += client.products(codes, by="code", buybox=a.buybox)
-        if asins:
-            prods += client.products(asins, by="asin", buybox=a.buybox)
+        prods = _cached_lookup(client, codes, asins, a.buybox, a.cache or (
+            Path(a.out or a.supplier).with_suffix(".keepa_cache.jsonl")))
         keepa = products_to_frame(prods)
         if a.save_keepa and not keepa.empty:
             keepa.to_csv(a.save_keepa, index=False)
@@ -489,6 +511,8 @@ def main(argv: list[str] | None = None) -> int:
                      help="Look products up live with the Keepa API (needs KEEPA_API_KEY)")
     sc.add_argument("--no-buybox", dest="buybox", action="store_false",
                     help="With --keepa-api: skip buy box data (1 token/product instead of 3)")
+    sc.add_argument("--cache", help="With --keepa-api: file that saves lookups so a stopped "
+                    "run can resume (default: next to --out)")
     sc.add_argument("--save-keepa", help="With --keepa-api: also save the raw Keepa data to CSV")
     sc.add_argument("--budget", type=float, default=1000, help="Total to spend (default 1000)")
     sc.add_argument("--opening-order", type=float, default=0,

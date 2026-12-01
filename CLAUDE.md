@@ -67,8 +67,9 @@
   (1VU3pP7wlLk7YhgBJZKsVkd8lOMn2spXd; sales order only, LOA requested in notes; Bill To Paul Capozza =
   Seller Central legal name/address, OK). NEXT: invoice arrives at ship -> apply for 4 brands;
   Barocity 82, Leisure Arts 18, Sigalux 24, LitezAll 24; ~$940 profit after ALL costs.
-  "Inventory & Sales Tracker" Google Sheet in Orders folder (1lvIwEyZYyJEQ89jnu0c0tkr-4C5sfTaWSQfP1T7pCOI):
-  tabs Inventory (per line, formulas: landed cost incl. freight/ship-to-Amazon/supplies split by weight,
+  "Inventory & Sales Tracker" Google Sheet in Orders folder (1UDx-3qTBzPpOKJfJ9dRmP47Hsp3xa-LAzYDyA_wDABk):
+  tabs Expenses (owner logs date/vendor/amount/type; supplies spread over all units by weight,
+  "Shipping to Amazon"+Order # replaces that order's estimate), Inventory (per line, formulas: landed cost incl. freight/ship-to-Amazon/supplies split by weight,
   profit, ROI, status, approval, units sold), Orders, Summary, How To Use. Owner edits it directly;
   add new orders there (read it before changing; Drive can't edit in place). Ships to the
   owner in Painesville OH (temporary home; owner preps/labels himself); bills to Fort Pierce.

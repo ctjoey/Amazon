@@ -89,7 +89,10 @@
   Nassau prices for the shortlist. STOPPED by owner after 700 UPCs (cache kept). Owner then added "Nassau Customer
   Quote File.xlsx" (hidden Data tab = prices, tier MG4D, dated 02/12/25: may be stale). Merged by Item Number ->
   Drive sheet "Nassau Candy Price List (merged) 2026-12-02" (1ArgBYa86Xhnt_cq3Ic9dBDcxXB6xGyvWizz72lirqA4):
-  14,177 items, 10,152 priced (8,488 CT w/ UPC). Unit Price = per piece; order unit = inner box. APPLIED: CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
+  14,177 items, 10,152 priced (8,488 CT w/ UPC). Unit Price = per piece; order unit = inner box.
+  2026-12-02: owner said don't skip soap/pasta/sauces (flags not filters). Full lookup of 8,043 UPCs (house
+  barcodes 618645/099900 skipped, mega-brands last) running: nassau_run2.py + order.json, cache.jsonl; score cached
+  items anytime with scratchpad/nassau_score.sh (no tokens). APPLIED: CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
   Bakell (needs Paul's EIN/sales answers), Wayne Herndon/Wizard Coin. Lemax maybe (Feb-Jul). 17 contacted, silent.
   NOT CONTACTED top picks: D&H Distributing, Creative Co-Op, Beistle, RINCO, Phillips Pet (call first).
 - RULES ARE FLAGS, NOT FILTERS (owner, 2026-12-02: "Don't keep the rules from finding good products. I'm

@@ -81,7 +81,9 @@
   nothing worth buying; best Cambro 4qt 2-pk ~$2.90/sale vs Amazon, Lysol Pro 32oz ~$1.85; house brands Choice/
   Noble/Lavex/EcoChoice have no Amazon sales; use WS for prep supplies, not inventory). Weiner's: Gold Bond 6-pk
   only lead, normal price $10.50-15 (spike to $38 temporary) -> pass. Keepa search = 10 tokens/term.
-  APPLIED: Petra Industries, CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
+  2026-12-02: PETRA APPROVED (awaiting welcome email/login; ask for price file w/ UPC). NASSAU CANDY APPROVED, no
+  catalog download: owner asking rep for Excel price list w/ UPC (candy = Grocery gating, meltable window
+  ~Oct 16-Apr 14, expiration dates). APPLIED: CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
   Bakell (needs Paul's EIN/sales answers), Wayne Herndon/Wizard Coin. Lemax maybe (Feb-Jul). 17 contacted, silent.
   NOT CONTACTED top picks: D&H Distributing, Creative Co-Op, Beistle, RINCO, Phillips Pet (call first).
 - RULES ARE FLAGS, NOT FILTERS (owner, 2026-12-02: "Don't keep the rules from finding good products. I'm

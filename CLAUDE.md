@@ -83,7 +83,10 @@
   only lead, normal price $10.50-15 (spike to $38 temporary) -> pass. Keepa search = 10 tokens/term.
   2026-12-02: PETRA APPROVED (awaiting welcome email/login; ask for price file w/ UPC). NASSAU CANDY APPROVED, no
   catalog download: owner asking rep for Excel price list w/ UPC (candy = Grocery gating, meltable window
-  ~Oct 16-Apr 14, expiration dates). APPLIED: CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
+  ~Oct 16-Apr 14, expiration dates). Nassau sent "Nassau Candy AZ UPC List.xlsx" (catalogs folder, 14,177 items,
+  UPC but NO prices). Keepa lookup of 11,919 CT-unit UPCs running in resumable chunks (scratchpad nassau/,
+  cache.jsonl, script nassau_run.py; ~2 tokens/UPC, ~19 h). Plan: per UPC compute max pay per piece; owner checks
+  Nassau prices for the shortlist. APPLIED: CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
   Bakell (needs Paul's EIN/sales answers), Wayne Herndon/Wizard Coin. Lemax maybe (Feb-Jul). 17 contacted, silent.
   NOT CONTACTED top picks: D&H Distributing, Creative Co-Op, Beistle, RINCO, Phillips Pet (call first).
 - RULES ARE FLAGS, NOT FILTERS (owner, 2026-12-02: "Don't keep the rules from finding good products. I'm

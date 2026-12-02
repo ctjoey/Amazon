@@ -92,7 +92,10 @@
   14,177 items, 10,152 priced (8,488 CT w/ UPC). Unit Price = per piece; order unit = inner box.
   2026-12-02: owner said don't skip soap/pasta/sauces (flags not filters). Full lookup of 8,043 UPCs (house
   barcodes 618645/099900 skipped, mega-brands last) running: nassau_run2.py + order.json, cache.jsonl; score cached
-  items anytime with scratchpad/nassau_score.sh (no tokens). APPLIED: CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
+  items anytime with scratchpad/nassau_score.sh (no tokens). PAUSED by owner at 4,000/8,043 (2026-12-02 ~22 UTC) to review:
+  94 paper passes live-vetted (scratchpad nassau_live.py/nassau_live_report.py -> live_vetted.csv) -> ~17 real (Guylian 12pk,
+  Lavazza 6pk (Italian Roast vs Gran Selezione: confirm), Bigelow 48pk, Charleston Chew, Ghirardelli 86%, Krunchy Melts,
+  Astronaut, Choc-Aid/Gumi-Aid = eligible now). Joe Tea/Bobo's/Bob's Red Mill = false matches. Resume = rerun nassau_run2.py. APPLIED: CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
   Bakell (needs Paul's EIN/sales answers), Wayne Herndon/Wizard Coin. Lemax maybe (Feb-Jul). 17 contacted, silent.
   NOT CONTACTED top picks: D&H Distributing, Creative Co-Op, Beistle, RINCO, Phillips Pet (call first).
 - RULES ARE FLAGS, NOT FILTERS (owner, 2026-12-02: "Don't keep the rules from finding good products. I'm

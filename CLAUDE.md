@@ -73,6 +73,14 @@
   profit, ROI, status, approval, units sold), Orders, Summary, How To Use. Owner edits it directly;
   add new orders there (read it before changing; Drive can't edit in place). Ships to the
   owner in Painesville OH (temporary home; owner preps/labels himself); bills to Fort Pierce.
+- SUPPLIER STATUS 2026-12-02 (owner's board, 86 suppliers; another assistant "Muse" also works on this):
+  OPEN: Kole (ordered), Whitman (Level 1 fails, no order), Weiner's (travel-size personal care, scored: pass),
+  EE Distribution/Entertainment Earth (agreement signed, resale cert next, maybe $250 refundable fee),
+  Nassau Candy (live: pull pricing, score), Frontier (reactivation pending; don't file duplicate app),
+  DollarDays (existing), WebstaurantStore (open, tax exemption ~2 days; public prices: score cleaning/kitchen).
+  APPLIED: Petra Industries, CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
+  Bakell (needs Paul's EIN/sales answers), Wayne Herndon/Wizard Coin. Lemax maybe (Feb-Jul). 17 contacted, silent.
+  NOT CONTACTED top picks: D&H Distributing, Creative Co-Op, Beistle, RINCO, Phillips Pet (call first).
 - RULES ARE FLAGS, NOT FILTERS (owner, 2026-12-02: "Don't keep the rules from finding good products. I'm
   flexible. Present the idea and I'll consider it. Act like a business partner"). When reviewing a
   supplier list or opportunity, still evaluate items that break the owner's rules (health/beauty, big
@@ -176,7 +184,8 @@
   filled in by the owner; Products has Approved / Restricted). Brands/ASINs already in it
   are not re-added.
 - Current Drive copy: "Master Brand Leads", file ID `10OhSxed0krppEb98m9t3gc3Ks_7sib7up6xyn-_Wr_M`,
-  modifiedTime after last upload `2026-12-01T03:57:13.751Z` (owner edited it 2026-12-01T18:15Z: download before next save).
+  synced from Drive (owner/Muse edits) at modifiedTime `2026-12-02T15:07:00.592Z`. Owner added a "Local Distributors" tab and a
+  Suppliers "Sign In Info" column (no passwords, only vault notes + business email; never put passwords there: repo is public).
   2026-12-01 03:57 UTC: owner's Apply To Sell edits (all 957 "No" + min-order units) and Suppliers
   notes merged; storefront-stalking + supplier cross-check results merged (master 5,575 products,
   222 Yes; Apply To Sell 1,042, 85 new brands not yet origin-checked: run `brand-check`). Old copies trashed.

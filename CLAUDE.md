@@ -77,7 +77,10 @@
   OPEN: Kole (ordered), Whitman (Level 1 fails, no order), Weiner's (travel-size personal care, scored: pass),
   EE Distribution/Entertainment Earth (agreement signed, resale cert next, maybe $250 refundable fee),
   Nassau Candy (live: pull pricing, score), Frontier (reactivation pending; don't file duplicate app),
-  DollarDays (existing), WebstaurantStore (open, tax exemption ~2 days; public prices: score cleaning/kitchen).
+  DollarDays (existing), WebstaurantStore (open; 2026-12-02 catalog pull of 211 items scored by Keepa title search:
+  nothing worth buying; best Cambro 4qt 2-pk ~$2.90/sale vs Amazon, Lysol Pro 32oz ~$1.85; house brands Choice/
+  Noble/Lavex/EcoChoice have no Amazon sales; use WS for prep supplies, not inventory). Weiner's: Gold Bond 6-pk
+  only lead, normal price $10.50-15 (spike to $38 temporary) -> pass. Keepa search = 10 tokens/term.
   APPLIED: Petra Industries, CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
   Bakell (needs Paul's EIN/sales answers), Wayne Herndon/Wizard Coin. Lemax maybe (Feb-Jul). 17 contacted, silent.
   NOT CONTACTED top picks: D&H Distributing, Creative Co-Op, Beistle, RINCO, Phillips Pet (call first).

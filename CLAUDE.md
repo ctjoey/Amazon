@@ -102,7 +102,8 @@
   recommendation, and let the owner decide. Scams, Faire and real legal/IP risks stay hard no's.
 - NO health or beauty products (owner's rule, 2026-11-29). Don't search the `health` or
   `beauty` categories, and leave those products out of suggestions.
-- Tools live in `sourcing/` (see README.md; `python -m sourcing --help`). Keepa key is in the `KEEPA_API_KEY`
+- Tools live in `sourcing/` (see README.md; `python -m sourcing --help`). Keepa plan upgraded 2026-12-02: 60 tokens/min
+  (3,600/hr, EUR 129/mo, renews Dec 29). Keepa key is in the `KEEPA_API_KEY`
   environment variable. Never print it or ask them to paste it in chat.
 
 ## Amazon "Can you sell it?" check (SP-API)

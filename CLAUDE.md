@@ -73,6 +73,11 @@
   profit, ROI, status, approval, units sold), Orders, Summary, How To Use. Owner edits it directly;
   add new orders there (read it before changing; Drive can't edit in place). Ships to the
   owner in Painesville OH (temporary home; owner preps/labels himself); bills to Fort Pierce.
+- RULES ARE FLAGS, NOT FILTERS (owner, 2026-12-02: "Don't keep the rules from finding good products. I'm
+  flexible. Present the idea and I'll consider it. Act like a business partner"). When reviewing a
+  supplier list or opportunity, still evaluate items that break the owner's rules (health/beauty, big
+  brands, sales range, etc.); present the good ones with each rule they break clearly labeled, plus a
+  recommendation, and let the owner decide. Scams, Faire and real legal/IP risks stay hard no's.
 - NO health or beauty products (owner's rule, 2026-11-29). Don't search the `health` or
   `beauty` categories, and leave those products out of suggestions.
 - Tools live in `sourcing/` (see README.md; `python -m sourcing --help`). Keepa key is in the `KEEPA_API_KEY`

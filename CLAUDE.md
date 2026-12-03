@@ -138,6 +138,9 @@
   Owner asked 2026-12-03 "why not scale the best up to $800?": 90-day max (B7) per line = Honeysuckle (own rank, 27/mo) 40-81,
   Basil ~8/mo (rank shared with 3 scents) 24, Rainwater 12, Alba Mango ~4/mo (5 scents share rank) 12, Gumi-Aid 12 pcs -> $500-710 max;
   $800 needs ~100 Honeysuckle (~4 mo, >half the order, approval not yet checked). Offered: wait for new price list (rec) or bend B7.
+  MRS. MEYER'S brand approval = 100 units combined (owner screenshot 2026-12-03, invoice on/after Jun 6 2026). Nassau carries 100 MM SKUs
+  but only 3 lotions pass live (Plumberry $0.40 at $15.23; multipack listings lose money). 100 MM units = Honeysuckle 64 + Basil 24 +
+  Rainwater 12 ($537) + Alba 12 + Gumi 12 = ~$623 (Honeysuckle 80 -> ~$706); still under $800. Mrs. Meyer's = SC Johnson (big-brand flag).
   PETRA SCORED 2026-12-03: full list (Drive catalogs 'Petra-Product-List-2026-12-02.csv', 2,178 items, header row 3, latin-1)
   -> 2,002 matched, 26 paper passes; live vet (scratchpad petra_live.py/petra_analyze.py) -> only PIONEER car audio is real (all need
   Pioneer brand approval; 50 resellers/90d; Amazon sells most; Petra marks them discontinued, small stock). Best: TS-A6991FH, TS-A1601C.

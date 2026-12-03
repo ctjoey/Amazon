@@ -95,7 +95,10 @@
   items anytime with scratchpad/nassau_score.sh (no tokens). PAUSED by owner at 4,000/8,043 (2026-12-02 ~22 UTC) to review:
   94 paper passes live-vetted (scratchpad nassau_live.py/nassau_live_report.py -> live_vetted.csv) -> ~17 real (Guylian 12pk,
   Lavazza 6pk (Italian Roast vs Gran Selezione: confirm), Bigelow 48pk, Charleston Chew, Ghirardelli 86%, Krunchy Melts,
-  Astronaut, Choc-Aid/Gumi-Aid = eligible now). Joe Tea/Bobo's/Bob's Red Mill = false matches. Resume = rerun nassau_run2.py. APPLIED: CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
+  Astronaut, Choc-Aid/Gumi-Aid = eligible now). Joe Tea/Bobo's/Bob's Red Mill = false matches. FINISHED 2026-12-03 00:10 UTC (8,291 UPCs, 14,272 listings,
+  183 paper passes, 183 live-checked): Drive sheet "Nassau Candy Scored 2026-12-02" (1K6fs-e7_4V9yEjT4xQ3chpfbwoLKRjFKOA40vWHpxuI),
+  tabs Shortlist (Group 1 sell now .. 7 rejected) + All Live Checked; script scratchpad nassau_final.py. New top picks: Godiva
+  pearls 6-pk/dark bar, Pretzelized, Million Dollar Bar; Patsy's/Mackays/Sioux City heavy glass. Owner picks -> full vetting standard. APPLIED: CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
   Bakell (needs Paul's EIN/sales answers), Wayne Herndon/Wizard Coin. Lemax maybe (Feb-Jul). 17 contacted, silent.
   NOT CONTACTED top picks: D&H Distributing, Creative Co-Op, Beistle, RINCO, Phillips Pet (call first).
 - RULES ARE FLAGS, NOT FILTERS (owner, 2026-12-02: "Don't keep the rules from finding good products. I'm

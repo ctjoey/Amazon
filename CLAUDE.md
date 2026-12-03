@@ -135,6 +135,9 @@
   -> Nassau NOT NOW; re-evaluate with a current price file (ours is Feb 2025), Grocery approval, a 300+ lb order (glass), restricted-list change.
   Ghirardelli 86% strong but 200-unit brand minimum. Lesson: listings with no current offers/no BB history in 90 days = unproven price;
   variation families share sales rank (drops overstate one ASIN). TOS Prep fees ~$0.55-1.00/unit (directories); freight both ways ~equal.
+  Owner asked 2026-12-03 "why not scale the best up to $800?": 90-day max (B7) per line = Honeysuckle (own rank, 27/mo) 40-81,
+  Basil ~8/mo (rank shared with 3 scents) 24, Rainwater 12, Alba Mango ~4/mo (5 scents share rank) 12, Gumi-Aid 12 pcs -> $500-710 max;
+  $800 needs ~100 Honeysuckle (~4 mo, >half the order, approval not yet checked). Offered: wait for new price list (rec) or bend B7.
   PETRA SCORED 2026-12-03: full list (Drive catalogs 'Petra-Product-List-2026-12-02.csv', 2,178 items, header row 3, latin-1)
   -> 2,002 matched, 26 paper passes; live vet (scratchpad petra_live.py/petra_analyze.py) -> only PIONEER car audio is real (all need
   Pioneer brand approval; 50 resellers/90d; Amazon sells most; Petra marks them discontinued, small stock). Best: TS-A6991FH, TS-A1601C.

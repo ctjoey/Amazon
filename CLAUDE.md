@@ -141,6 +141,10 @@
   MRS. MEYER'S brand approval = 100 units combined (owner screenshot 2026-12-03, invoice on/after Jun 6 2026). Nassau carries 100 MM SKUs
   but only 3 lotions pass live (Plumberry $0.40 at $15.23; multipack listings lose money). 100 MM units = Honeysuckle 64 + Basil 24 +
   Rainwater 12 ($537) + Alba 12 + Gumi 12 = ~$623 (Honeysuckle 80 -> ~$706); still under $800. Mrs. Meyer's = SC Johnson (big-brand flag).
+  OWNER 2026-12-03: "OK sliding outside 90 days for any product as long as it's profitable. All rules have some flexibility if presented
+  properly" -> B7 is a flag: show sell-through months + price floor. NASSAU ORDER v4 (md Nassau-Order-v4-2026-12-03): Honeysuckle 90,
+  Basil 36, Rainwater 12, Alba Mango 12, Gumi-Aid 1 box = 162 units $829.02, 138 Mrs. Meyer's (unlocks brand), ~$950 profit, ~$1,070 cash;
+  TOS Prep recommended (lotions need bagging). Waiting on rep: current prices, MM/Alba allowed, ship to TOS; owner checks Alba minimum.
   PETRA SCORED 2026-12-03: full list (Drive catalogs 'Petra-Product-List-2026-12-02.csv', 2,178 items, header row 3, latin-1)
   -> 2,002 matched, 26 paper passes; live vet (scratchpad petra_live.py/petra_analyze.py) -> only PIONEER car audio is real (all need
   Pioneer brand approval; 50 resellers/90d; Amazon sells most; Petra marks them discontinued, small stock). Best: TS-A6991FH, TS-A1601C.

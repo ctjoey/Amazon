@@ -148,6 +148,10 @@
   NASSAU QUOTES REQUESTED 2026-12-03 from rep Lisa Fusaro (owner_data/Nassau-Emails-To-Lisa-2026-12-03.md): email 1 = v3 Rigoni/Lindt
   basket, email 2 = Mrs. Meyer's basket (H90/B36/R18 + Gumi-Aid "x12 boxes" = should be 1 box/12 pcs). Plan: when quote returns, merge into
   ONE order, re-check live, then decide prep center (TOS) vs Ohio. Watch: Lindt restricted, glass needs 300+ lb total (combined ~210-230 lb).
+  300 LB MATH (2026-12-03, Keepa weights; wildflower fixed to 1.08 lb): both emails ~223 lb product, ~204 lb without Lindt. To hit 300 lb
+  without Lindt: +78 Honeysuckle (if Nassau counts carton weight, ~10%) to +108 (product only) = $406-563; Honeysuckle total 168-198 =
+  6-7 mo at 27/mo (past 181-day aged-stock fee). Better mix offered: +36 Rigoni orange blossom honey (sells ~18/mo, $316) + 36-66 Honeysuckle.
+  Ask Lisa how 300 lb is measured.
   NEW UNITED quote (Muse, 2026-12-03) live-checked: Duck HD 6-pk B000GR5XCW ($14.42, Amazon 99% BB), Duck Tape B0000DH4ME ($7.16, Amazon
   100%), Loctite Ultra Gel B00ELV2D0Y ($4.49, Amazon 100%, hazmat UN3334) = lose money at ANY cost (fees > price) -> not now. Loctite 243
   B009I2UC3Q: Amazon out 98%, 9 FBA sellers rotate BB at $14-15.78, 4,000/mo, hazmat UN3082 (US unregulated); max cost $4.41/unit

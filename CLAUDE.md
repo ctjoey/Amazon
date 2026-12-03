@@ -129,6 +129,12 @@
   out; GLASS ships only on 300+ lb orders -> Rigoni honeys/Fiordifrutta can't ship in a small order; chocolate not Apr 10-Sep 20;
   free freight only to commercial addresses/listed prep centers (TOS Prep Orlando); prepay wire/Zelle; 60-day date guarantee only;
   no LOA/Transparency. Plan v3 is NOT orderable; next: re-score Nassau excluding restricted brands + glass (owner to decide).
+  NASSAU RE-SCORE DONE 2026-12-03 (scratchpad nassau_rescore.py -> nassau_v4/, nassau_v4_live.py, fresh live pulls nassau_v4/fresh.json;
+  md Nassau-Re-Score-2026-12-03): 137 paper passes -> minus 22 restricted, 19 glass -> 96 -> only 5 pass live (Mrs. Meyer's lotion
+  Honeysuckle/Basil/Rainwater, Alba Mango Vanilla shave cream, Gumi-Aid; ~$250, ~$270 profit). Can't reach $800 with strong lines (B5)
+  -> Nassau NOT NOW; re-evaluate with a current price file (ours is Feb 2025), Grocery approval, a 300+ lb order (glass), restricted-list change.
+  Ghirardelli 86% strong but 200-unit brand minimum. Lesson: listings with no current offers/no BB history in 90 days = unproven price;
+  variation families share sales rank (drops overstate one ASIN). TOS Prep fees ~$0.55-1.00/unit (directories); freight both ways ~equal.
   PETRA SCORED 2026-12-03: full list (Drive catalogs 'Petra-Product-List-2026-12-02.csv', 2,178 items, header row 3, latin-1)
   -> 2,002 matched, 26 paper passes; live vet (scratchpad petra_live.py/petra_analyze.py) -> only PIONEER car audio is real (all need
   Pioneer brand approval; 50 resellers/90d; Amazon sells most; Petra marks them discontinued, small stock). Best: TS-A6991FH, TS-A1601C.

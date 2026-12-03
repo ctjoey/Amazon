@@ -102,7 +102,9 @@
   ~01 UTC (scratchpad deep_pull.py/deep_analyze.py -> deep/deep_results.csv; md Nassau-Full-Check-37): BUY 11 (Ghirardelli 86%, Rigoni
   wildflower/forest honey, Fiordifrutta orange, Lindt Chili, Godiva pearls, Charleston Chew, Guylian, Million Dollar Bar, Choc-Aid,
   Gumi-Aid; starter ~$483, ~$465 profit before Nassau freight), MAYBE 17, PASS 9 (Lavazza: no buy box + IP-complaint history).
-  Owner to check: Grocery category vs brand approval, current Nassau prices/stock/freight/minimum. APPLIED: CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
+  SP-API restriction reasons (2026-12-03): GROCERY CATEGORY approval = Rigoni honeys, Lindt Chili, Fiordifrutta;
+  BRAND = Ghirardelli, Guylian, Tootsie Roll, Bartons; PRODUCT-only = Godiva pearls; Choc-Aid/Gumi-Aid none (amazon_api.restrictions()
+  gives the message). Owner to check units required + current Nassau prices/stock/freight/minimum (md Nassau-Action-Steps). APPLIED: CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
   Bakell (needs Paul's EIN/sales answers), Wayne Herndon/Wizard Coin. Lemax maybe (Feb-Jul). 17 contacted, silent.
   NOT CONTACTED top picks: D&H Distributing, Creative Co-Op, Beistle, RINCO, Phillips Pet (call first).
 - RULES ARE FLAGS, NOT FILTERS (owner, 2026-12-02: "Don't keep the rules from finding good products. I'm

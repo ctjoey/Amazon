@@ -104,7 +104,13 @@
   Gumi-Aid; starter ~$483, ~$465 profit before Nassau freight), MAYBE 17, PASS 9 (Lavazza: no buy box + IP-complaint history).
   SP-API restriction reasons (2026-12-03): GROCERY CATEGORY approval = Rigoni honeys, Lindt Chili, Fiordifrutta;
   BRAND = Ghirardelli, Guylian, Tootsie Roll, Bartons; PRODUCT-only = Godiva pearls; Choc-Aid/Gumi-Aid none (amazon_api.restrictions()
-  gives the message). Owner to check units required + current Nassau prices/stock/freight/minimum (md Nassau-Action-Steps). APPLIED: CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
+  gives the message). Owner's answers 2026-12-03: Seller Central minimums Ghirardelli 200,
+  Godiva 100 (+ on Nassau restricted-brands list), Tootsie Roll 200, Lindt 10, Rigoni di Asiago 10 combined, Guylian 10 (Nassau doesn't
+  carry), Bartons 10 + Transparency codes needed, Grocery category 10 (invoice <=180 days, name/address match). Nassau account
+  "Review Pending" (no prices until activated); $800 minimum for first two Amazon-program orders. REVISED PLAN (md Nassau-Revised-Plan):
+  $804.76, ~$778 profit, built on Lindt (Swiss milk 4-pk B002RBOCIQ x33 bars, White Almond, Chili, 95%) + Rigoni (wildflower/forest
+  honey, Fiordifrutta orange/cherry/blackberry) + Choc-Aid/Gumi-Aid; one invoice unlocks Grocery + Lindt + Rigoni. Million Dollar Bar on
+  hold (Transparency). Owner must check Nassau restricted list for Lindt/Rigoni/With Love. APPLIED: CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
   Bakell (needs Paul's EIN/sales answers), Wayne Herndon/Wizard Coin. Lemax maybe (Feb-Jul). 17 contacted, silent.
   NOT CONTACTED top picks: D&H Distributing, Creative Co-Op, Beistle, RINCO, Phillips Pet (call first).
 - RULES ARE FLAGS, NOT FILTERS (owner, 2026-12-02: "Don't keep the rules from finding good products. I'm

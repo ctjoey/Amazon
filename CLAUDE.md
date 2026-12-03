@@ -128,8 +128,9 @@
   supplier list or opportunity, still evaluate items that break the owner's rules (health/beauty, big
   brands, sales range, etc.); present the good ones with each rule they break clearly labeled, plus a
   recommendation, and let the owner decide. Scams, Faire and real legal/IP risks stay hard no's.
-- NO health or beauty products (owner's rule, 2026-11-29). Don't search the `health` or
-  `beauty` categories, and leave those products out of suggestions.
+- HEALTH/BEAUTY is a FLAG, not a hard pass (owner, 2026-12-03; replaces the 2026-11-29 'no health or beauty' rule):
+  show good health/beauty items, labeled. Searches still skip those categories by default unless asked.
+- MIN PROFIT PER SALE: $2.50 (owner, 2026-12-03). Rules + settings summary: scratchpad Ace-Rules-and-Settings-2026-12-03.md.
 - Tools live in `sourcing/` (see README.md; `python -m sourcing --help`). Keepa plan upgraded 2026-12-02: 60 tokens/min
   (3,600/hr, EUR 129/mo, renews Dec 29). Keepa key is in the `KEEPA_API_KEY`
   environment variable. Never print it or ask them to paste it in chat.

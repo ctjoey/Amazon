@@ -38,7 +38,7 @@
 - SUPPLIER OUTREACH BOARD (owner, 2026-12-01; contacted 2026-11-30): 21 contacted (TropiClean, Nelko,
   Lang, Wrap-It, JT Eaton, Whitman, White House Hist. Assoc., Guittard, Lemax, Wholesome Yum, Kole
   Imports, Kikkerland, RSVP Intl, Urnex, Totally Bamboo, drift, bambu, P&S Detail, Sweets Indeed,
-  E-Z Ink, Stencil Ease = do not pursue). Import Crate (Treefrog) not contacted: form broken.
+  E-Z Ink, Stencil Ease = not now, re-evaluate later). Import Crate (Treefrog) not contacted: form broken.
   REAL CHANCES: Whitman (Amazon OK, no MAP, cards; needs W-9 + FL resale cert; price sheet to score),
   Kole Imports (FBA program, $500 min, authorization letter; catalog to score), Lemax ($500 min,
   Feb-Jul window; Amazon OK not confirmed). NOT NOW (re-check if policies change): bambu (bans Amazon); published Amazon bans or

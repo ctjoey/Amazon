@@ -41,7 +41,7 @@
   E-Z Ink, Stencil Ease = do not pursue). Import Crate (Treefrog) not contacted: form broken.
   REAL CHANCES: Whitman (Amazon OK, no MAP, cards; needs W-9 + FL resale cert; price sheet to score),
   Kole Imports (FBA program, $500 min, authorization letter; catalog to score), Lemax ($500 min,
-  Feb-Jul window; Amazon OK not confirmed). DEAD: bambu (bans Amazon); published Amazon bans or
+  Feb-Jul window; Amazon OK not confirmed). NOT NOW (re-check if policies change): bambu (bans Amazon); published Amazon bans or
   closed: HomeoPet, Vetnique, Spin Master, Toysmith, P&G/ZEVO, LINCOLN ELECTRIC; scams: Royalmark,
   Nations Distributor. Amazon side: no brand formally applied for yet (the 298 "No" were checks).
 - KOLE + WHITMAN SCORED (2026-12-01): Kole catalog (5,853 items; 4,088 in allowed categories) scored by
@@ -49,7 +49,7 @@
   Dry pet mats, Leisure Arts Aida cloth, Grip-Rite gloves, Handy Helpers lazy Susan, Sigalux bulbs, air
   drumsticks; ~$528 order), all "approval required"; low volume (10-50/mo). Drive sheet "Kole Imports
   Scored 2026-12-01" (1farSyWdEcX1JahlN-kKm5BCFxWQp65YKgoQ2GCEXEHY). Whitman Level 1 (55% of list):
-  300 ASINs checked; popular folders need 56-70% off; skip Whitman at Level 1. `score` now caches
+  300 ASINs checked; popular folders need 56-70% off; Whitman not now at Level 1 (re-evaluate at a better price level or new price sheet). `score` now caches
   lookups (--cache) and resumes; wrap long runs in `timeout 6600` (2-hour background limit).
 - BUY VETTING STANDARD (owner, 2026-12-01: "This is the type of research I expect going forward").
   Before calling any product a buy, check ALL of these with live data (not just the scored sheet):
@@ -83,13 +83,13 @@
   add new orders there (read it before changing; Drive can't edit in place). Ships to the
   owner in Painesville OH (temporary home; owner preps/labels himself); bills to Fort Pierce.
 - SUPPLIER STATUS 2026-12-02 (owner's board, 86 suppliers; another assistant "Muse" also works on this):
-  OPEN: Kole (ordered), Whitman (Level 1 fails, no order), Weiner's (travel-size personal care, scored: pass),
+  OPEN: Kole (ordered), Whitman (Level 1 fails, no order), Weiner's (travel-size personal care, scored: not now),
   EE Distribution/Entertainment Earth (agreement signed, resale cert next, maybe $250 refundable fee),
   Nassau Candy (live: pull pricing, score), Frontier (reactivation pending; don't file duplicate app),
   DollarDays (existing), WebstaurantStore (open; 2026-12-02 catalog pull of 211 items scored by Keepa title search:
   nothing worth buying; best Cambro 4qt 2-pk ~$2.90/sale vs Amazon, Lysol Pro 32oz ~$1.85; house brands Choice/
   Noble/Lavex/EcoChoice have no Amazon sales; use WS for prep supplies, not inventory). Weiner's: Gold Bond 6-pk
-  only lead, normal price $10.50-15 (spike to $38 temporary) -> pass. Keepa search = 10 tokens/term.
+  only lead, normal price $10.50-15 (spike to $38 temporary) -> not now (re-evaluate if price/terms change). Keepa search = 10 tokens/term.
   2026-12-02: PETRA APPROVED (awaiting welcome email/login; ask for price file w/ UPC). NASSAU CANDY APPROVED, no
   catalog download: owner asking rep for Excel price list w/ UPC (candy = Grocery gating, meltable window
   ~Oct 16-Apr 14, expiration dates). Nassau sent "Nassau Candy AZ UPC List.xlsx" (catalogs folder, 14,177 items,
@@ -126,9 +126,13 @@
   Pioneer brand approval; 50 resellers/90d; Amazon sells most; Petra marks them discontinued, small stock). Best: TS-A6991FH, TS-A1601C.
   Starter $831 (5+6+1 TS-A1081F) ~$443 profit. Petra is Pioneer distributor only for AZ/CO/NM/OK/UT: owner asking rep. Non-Pioneer: pass
   (pack-size/brand mismatches, out of stock). Drive sheet 'Petra Scored 2026-12-03' (1U83Ggsntu67C436oCFMKOfctDvNIgJmfXtwbRtoIVv4).
-  PETRA DEAD 2026-12-03: Seller Central says Pioneer approval needs a 100-unit combined Pioneer invoice (Muse checked); Petra's good
-  Pioneer stock is ~42 units, discontinued -> skip Petra unless owner chooses a car-audio bet (~$3.9k+).
+  PETRA ON HOLD 2026-12-03: Seller Central says Pioneer approval needs a 100-unit combined Pioneer invoice (Muse checked); Petra's good
+  Pioneer stock is ~42 units, discontinued -> not now; re-evaluate with each new Petra price file, new Pioneer stock, or if owner chooses a car-audio bet (~$3.9k+).
   NOT CONTACTED top picks: D&H Distributing, Creative Co-Op, Beistle, RINCO, Phillips Pet (call first).
+- NEVER WRITE OFF A SUPPLIER OR PRODUCT (owner, 2026-12-03: "We're never skipping or passing something and not going back.
+  Things can change."): don't label suppliers/products Skip, Pass or Dead. Use "Not now" + why + what would make us
+  re-evaluate (new price file, price change, new stock, approval change). Only scams (Royalmark, Nations Distributor) and
+  Faire stay permanent no's. Re-check "Not now" suppliers when new price lists arrive or every few months.
 - RULES ARE FLAGS, NOT FILTERS (owner, 2026-12-02: "Don't keep the rules from finding good products. I'm
   flexible. Present the idea and I'll consider it. Act like a business partner"). When reviewing a
   supplier list or opportunity, still evaluate items that break the owner's rules (health/beauty, big

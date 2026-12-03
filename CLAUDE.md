@@ -98,7 +98,11 @@
   Astronaut, Choc-Aid/Gumi-Aid = eligible now). Joe Tea/Bobo's/Bob's Red Mill = false matches. FINISHED 2026-12-03 00:10 UTC (8,291 UPCs, 14,272 listings,
   183 paper passes, 183 live-checked): Drive sheet "Nassau Candy Scored 2026-12-02" (1K6fs-e7_4V9yEjT4xQ3chpfbwoLKRjFKOA40vWHpxuI),
   tabs Shortlist (Group 1 sell now .. 7 rejected) + All Live Checked; script scratchpad nassau_final.py. New top picks: Godiva
-  pearls 6-pk/dark bar, Pretzelized, Million Dollar Bar; Patsy's/Mackays/Sioux City heavy glass. Owner picks -> full vetting standard. APPLIED: CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
+  pearls 6-pk/dark bar, Pretzelized, Million Dollar Bar; Patsy's/Mackays/Sioux City heavy glass. DEEP CHECK of the 37 DONE 2026-12-03
+  ~01 UTC (scratchpad deep_pull.py/deep_analyze.py -> deep/deep_results.csv; md Nassau-Full-Check-37): BUY 11 (Ghirardelli 86%, Rigoni
+  wildflower/forest honey, Fiordifrutta orange, Lindt Chili, Godiva pearls, Charleston Chew, Guylian, Million Dollar Bar, Choc-Aid,
+  Gumi-Aid; starter ~$483, ~$465 profit before Nassau freight), MAYBE 17, PASS 9 (Lavazza: no buy box + IP-complaint history).
+  Owner to check: Grocery category vs brand approval, current Nassau prices/stock/freight/minimum. APPLIED: CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
   Bakell (needs Paul's EIN/sales answers), Wayne Herndon/Wizard Coin. Lemax maybe (Feb-Jul). 17 contacted, silent.
   NOT CONTACTED top picks: D&H Distributing, Creative Co-Op, Beistle, RINCO, Phillips Pet (call first).
 - RULES ARE FLAGS, NOT FILTERS (owner, 2026-12-02: "Don't keep the rules from finding good products. I'm

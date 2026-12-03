@@ -125,6 +125,10 @@
   cherry 30, wildflower 18, White Almond 28, Rigoni orange honey 985118/B00DG0ZA60 18 (new), 95% 36, Seville orange 12, Chili 12 =
   154 units $834.80, ~$1,037 landed (freight est $120), ~$862 profit. Not now: Lindt Swiss 4pk/single + blackberry (3.8-3.9 stars),
   forest honey (28% ROI), Choc-Aid (25%), Gumi-Aid ($2.25), Bigelow 48-case (25% ROI after freight; Nassau inner = 6 boxes).
+  NASSAU RULES REVIEWED 2026-12-03 (owner_data/nassau_rules_2026.md): LINDT IS RESTRICTED (no e-commerce resale) -> v3 Lindt lines
+  out; GLASS ships only on 300+ lb orders -> Rigoni honeys/Fiordifrutta can't ship in a small order; chocolate not Apr 10-Sep 20;
+  free freight only to commercial addresses/listed prep centers (TOS Prep Orlando); prepay wire/Zelle; 60-day date guarantee only;
+  no LOA/Transparency. Plan v3 is NOT orderable; next: re-score Nassau excluding restricted brands + glass (owner to decide).
   PETRA SCORED 2026-12-03: full list (Drive catalogs 'Petra-Product-List-2026-12-02.csv', 2,178 items, header row 3, latin-1)
   -> 2,002 matched, 26 paper passes; live vet (scratchpad petra_live.py/petra_analyze.py) -> only PIONEER car audio is real (all need
   Pioneer brand approval; 50 resellers/90d; Amazon sells most; Petra marks them discontinued, small stock). Best: TS-A6991FH, TS-A1601C.

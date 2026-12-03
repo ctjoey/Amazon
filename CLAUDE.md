@@ -145,6 +145,10 @@
   properly" -> B7 is a flag: show sell-through months + price floor. NASSAU ORDER v4 (md Nassau-Order-v4-2026-12-03): Honeysuckle 90,
   Basil 36, Rainwater 12, Alba Mango 12, Gumi-Aid 1 box = 162 units $829.02, 138 Mrs. Meyer's (unlocks brand), ~$950 profit, ~$1,070 cash;
   TOS Prep recommended (lotions need bagging). Waiting on rep: current prices, MM/Alba allowed, ship to TOS; owner checks Alba minimum.
+  NEW UNITED quote (Muse, 2026-12-03) live-checked: Duck HD 6-pk B000GR5XCW ($14.42, Amazon 99% BB), Duck Tape B0000DH4ME ($7.16, Amazon
+  100%), Loctite Ultra Gel B00ELV2D0Y ($4.49, Amazon 100%, hazmat UN3334) = lose money at ANY cost (fees > price) -> not now. Loctite 243
+  B009I2UC3Q: Amazon out 98%, 9 FBA sellers rotate BB at $14-15.78, 4,000/mo, hazmat UN3082 (US unregulated); max cost $4.41/unit
+  ($2.50 profit) -> likely too low vs wholesale. All 4 need brand approval (Duck/Shurtape, Loctite/Henkel = big brands). Ask for full price list.
   PETRA SCORED 2026-12-03: full list (Drive catalogs 'Petra-Product-List-2026-12-02.csv', 2,178 items, header row 3, latin-1)
   -> 2,002 matched, 26 paper passes; live vet (scratchpad petra_live.py/petra_analyze.py) -> only PIONEER car audio is real (all need
   Pioneer brand approval; 50 resellers/90d; Amazon sells most; Petra marks them discontinued, small stock). Best: TS-A6991FH, TS-A1601C.

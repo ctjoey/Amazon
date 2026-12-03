@@ -121,6 +121,10 @@
   honey, Fiordifrutta orange/cherry/blackberry) + Choc-Aid/Gumi-Aid; one invoice unlocks Grocery + Lindt + Rigoni. Million Dollar Bar on
   hold (Transparency). Owner must check Nassau restricted list for Lindt/Rigoni/With Love. CWR (marine/RV/outdoor) application DENIED 2026-12-03: not now, reapply once the store has more sales history. APPLIED: Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
   Bakell (needs Paul's EIN/sales answers), Wayne Herndon/Wizard Coin. Lemax maybe (Feb-Jul). 17 contacted, silent.
+  NASSAU PLAN v3 (2026-12-03, all B rules incl. B8; scratchpad nassau_order_v3.py, md Order-Status-and-Nassau-Order-2026-12-03):
+  cherry 30, wildflower 18, White Almond 28, Rigoni orange honey 985118/B00DG0ZA60 18 (new), 95% 36, Seville orange 12, Chili 12 =
+  154 units $834.80, ~$1,037 landed (freight est $120), ~$862 profit. Not now: Lindt Swiss 4pk/single + blackberry (3.8-3.9 stars),
+  forest honey (28% ROI), Choc-Aid (25%), Gumi-Aid ($2.25), Bigelow 48-case (25% ROI after freight; Nassau inner = 6 boxes).
   PETRA SCORED 2026-12-03: full list (Drive catalogs 'Petra-Product-List-2026-12-02.csv', 2,178 items, header row 3, latin-1)
   -> 2,002 matched, 26 paper passes; live vet (scratchpad petra_live.py/petra_analyze.py) -> only PIONEER car audio is real (all need
   Pioneer brand approval; 50 resellers/90d; Amazon sells most; Petra marks them discontinued, small stock). Best: TS-A6991FH, TS-A1601C.

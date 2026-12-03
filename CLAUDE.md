@@ -62,6 +62,9 @@
   5. Amazon approval minimum in Seller Central (owner checks) and that the order meets it per brand.
   6. Supplier stock and lot sizes on the live site (catalog feeds can be wrong: Lion lantern lots of 5).
   7. Freight and sell-through time at your share; health/beauty, licensed (IP risk) and hazmat out.
+  8. BUY FLOORS (owner adopted Muse's rules 2026-12-03): skip if Amazon wins >=50% of the buy box (90d); ROI >=30% after ALL
+     costs (landed: freight in, supplies, ship to Amazon); first orders $0-2,500; never buy weak units just to reach a brand's
+     approval minimum (each line must pass on its own). Supplier minimums: fill with strong lines, not weak ones.
   KOLE FIRST ORDER PLACED 2026-12-01, order #2000383271: 7 items, 148 units, $501.90 + $168.15 freight
   = $670.05 (+ $58 packing supplies from Amazon); Kole SO355963 in Drive folder "Orders"
   (1VU3pP7wlLk7YhgBJZKsVkd8lOMn2spXd; sales order only, LOA requested in notes; Bill To Paul Capozza =

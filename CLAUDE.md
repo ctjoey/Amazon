@@ -117,6 +117,8 @@
   Pioneer brand approval; 50 resellers/90d; Amazon sells most; Petra marks them discontinued, small stock). Best: TS-A6991FH, TS-A1601C.
   Starter $831 (5+6+1 TS-A1081F) ~$443 profit. Petra is Pioneer distributor only for AZ/CO/NM/OK/UT: owner asking rep. Non-Pioneer: pass
   (pack-size/brand mismatches, out of stock). Drive sheet 'Petra Scored 2026-12-03' (1U83Ggsntu67C436oCFMKOfctDvNIgJmfXtwbRtoIVv4).
+  PETRA DEAD 2026-12-03: Seller Central says Pioneer approval needs a 100-unit combined Pioneer invoice (Muse checked); Petra's good
+  Pioneer stock is ~42 units, discontinued -> skip Petra unless owner chooses a car-audio bet (~$3.9k+).
   NOT CONTACTED top picks: D&H Distributing, Creative Co-Op, Beistle, RINCO, Phillips Pet (call first).
 - RULES ARE FLAGS, NOT FILTERS (owner, 2026-12-02: "Don't keep the rules from finding good products. I'm
   flexible. Present the idea and I'll consider it. Act like a business partner"). When reviewing a

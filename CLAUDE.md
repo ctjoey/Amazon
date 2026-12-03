@@ -119,7 +119,7 @@
   "Review Pending" (no prices until activated); $800 minimum for first two Amazon-program orders. REVISED PLAN (md Nassau-Revised-Plan):
   $804.76, ~$778 profit, built on Lindt (Swiss milk 4-pk B002RBOCIQ x33 bars, White Almond, Chili, 95%) + Rigoni (wildflower/forest
   honey, Fiordifrutta orange/cherry/blackberry) + Choc-Aid/Gumi-Aid; one invoice unlocks Grocery + Lindt + Rigoni. Million Dollar Bar on
-  hold (Transparency). Owner must check Nassau restricted list for Lindt/Rigoni/With Love. APPLIED: CWR (marine/RV/outdoor), Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
+  hold (Transparency). Owner must check Nassau restricted list for Lindt/Rigoni/With Love. CWR (marine/RV/outdoor) application DENIED 2026-12-03: not now, reapply once the store has more sales history. APPLIED: Harold Import Co (kitchen), S&S Pet, Blair Candy (code step),
   Bakell (needs Paul's EIN/sales answers), Wayne Herndon/Wizard Coin. Lemax maybe (Feb-Jul). 17 contacted, silent.
   PETRA SCORED 2026-12-03: full list (Drive catalogs 'Petra-Product-List-2026-12-02.csv', 2,178 items, header row 3, latin-1)
   -> 2,002 matched, 26 paper passes; live vet (scratchpad petra_live.py/petra_analyze.py) -> only PIONEER car audio is real (all need

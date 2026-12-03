@@ -163,6 +163,13 @@
   (pack-size/brand mismatches, out of stock). Drive sheet 'Petra Scored 2026-12-03' (1U83Ggsntu67C436oCFMKOfctDvNIgJmfXtwbRtoIVv4).
   PETRA ON HOLD 2026-12-03: Seller Central says Pioneer approval needs a 100-unit combined Pioneer invoice (Muse checked); Petra's good
   Pioneer stock is ~42 units, discontinued -> not now; re-evaluate with each new Petra price file, new Pioneer stock, or if owner chooses a car-audio bet (~$3.9k+).
+  CATALOG CHECK 2026-12-03 (md Catalog-Check-NewUnited-DollarDays): DOLLARDAYS 193 items (catalogs dollardays.csv) -> 0 pass after
+  checking (paper passes = wrong size/brand; name brands priced ~Amazon) -> not now (supplies only; re-evaluate with new catalog/closeouts).
+  NEW UNITED: owner converted PDF to Drive 'NewUnited-NP-Catalog-2026.md' (no prices except Klingspor sandpaper/plexi, no UPCs; item codes
+  = maker part #s: R249058 = Rust-Oleum 249058, DAP12506 = DAP 12506). 207 name-brand items searched (scratchpad nu2/, cat_run2.py). Quote
+  5 from Lynn (max cost): FrogTape 1358464 B01GWF7194 $6.83, Permatex 80633 B001REZ59E $11.14 ea (12-pk listing), RO 249098 $6.10, DAP
+  Mouse Shield $4.41, RO 7715730 $4.53. Not now: Stops Rust spray (Amazon $6.48), Duck HVAC foil/carpet tape (Amazon BB), Klingspor/Majic
+  not on Amazon, Allway/Linzer/Black Swan low. Lesson: pgrep -f wait loops match their own shell; Keepa search cache json gets huge (save every 10).
   NOT CONTACTED top picks: D&H Distributing, Creative Co-Op, Beistle, RINCO, Phillips Pet (call first).
 - NEVER WRITE OFF A SUPPLIER OR PRODUCT (owner, 2026-12-03: "We're never skipping or passing something and not going back.
   Things can change."): don't label suppliers/products Skip, Pass or Dead. Use "Not now" + why + what would make us

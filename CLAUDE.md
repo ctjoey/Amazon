@@ -17,8 +17,9 @@
   Aura Cacia, and distributes other natural brands; a direct-from-maker invoice is the kind
   Amazon accepts). Idea: get their price lists (with UPCs) and run `score`; check approval for
   Simply Organic / Frontier Co-op spices (grocery). Skip Aura Cacia/health/beauty items.
-- SALES RULE (owner, 2026-11-29): products must sell 300-3,000 a month (whole listing). This is
-  the default for `find`, `sellers` and `sections`.
+- SALES RULE (owner, 2026-12-03, replaces 300-3,000): searches (`find`, `sellers`, `sections`, `stalk`) default to 100+/mo
+  whole listing, NO upper cap. Buy floor = the order of each item sells through in <=90 days at your share (target 45);
+  100+/mo with few sellers is a bonus (rank higher), not a requirement. Low-volume items with few sellers are OK.
 - NO BIG BRANDS (owner, 2026-11-30: "using this to get in the door"): `sourcing/big_brands.py`
   lists them; searches and Apply To Sell leave them out unless Amazon already says Yes. Owner
   wants to revisit big brands later (option A: keep them with a "Big brand" label). Amazon-only

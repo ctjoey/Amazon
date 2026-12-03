@@ -183,7 +183,7 @@ def cmd_find(a) -> int:
     sel = build_selection(a.categories, a.min_price, a.max_price, a.min_monthly_sold,
                           a.min_fba, a.max_fba, a.max_monthly_sold, brands=brands)
     per = 3 if a.buybox else 1
-    sold = (f"{a.min_monthly_sold}-{a.max_monthly_sold}" if a.max_monthly_sold
+    sold = (f"{a.min_monthly_sold}-{a.max_monthly_sold or 'no cap'}" if a.max_monthly_sold
             else f"{a.min_monthly_sold}+")
     where = ", ".join(a.categories) or "all categories"
     if brands:
@@ -260,7 +260,7 @@ def cmd_sellers(a) -> int:
     label = f"Seller storefronts ({len(sellers)} sellers)"
     criteria = pd.DataFrame(
         [("searched", label), ("price", f"${a.min_price:.0f}-${a.max_price:.0f}"),
-         ("monthly sold", f"{a.min_monthly_sold}-{a.max_monthly_sold}"), ("skipped categories", ", ".join(exclude))],
+         ("monthly sold", f"{a.min_monthly_sold}-{a.max_monthly_sold or 'no cap'}"), ("skipped categories", ", ".join(exclude))],
         columns=["criteria", "value"])
     out = Path(a.out)
     write_finder_workbook(out, brands, products, criteria)
@@ -366,7 +366,7 @@ def cmd_stalk(a) -> int:
     label = f"Storefront stalking ({len(matches)} sellers)"
     criteria = pd.DataFrame(
         [("searched", label), ("price", f"${a.min_price:.0f}-${a.max_price:.0f}"),
-         ("monthly sold", f"{a.min_monthly_sold}-{a.max_monthly_sold}"),
+         ("monthly sold", f"{a.min_monthly_sold}-{a.max_monthly_sold or 'no cap'}"),
          ("FBA sellers", f"{a.min_fba}-{a.max_fba}")], columns=["criteria", "value"])
     out = Path(a.out)
     out.parent.mkdir(exist_ok=True)
@@ -541,10 +541,10 @@ def main(argv: list[str] | None = None) -> int:
                     help="Also look up products already in the master (costs more tokens)")
     fd.add_argument("--min-price", type=float, default=15)
     fd.add_argument("--max-price", type=float, default=75)
-    fd.add_argument("--min-monthly-sold", type=int, default=300,
-                    help="Whole-listing sales per month (default 300, owner's rule)")
-    fd.add_argument("--max-monthly-sold", type=int, default=3000,
-                    help="Skip listings selling more than this per month, to find smaller brands")
+    fd.add_argument("--min-monthly-sold", type=int, default=100,
+                    help="Whole-listing sales per month (default 100, owner's rule 2026-12-03)")
+    fd.add_argument("--max-monthly-sold", type=int, default=None,
+                    help="Skip listings selling more than this per month (default: no cap)")
     fd.add_argument("--min-fba", type=int, default=3,
                     help="At least this many FBA sellers, a sign the brand sells wholesale")
     fd.add_argument("--max-fba", type=int, default=15)
@@ -570,8 +570,8 @@ def main(argv: list[str] | None = None) -> int:
     st.add_argument("--min-tokens", type=int, default=60)
     st.add_argument("--min-price", type=float, default=12)
     st.add_argument("--max-price", type=float, default=100)
-    st.add_argument("--min-monthly-sold", type=int, default=300)
-    st.add_argument("--max-monthly-sold", type=int, default=3000)
+    st.add_argument("--min-monthly-sold", type=int, default=100)
+    st.add_argument("--max-monthly-sold", type=int, default=None)
     st.add_argument("--min-fba", type=int, default=2)
     st.add_argument("--max-fba", type=int, default=20)
     st.add_argument("--exclude-categories", nargs="*", default=["health", "beauty"])
@@ -592,8 +592,8 @@ def main(argv: list[str] | None = None) -> int:
     sl.add_argument("--max-products", type=int, default=300)
     sl.add_argument("--min-price", type=float, default=12)
     sl.add_argument("--max-price", type=float, default=100)
-    sl.add_argument("--min-monthly-sold", type=int, default=300)
-    sl.add_argument("--max-monthly-sold", type=int, default=3000)
+    sl.add_argument("--min-monthly-sold", type=int, default=100)
+    sl.add_argument("--max-monthly-sold", type=int, default=None)
     sl.add_argument("--exclude-categories", nargs="*", default=["health", "beauty"])
     sl.add_argument("--buybox", action="store_true")
     sl.add_argument("--no-amazon-check", dest="amazon", action="store_false")
@@ -612,8 +612,8 @@ def main(argv: list[str] | None = None) -> int:
     sc2.add_argument("--max-products", type=int, default=250)
     sc2.add_argument("--min-price", type=float, default=12)
     sc2.add_argument("--max-price", type=float, default=100)
-    sc2.add_argument("--min-monthly-sold", type=int, default=300)
-    sc2.add_argument("--max-monthly-sold", type=int, default=3000)
+    sc2.add_argument("--min-monthly-sold", type=int, default=100)
+    sc2.add_argument("--max-monthly-sold", type=int, default=None)
     sc2.add_argument("--min-fba", type=int, default=2)
     sc2.add_argument("--max-fba", type=int, default=20)
     sc2.add_argument("--exclude-categories", nargs="*", default=["health", "beauty"])

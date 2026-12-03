@@ -44,7 +44,8 @@ def _row(scored, asin):
 def test_profit_math(scored):
     r = _row(scored, "B0SAMPLE01")  # $21.99 low of current/90d, cost 6.25, fba 3.86, 290g
     inbound = max(0.30, 290 / 453.6 * 0.50)
-    want = 21.99 - 21.99 * 0.15 - 3.86 - inbound - 0.15 - 6.25
+    returns = 0.05 * (6.25 + 3.86)  # rule B8: default 5% returns, each losing cost + FBA fee
+    want = 21.99 - 21.99 * 0.15 - 3.86 - inbound - 0.15 - returns - 6.25
     assert r["profit_per_sale"] == pytest.approx(want)
     assert r["roi"] == pytest.approx(want / 6.25)
     assert r["passes"]
@@ -90,3 +91,10 @@ def test_brand_selection_without_categories():
     assert "rootCategory" not in sel
     assert sel["brand"] == ["keurig", "ecosmart"]
     assert build_selection(["home"], 15, 75, 50, 2, 15)["rootCategory"] == ["1055398"]
+
+
+def test_returns_by_category_and_rating():
+    from sourcing.scoring import return_rate
+    assert return_rate("grocery") == 0.02
+    assert return_rate("electronics") == 0.10
+    assert return_rate("home") is None  # uses the 5% default

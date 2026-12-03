@@ -66,6 +66,11 @@
   8. BUY FLOORS (owner adopted Muse's rules 2026-12-03): skip if Amazon wins >=50% of the buy box (90d); ROI >=30% after ALL
      costs (landed: freight in, supplies, ship to Amazon); first orders $0-2,500; never buy weak units just to reach a brand's
      approval minimum (each line must pass on its own). Supplier minimums: fill with strong lines, not weak ones.
+  9. RETURNS (B8, owner 2026-12-03): skip under 4.0 stars, flag 4.0-4.2; skip "Frequently returned item" badge (owner checks)
+     and listings whose reviews complain of broken/not as described/wrong size. Profit subtracts return rate x (cost + FBA fee):
+     grocery 2%, home/tools/pets/crafts/office etc 5%, electronics/car audio/sized items 10% (`scoring.RETURN_RATES`); must still
+     clear $2.50 and 30% ROI. After selling: Seller Central Reports > Fulfillment > Customer Returns monthly; over the category
+     threshold (~grocery 3%, toys 5%, home 7%; fee only if >=25 units shipped that month) = don't reorder.
   KOLE FIRST ORDER PLACED 2026-12-01, order #2000383271: 7 items, 148 units, $501.90 + $168.15 freight
   = $670.05 (+ $58 packing supplies from Amazon); Kole SO355963 in Drive folder "Orders"
   (1VU3pP7wlLk7YhgBJZKsVkd8lOMn2spXd; sales order only, LOA requested in notes; Bill To Paul Capozza =

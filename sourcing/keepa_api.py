@@ -25,7 +25,7 @@ API = "https://api.keepa.com"
 US = 1
 
 # Indexes into Keepa's stats.current / stats.avg90 arrays (Keepa "csv type")
-AMAZON, NEW, SALES, NEW_FBA, COUNT_NEW, BUY_BOX, COUNT_NEW_FBA = 0, 1, 3, 10, 11, 18, 34
+AMAZON, NEW, SALES, NEW_FBA, COUNT_NEW, RATING, COUNT_REVIEWS, BUY_BOX, COUNT_NEW_FBA = 0, 1, 3, 10, 11, 16, 17, 18, 34
 
 # US root category ids for the product finder
 CATEGORIES = {
@@ -45,6 +45,9 @@ CATEGORIES = {
     "industrial": 16310091,   # Industrial & Scientific
 }
 CATEGORY_NAMES = {v: k for k, v in CATEGORIES.items()}
+# Root categories we don't search but want to name (used for return-rate estimates)
+CATEGORY_NAMES.update({172282: "electronics", 7141123011: "clothing", 2335752011: "cell phones",
+                       541966: "computers", 15690151: "industrial"})
 
 
 class KeepaError(RuntimeError):
@@ -181,6 +184,9 @@ def products_to_frame(products: list[dict[str, Any]]) -> pd.DataFrame:
             "package_qty": _num(p.get("packageQuantity")),
             "weight_g": _num(p.get("packageWeight")) if p.get("packageWeight") else math.nan,
             "hazmat": bool(p.get("hazardousMaterials")),
+            # Star rating (x10 in Keepa) and review count; only present when history was requested
+            "rating": _count(cur, RATING) / 10 if _count(cur, RATING) > 0 else math.nan,
+            "review_count": _count(cur, COUNT_REVIEWS),
         })
     df = pd.DataFrame(rows)
     if df.empty:

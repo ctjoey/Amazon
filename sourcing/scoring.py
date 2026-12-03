@@ -22,16 +22,31 @@ class Settings:
 
     # What counts as a good buy
     min_roi: float = 0.30
-    min_profit: float = 3.00
+    min_profit: float = 2.50            # owner rule B6 (2026-12-03)
     min_monthly_sales: float = 10       # whole listing, all sellers combined
     max_fba_offers: int = 20
     allow_amazon_seller: bool = False
     allow_hazmat: bool = False
+    min_rating: float = 4.0             # rule B8: skip under 4.0 stars, flag under 4.2
+    flag_rating: float = 4.2
+    default_return_rate: float = 0.05   # rule B8: expected returns by category (see RETURN_RATES)
 
     # How much to buy
     target_days: int = 45               # buy enough to sell out in about this many days
     max_days: int = 90                  # skip if one case would take longer than this to sell
     max_share_per_item: float = 0.35    # don't put more than this share of the budget in one item
+
+
+# Rule B8 (owner, 2026-12-03): expected return rate by Amazon root category. Each return is
+# counted as losing the item cost plus the FBA fee (worst case: the unit comes back unsellable).
+RETURN_RATES = {
+    "grocery": 0.02,
+    "electronics": 0.10, "cell phones": 0.10, "computers": 0.10, "clothing": 0.10,
+}
+
+
+def return_rate(category) -> float | None:
+    return RETURN_RATES.get(str(category).lower()) if category is not None else None
 
 
 def _first(*values: float) -> float:
@@ -82,11 +97,16 @@ def score(matches: pd.DataFrame, s: Settings) -> pd.DataFrame:
             inbound = s.inbound_flat_per_unit
 
         if pd.isna(price):
-            referral = profit = roi = margin = math.nan
+            referral = profit = roi = margin = returns = math.nan
             fails.append("No Amazon price")
         else:
             referral = max(0.30, price * ref_pct)
-            profit = price - referral - fba_fee - inbound - s.prep_per_unit - s.storage_per_unit - cost
+            rr = return_rate(r.get("category"))
+            if rr is None:
+                rr = s.default_return_rate
+            returns = rr * (cost + fba_fee)
+            profit = (price - referral - fba_fee - inbound - s.prep_per_unit - s.storage_per_unit
+                      - returns - cost)
             roi = profit / cost if cost else math.nan
             margin = profit / price if price else math.nan
 
@@ -114,6 +134,12 @@ def score(matches: pd.DataFrame, s: Settings) -> pd.DataFrame:
             flags.append("Hazmat")
             if not s.allow_hazmat:
                 fails.append("Hazmat")
+        rating = r.get("rating", math.nan)
+        if not pd.isna(rating):
+            if rating < s.min_rating:
+                fails.append(f"Rating {rating:.1f} < {s.min_rating:.1f} stars")
+            elif rating < s.flag_rating:
+                flags.append(f"Rating {rating:.1f} stars (watch returns)")
         if not pd.isna(sellers) and sellers > s.max_fba_offers:
             fails.append(f"{int(sellers)} sellers (max {s.max_fba_offers})")
         if not pd.isna(roi) and roi < s.min_roi:
@@ -147,6 +173,7 @@ def score(matches: pd.DataFrame, s: Settings) -> pd.DataFrame:
             "referral_fee": referral,
             "fba_fee_used": fba_fee,
             "inbound_ship": inbound,
+            "returns_allowance": returns,
             "profit_per_sale": profit,
             "roi": roi,
             "margin": margin,

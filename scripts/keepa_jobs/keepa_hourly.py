@@ -11,6 +11,14 @@ from sourcing.scoring import Settings
 S = os.path.dirname(os.path.abspath(__file__)); N = f'{S}/ns'
 AMZ = {'ATVPDKIKX0DER', 'A2L77EE7U53NWQ'}
 CRAWL_RESERVE = int(os.environ.get('CRAWL_RESERVE', 1500)); END_RESERVE = 150
+# 0) big-brand unlock live pass first (resumable; skipped once finished or if already running)
+if subprocess.run(['pgrep', '-f', '[u]nlock_live.py'], capture_output=True).returncode != 0:
+    try:
+        subprocess.run([sys.executable, '-W', 'ignore', f'{S}/unlock_live.py', f'{S}/unlock'], cwd='/home/user/Amazon',
+                       timeout=2400, capture_output=True)
+    except subprocess.TimeoutExpired:
+        pass
+    subprocess.run([sys.executable, '-W', 'ignore', f'{S}/unlock_analyze.py', f'{S}/unlock'], cwd='/home/user/Amazon', capture_output=True)
 c = KeepaClient(); c.log = lambda m: None
 start = c.token_status()['tokensLeft']
 # 1) crawl

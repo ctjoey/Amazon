@@ -189,6 +189,14 @@
   11 PM-7 AM ET; morning report at first run after 7 AM). Scripts scratchpad keepa_hourly.py/ns_analyze.py (backup scripts/keepa_jobs/),
   data scratchpad ns/ (sellers.jsonl, newer_sellers.xlsx, enriched.jsonl, hourly.log). Next ideas: daily watchlist of Yes products,
   brand-wide reseller counts for Suppliers brands. If not used, downgrade Keepa plan before Dec 29 renewal.
+- BIG-BRAND UNLOCK (owner 2026-12-04: "unlock major brands too... buying 100-400 units up to $2500"): big brands are now IN for this
+  (overrides NO BIG BRANDS for approval baskets). Candidates = Apply To Sell brands with min 100-400 + big brands in Products (min unknown
+  -> owner checks Seller Central). Paper pass (scratchpad unlock_paper.py -> unlock/paper.csv): 269 brands, 42 fit on paper. Live pass
+  unlock_live.py (finder by brand, top 20 listings w/ buybox, ~60 tok/brand, 145 brands, resumable unlock/live.jsonl; run by the hourly
+  job until done) -> unlock_analyze.py -> unlock/Big-Brand-Unlock.xlsx (strong line = max cost >=50% of price, Amazon BB <50%, 4+ stars;
+  assumes wholesale 50%; fills the minimum with cheapest strong lines, 120-day cap). First 22 live: 21 fit (Angelus, Kurt S. Adler, Leviton,
+  Kreg, Hanna, Kaweco, Piggy Paint, posca, Vallejo, Toyota, OLFA, Herm Sprenger, Copic, Taylor, Epson, Gutermann, Rotring, Game Mill,
+  Liqui Moly, Ford). Next: authorized distributor + Amazon policy per top brand (web search), owner checks unknown minimums.
 - NEVER WRITE OFF A SUPPLIER OR PRODUCT (owner, 2026-12-03: "We're never skipping or passing something and not going back.
   Things can change."): don't label suppliers/products Skip, Pass or Dead. Use "Not now" + why + what would make us
   re-evaluate (new price file, price change, new stock, approval change). Only scams (Royalmark, Nations Distributor) and

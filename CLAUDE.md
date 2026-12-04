@@ -288,7 +288,7 @@
   filled in by the owner; Products has Approved / Restricted). Brands/ASINs already in it
   are not re-added.
 - Current Drive copy: "Master Brand Leads", file ID `10OhSxed0krppEb98m9t3gc3Ks_7sib7up6xyn-_Wr_M`,
-  synced from Drive (owner/Muse edits) at modifiedTime `2026-12-02T15:07:00.592Z`. Owner added a "Local Distributors" tab and a
+  synced from Drive (owner/Muse edits) at modifiedTime `2026-12-04T01:54:26.614Z` (Muse 2026-12-03 evening: Suppliers 86->110 rows, rounds 7-9 outreach; new rows lack price/max-cost columns). Owner added a "Local Distributors" tab and a
   Suppliers "Sign In Info" column (no passwords, only vault notes + business email; never put passwords there: repo is public).
   2026-12-01 03:57 UTC: owner's Apply To Sell edits (all 957 "No" + min-order units) and Suppliers
   notes merged; storefront-stalking + supplier cross-check results merged (master 5,575 products,

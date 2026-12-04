@@ -80,6 +80,105 @@ Many other matches were health/beauty or licensed toys (Marvel, Disney, Pokémon
 
 ---
 
+## 3. Full big-brand list (from Big-Brand-Unlock.xlsx)
+This uses the minimums from your **Big Brands** tab in the master sheet. Where your tab gives a number, that number wins.
+
+**How to read it:**
+- **Est. order:** the cost to buy the approval minimum, at 50% of the Amazon price.
+- **Est. profit:** the profit after Amazon fees, if the order sells at today's price.
+- **Months to sell:** how long it takes to sell at your share of sales (0.0 = under a week).
+- **"you check":** we don't know the minimum yet. Look it up in Seller Central.
+
+**76 brands fit under $2,500:**
+
+| # | Brand | Big brand | Min units | Est. order | Est. profit | Months to sell | Flags |
+|---|---|---|---|---|---|---|---|
+| 1 | Tonies |  | 100 | $2,497 | $1,158 | 0.0 | licensed/IP risk |
+| 2 | Honeywell Home | Yes | **you check** | $2,143 | $973 | 0.8 |  |
+| 3 | Victor |  | 100 | $1,649 | $837 | 2.0 |  |
+| 4 | Angelus |  | 100 | $2,136 | $822 | 0.6 | Not now: bans Amazon sellers |
+| 5 | Kohler | Yes | **you check** | $1,818 | $801 | 1.5 |  |
+| 6 | BESTEK |  | 200 | $2,399 | $793 | 1.0 |  |
+| 7 | San Francisco Salt Company |  | 100 | $1,998 | $786 | 1.0 | grocery |
+| 8 | Bulletproof |  | 200 | $2,406 | $774 | 0.4 | health/beauty |
+| 9 | UCO |  | 100 | $1,816 | $770 | 2.0 |  |
+| 10 | PUR | Yes | **you check** | $2,104 | $770 | 0.4 |  |
+| 11 | Rhino USA |  | 100 | $1,845 | $736 | 0.1 |  |
+| 12 | Energizer | Yes | 100 | $1,500 | $715 | 2.0 |  |
+| 13 | Twinings |  | 200 | $2,255 | $715 | 0.1 | grocery |
+| 14 | Loctite | Yes | 100 | $1,594 | $708 | 2.0 |  |
+| 15 | The Honest Kitchen |  | 100 | $2,267 | $701 | 1.5 |  |
+| 16 | Slate |  | 100 | $1,662 | $678 | 0.6 | health/beauty |
+| 17 | Kurt S. Adler |  | 100 | $2,058 | $674 | 0.9 |  |
+| 18 | Jawzrsize |  | 100 | $1,600 | $645 | 0.3 |  |
+| 19 | Hakko |  | 100 | $1,345 | $622 | 1.8 |  |
+| 20 | Leviton | Yes | 100 | $1,472 | $615 | 2.0 |  |
+| 21 | Jerky.com |  | 100 | $1,600 | $572 | 2.0 | grocery |
+| 22 | Cadbury |  | 100 | $1,650 | $559 | 1.3 | grocery |
+| 23 | Victron Energy |  | 100 | $1,471 | $553 | 2.0 |  |
+| 24 | RYOBI | Yes | 100 | $1,701 | $549 | 2.0 |  |
+| 25 | Hanna Instruments |  | 100 | $1,313 | $548 | 2.0 |  |
+| 26 | Goodman | Yes | **you check** | $1,350 | $542 | 4.0 |  |
+| 27 | Kaweco |  | 100 | $1,334 | $531 | 2.7 |  |
+| 28 | Square D | Yes | 100 | $1,690 | $515 | 1.7 |  |
+| 29 | Channellock | Yes | **you check** | $1,396 | $513 | 3.2 |  |
+| 30 | Piggy Paint |  | 100 | $1,297 | $504 | 0.2 | health/beauty |
+| 31 | WOOF |  | 100 | $1,499 | $494 | 0.0 |  |
+| 32 | SYLVANIA | Yes | 100 | $1,262 | $482 | 0.3 |  |
+| 33 | Scotch | Yes | **you check** | $1,498 | $481 | 0.2 |  |
+| 34 | PetAg |  | 100 | $1,488 | $476 | 0.4 |  |
+| 35 | YETI | Yes | 100 | $1,400 | $470 | 0.1 |  |
+| 36 | posca |  | 100 | $1,344 | $462 | 1.2 |  |
+| 37 | Command | Yes | **you check** | $1,500 | $461 | 0.0 |  |
+| 38 | YOTO |  | 100 | $1,212 | $443 | 0.1 | licensed/IP risk |
+| 39 | Jura |  | 100 | $1,355 | $440 | 3.0 |  |
+| 40 | Dreams |  | 100 | $1,276 | $439 | 2.7 | licensed/IP risk |
+| 41 | Kidde | Yes | **you check** | $1,400 | $429 | 0.8 |  |
+| 42 | Wiha | Yes | **you check** | $1,339 | $429 | 4.0 |  |
+| 43 | Vallejo |  | 100 | $1,297 | $428 | 3.5 |  |
+| 44 | Toyota |  | 100 | $1,189 | $426 | 1.2 | licensed/IP risk |
+| 45 | PHILIPS | Yes | **you check** | $1,336 | $419 | 0.5 |  |
+| 46 | OLFA |  | 100 | $1,274 | $413 | 1.1 |  |
+| 47 | Herm Sprenger |  | 100 | $1,205 | $413 | 2.0 |  |
+| 48 | Pokémon |  | 100 | $1,183 | $411 | 0.1 | licensed/IP risk |
+| 49 | Micro Ingredients |  | 100 | $1,180 | $410 | 0.0 | health/beauty |
+| 50 | POP MART |  | 100 | $1,302 | $409 | 0.0 | licensed/IP risk |
+| 51 | Copic |  | 100 | $1,170 | $402 | 2.0 |  |
+| 52 | Taylor |  | 100 | $1,225 | $402 | 1.5 |  |
+| 53 | Games Workshop |  | 100 | $1,188 | $401 | 1.5 | licensed/IP risk |
+| 54 | Honda | Yes | 100 | $1,124 | $400 | 1.0 | licensed/IP risk |
+| 55 | Bully Max |  | 100 | $1,253 | $397 | 0.2 |  |
+| 56 | Nathan |  | 100 | $1,252 | $396 | 1.5 |  |
+| 57 | Stonemaier Games |  | 100 | $1,250 | $395 | 2.0 |  |
+| 58 | FastCap |  | 100 | $1,220 | $392 | 1.2 |  |
+| 59 | Uni-Ball | Yes | **you check** | $1,196 | $382 | 1.2 |  |
+| 60 | Basic Fun |  | 100 | $1,224 | $376 | 4.0 | licensed/IP risk |
+| 61 | Dragon Shield |  | 100 | $1,222 | $375 | 4.0 | licensed/IP risk |
+| 62 | Epson | Yes | 100 | $1,219 | $373 | 0.1 |  |
+| 63 | Gütermann |  | 100 | $1,203 | $365 | 0.2 |  |
+| 64 | Buck Knives |  | 100 | $1,166 | $360 | 0.8 |  |
+| 65 | uni |  | 100 | $1,172 | $358 | 4.0 |  |
+| 66 | Rotring |  | 100 | $1,160 | $357 | 3.4 |  |
+| 67 | Victorinox | Yes | **you check** | $1,158 | $355 | 0.1 |  |
+| 68 | Game Mill |  | 100 | $1,076 | $346 | 2.0 | licensed/IP risk |
+| 69 | Stihl | Yes | 100 | $1,088 | $346 | 0.6 |  |
+| 70 | Liqui Moly |  | 100 | $1,126 | $343 | 0.7 |  |
+| 71 | Coleman | Yes | 100 | $1,036 | $317 | 2.0 |  |
+| 72 | Ford |  | 100 | $902 | $278 | 0.4 | licensed/IP risk |
+| 73 | Kreg | Yes | 10 | $170 | $56 | 0.0 |  |
+| 74 | SIEMENS | Yes | 10 | $140 | $53 | 0.1 |  |
+| 75 | iFixit |  | 10 | $125 | $39 | 0.1 |  |
+| 76 | Rayovac | Yes | 0 - can list now | $13 | $5 | 0.0 | health/beauty |
+
+**Can't do now (from your Big Brands tab):**
+- HP, STANLEY, Nike, Milwaukee: not accepting applications.
+- Lincoln Electric: Not now (bans Amazon resale).
+- Nylabone: minimum not shown.
+
+**The other 87 brands** checked didn't fit. Either they didn't have enough strong products (Amazon wins the buy box, or the profit is too thin), or the order would cost over $2,500. They're all in the xlsx on the "Brands" tab.
+
+---
+
 ## Sources
 - Angelus wholesale FAQ: https://angelus-faq.gorgias.help/en-US/do-you-have-a-wholesale-program-520226
 - Woodstream (Victor) wholesale info: https://www.terro.com/wholesale-information

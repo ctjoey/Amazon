@@ -7,7 +7,10 @@ from sourcing.finder import build_selection, enrich
 from sourcing.scoring import Settings
 D = sys.argv[1]; brands = pd.read_csv(f'{D}/paper.csv')
 brands = brands[brands['Can Fill Minimum'] == 'Yes']['Brand'].tolist() + \
-         brands[(brands['Can Fill Minimum'] != 'Yes') & (brands['Total Sales/Mo (brand)'] >= 3000)]['Brand'].tolist()
+         brands[(brands['Can Fill Minimum'] != 'Yes') & (brands['Total Sales/Mo (brand)'] >= 3000)]['Brand'].tolist() + \
+         brands[brands['Can Fill Minimum'] == 'unknown']['Brand'].tolist() + \
+         brands[brands['Min Units'].astype(str) == 'owner checks']['Brand'].tolist()
+brands = list(dict.fromkeys(brands))
 out = f'{D}/live.jsonl'
 done = {json.loads(l)['_brand'] for l in open(out)} if os.path.exists(out) else set()
 c = KeepaClient(); c.log = lambda m: None; s = Settings()

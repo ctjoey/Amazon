@@ -10,15 +10,22 @@ mins = {}
 for df in (A, BB):
     for b, m in zip(df['Brand'], pd.to_numeric(df['Minimum Order Needed (units)'], errors='coerce')):
         if pd.notna(m): mins[norm(b)] = int(m)
+TAB = pd.read_excel(M, sheet_name='Big Brands')  # owner's verified minimums (2026-12-04) win
+for b, m in zip(TAB['Brand'], pd.to_numeric(TAB['Unit Minimum (Seller Central)'], errors='coerce')):
+    if pd.notna(m): mins[norm(b)] = int(m)
+TABN = {norm(b): b for b in TAB['Brand']}
 P['_b'] = P['Brand'].map(norm); P = P[P['_b'] != '']
 P['big'] = P['Brand'].map(is_big_brand)
-cands = {b for b, m in mins.items() if 100 <= m <= 400} | set(P.loc[P.big, '_b'])
+cands = {b for b, m in mins.items() if 100 <= m <= 400} | set(P.loc[P.big, '_b']) | set(TABN)
 WHOLESALE = 0.50   # assumed wholesale = 50% of Amazon price
 DAYS = 120         # sell-through window (B7 is a flag; 90 target)
 rows = []
 for b in cands:
     g = P[P._b == b].copy()
-    if g.empty: continue
+    if g.empty:
+        rows.append({'Brand': TABN.get(b, b), 'Big Brand': 'Yes', 'Min Units': mins.get(b, 'owner checks'), 'Products In Master': 0,
+                     'Can Fill Minimum': 'unknown', 'Total Sales/Mo (brand)': 0})
+        continue
     name = g['Brand'].mode()[0]
     if is_amazon_only(name): continue
     g['price'] = g['Sell Price']; g['maxpay'] = g['Max You Can Pay']

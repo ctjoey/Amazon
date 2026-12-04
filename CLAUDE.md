@@ -197,6 +197,9 @@
   assumes wholesale 50%; fills the minimum with cheapest strong lines, 120-day cap). First 22 live: 21 fit (Angelus, Kurt S. Adler, Leviton,
   Kreg, Hanna, Kaweco, Piggy Paint, posca, Vallejo, Toyota, OLFA, Herm Sprenger, Copic, Taylor, Epson, Gutermann, Rotring, Game Mill,
   Liqui Moly, Ford). Next: authorized distributor + Amazon policy per top brand (web search), owner checks unknown minimums.
+  Owner's Big Brands tab 2026-12-04: only 10 units for Kreg (or brand letter), ScotchBlue, BenQ, Chefman, iFixit (iFixit bans Amazon = not now)
+  (50 if Amazon invoice); Leviton 100; Epson 'Not shown'. Still missing minimums -> owner_data/Big-Brands-To-Check-2026-12-04.md (43 brands,
+  Group 1 = 13 worth checking). unlock_live.py now also scans 'owner checks' and tab-only brands.
 - NEVER WRITE OFF A SUPPLIER OR PRODUCT (owner, 2026-12-03: "We're never skipping or passing something and not going back.
   Things can change."): don't label suppliers/products Skip, Pass or Dead. Use "Not now" + why + what would make us
   re-evaluate (new price file, price change, new stock, approval change). Only scams (Royalmark, Nations Distributor) and
@@ -306,7 +309,9 @@
   filled in by the owner; Products has Approved / Restricted). Brands/ASINs already in it
   are not re-added.
 - Current Drive copy: "Master Brand Leads", file ID `1JhDx8HN1eXmcHfhOCQKmsx0oUYEC8668hiW7gcXHXIw`,
-  uploaded 2026-12-04 at modifiedTime `2026-12-04T02:06:23.341Z` (Suppliers 120 rows: rows 87-110 got price/max-cost/can-sell; added Not now Bala, Pura, Whisker, iFixit, Art Clay (published bans; Muse's other ~24 not-now names not received), Morakniv (Liberty Mountain, Paul's dealer app), Partanna, BugMD, Veepeak, Sky Team; blank brands 77-86 filled; Outdoor Edge = No go (owner 2026-12-04: storefront + MAP). Priority now numeric. Script scratchpad sup_update.py. LEAD: Tyler gallon B002GDLUTE says Yes ($73.99, max $37.13). Owner added a "Local Distributors" tab and a
+  synced from Drive at modifiedTime `2026-12-04T03:36:00.827Z` (owner added tab "Big Brands": 59 brands, Unit Minimum (Seller Central),
+  Minimum Source (verified live vs 'Sheet grind, verify live'); unlock_paper.py reads it and its minimums win. Owner also set Zebra Pen = Not now
+  (emails bounced) and Morakniv/Liberty Mountain = application submitted 2026-12-03. Earlier upload 2026-12-04T02:06:23.341Z: Suppliers 120 rows: rows 87-110 got price/max-cost/can-sell; added Not now Bala, Pura, Whisker, iFixit, Art Clay (published bans; Muse's other ~24 not-now names not received), Morakniv (Liberty Mountain, Paul's dealer app), Partanna, BugMD, Veepeak, Sky Team; blank brands 77-86 filled; Outdoor Edge = No go (owner 2026-12-04: storefront + MAP). Priority now numeric. Script scratchpad sup_update.py. LEAD: Tyler gallon B002GDLUTE says Yes ($73.99, max $37.13). Owner added a "Local Distributors" tab and a
   Suppliers "Sign In Info" column (no passwords, only vault notes + business email; never put passwords there: repo is public).
   2026-12-01 03:57 UTC: owner's Apply To Sell edits (all 957 "No" + min-order units) and Suppliers
   notes merged; storefront-stalking + supplier cross-check results merged (master 5,575 products,

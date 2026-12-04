@@ -200,6 +200,18 @@
   Owner's Big Brands tab 2026-12-04: only 10 units for Kreg (or brand letter), ScotchBlue, BenQ, Chefman, iFixit (iFixit bans Amazon = not now)
   (50 if Amazon invoice); Leviton 100; Epson 'Not shown'. Still missing minimums -> owner_data/Big-Brands-To-Check-2026-12-04.md (43 brands,
   Group 1 = 13 worth checking). unlock_live.py now also scans 'owner checks' and tab-only brands.
+- MERGED STATUS 2026-12-04 evening (owner merged both sessions' lists; source of truth = owner_data/Waiting-On-List-Merged-2026-12-04.md):
+  Kole: still Pending Fulfillment; the 4 Amazon brand apps (Barocity, Leisure Arts, Sigalux, LitezAll) were DENIED for document type
+  -> resubmit with the commercial invoice the day it lands (soccer balls may need Children's Toys approval). Kay Dee: email sent, call hit
+  voicemail; owner told this session freight = $25 (other session hadn't seen it); floor $17.25 (this session) vs $17.50 (Muse). Nassau:
+  owner's Dec 3 call = ONE combined order (~$1,308 trimmed / ~$1,640 quoted) vs this session's ~$829 Mrs. Meyer's basket: owner settles
+  when Lisa replies; Lisa needs signed FAQ + FOB forms, EIN letter, resale cert; Gumi-Aid = 1 box. New United: 5-item quote SENT to Lynn
+  Seese with targets FrogTape <=$6.83, Permatex <=$11.14, RO 249098 <=$6.00, RO 7715730 <=$4.15, DAP Mouse Shield <=$3.95.
+  CLOSED/NOT NOW Dec 4: Classic Industries (no OER tape wholesale, no FBA resellers); Rhino USA = distributor-only (route: Turn 14
+  Distribution, applied Dec 4, rep calls in 1-2 days, buy-in order required; Meyer Distributing app not sent: personal guarantee/SSN);
+  Delphi Glass account active but Canfield solder $43.16 vs Amazon $36.99 (nothing to order); Liberty Mountain/Morakniv DECLINED (needs
+  12+ months outdoor eCommerce); Speks at capacity (new year); Tyler Candle hostile; Studio M closed; Zebra cancelled. Blue Ridge Knives:
+  website dealer form broken; application + resale cert emailed Dec 4. Muse runs an hourly supplier-reply inbox watch (not turn14/meyer).
 - NEVER WRITE OFF A SUPPLIER OR PRODUCT (owner, 2026-12-03: "We're never skipping or passing something and not going back.
   Things can change."): don't label suppliers/products Skip, Pass or Dead. Use "Not now" + why + what would make us
   re-evaluate (new price file, price change, new stock, approval change). Only scams (Royalmark, Nations Distributor) and

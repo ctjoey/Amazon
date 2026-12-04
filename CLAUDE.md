@@ -170,6 +170,14 @@
   5 from Lynn (max cost): FrogTape 1358464 B01GWF7194 $6.83, Permatex 80633 B001REZ59E $11.14 ea (12-pk listing), RO 249098 $6.10, DAP
   Mouse Shield $4.41, RO 7715730 $4.53. Not now: Stops Rust spray (Amazon $6.48), Duck HVAC foil/carpet tape (Amazon BB), Klingspor/Majic
   not on Amazon, Allway/Linzer/Black Swan low. Lesson: pgrep -f wait loops match their own shell; Keepa search cache json gets huge (save every 10).
+  REVERSE SOURCING 2026-12-04 (owner: 'constraints too tight?' -> no: Nassau live fails were mostly money-losers; 20% ROI adds ~1 item).
+  Buy First/Yes products (203 live-checked, scratchpad bf/) = mostly store brands (EcoSmart/Commercial Electric=Home Depot, Equate/Spring
+  Valley=Walmart, Grreat Choice=PetSmart, Ativa/TUL=Office Depot) or brand-only sellers -> few leads. 10-UNIT Apply To Sell brands (732, top 2
+  ASINs each = 963, Keepa stats+buybox ~3 tok/ASIN, scratchpad t10/) -> 217 brands with 2-15 BB sellers, Amazon<50%, 100+/mo, max pay >=42%
+  of price: owner_data/Reverse-Sourcing-10-Unit-Brands-2026-12-04.xlsx + Reverse-Sourcing-Plan-2026-12-04.md (email template). Contact first:
+  Haydel's (318-746-3586), Chamois Butt'r, Partanna (United Olive Oil 212-346-0942), Sky Team, BugMD, Bala, Veepeak, Canfield, Tyler Candle,
+  pet chews. Not now: Outdoor Edge (brick-and-mortar dealers only), CTEK (authorized distributors+MAP), Steramine (WS ~$7.25/bottle vs needs
+  <=$3.58), Keurig descaler (WS $14.99 vs max $7.43). Next: owner emails 10-20 brands; score price lists that come back.
   NOT CONTACTED top picks: D&H Distributing, Creative Co-Op, Beistle, RINCO, Phillips Pet (call first).
 - NEVER WRITE OFF A SUPPLIER OR PRODUCT (owner, 2026-12-03: "We're never skipping or passing something and not going back.
   Things can change."): don't label suppliers/products Skip, Pass or Dead. Use "Not now" + why + what would make us

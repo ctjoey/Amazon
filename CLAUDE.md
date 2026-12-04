@@ -179,6 +179,16 @@
   pet chews. Not now: Outdoor Edge (brick-and-mortar dealers only), CTEK (authorized distributors+MAP), Steramine (WS ~$7.25/bottle vs needs
   <=$3.58), Keurig descaler (WS $14.99 vs max $7.43). Next: owner emails 10-20 brands; score price lists that come back.
   NOT CONTACTED top picks: D&H Distributing, Creative Co-Op, Beistle, RINCO, Phillips Pet (call first).
+- KEEPA USE (owner 2026-12-04: "we need to be using it"): bucket caps at 3,600 (1 h); unused tokens are lost. We used <25% before.
+  NEWER-SELLER STALKING (owner idea 2026-12-04): seller lookup = 1 token and returns trackedSince, ratingCount [30d,90d,1y,life],
+  address, shipsFromChina, top-10 sellerBrandStatistics and a competitors list -> crawl seller-to-seller. Pilot 3,099 sellers: most newer
+  sellers are retail arbitrage (Bath & Body Works, Gap, Trader Joe's, Walmart/Home Depot store brands); filter keeps ~2% = newer
+  wholesale-style (US, FBA, first seen 2025+, <500 ratings, 3+ brands, depth 3+/brand, <=1 retail brand). Examples: Fourpoint (Durvet,
+  Ferti-lome, Espoma), New Century Supply (DuraVent, CRC, Diablo), Inventory Fixation (Spyderco, Bubba), Bluven (Dexter, Mercer, Vollrath,
+  TableCraft). Scheduled task "Hourly Keepa job (newer sellers)" trig_013vRDXPLMKSf2WKASqmdiJj (:54 hourly, this session, 24h; silent
+  11 PM-7 AM ET; morning report at first run after 7 AM). Scripts scratchpad keepa_hourly.py/ns_analyze.py (backup scripts/keepa_jobs/),
+  data scratchpad ns/ (sellers.jsonl, newer_sellers.xlsx, enriched.jsonl, hourly.log). Next ideas: daily watchlist of Yes products,
+  brand-wide reseller counts for Suppliers brands. If not used, downgrade Keepa plan before Dec 29 renewal.
 - NEVER WRITE OFF A SUPPLIER OR PRODUCT (owner, 2026-12-03: "We're never skipping or passing something and not going back.
   Things can change."): don't label suppliers/products Skip, Pass or Dead. Use "Not now" + why + what would make us
   re-evaluate (new price file, price change, new stock, approval change). Only scams (Royalmark, Nations Distributor) and

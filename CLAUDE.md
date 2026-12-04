@@ -309,7 +309,7 @@
   filled in by the owner; Products has Approved / Restricted). Brands/ASINs already in it
   are not re-added.
 - Current Drive copy: "Master Brand Leads", file ID `1JhDx8HN1eXmcHfhOCQKmsx0oUYEC8668hiW7gcXHXIw`,
-  synced from Drive at modifiedTime `2026-12-04T03:36:00.827Z` (owner added tab "Big Brands": 59 brands, Unit Minimum (Seller Central),
+  synced from Drive at modifiedTime `2026-12-04T03:58:32.435Z` (owner added tab "Big Brands": 81 brands after filling the 22 from the checklist; text values like "Not accepting applications" = blocked, Unit Minimum (Seller Central),
   Minimum Source (verified live vs 'Sheet grind, verify live'); unlock_paper.py reads it and its minimums win. Owner also set Zebra Pen = Not now
   (emails bounced) and Morakniv/Liberty Mountain = application submitted 2026-12-03. Earlier upload 2026-12-04T02:06:23.341Z: Suppliers 120 rows: rows 87-110 got price/max-cost/can-sell; added Not now Bala, Pura, Whisker, iFixit, Art Clay (published bans; Muse's other ~24 not-now names not received), Morakniv (Liberty Mountain, Paul's dealer app), Partanna, BugMD, Veepeak, Sky Team; blank brands 77-86 filled; Outdoor Edge = No go (owner 2026-12-04: storefront + MAP). Priority now numeric. Script scratchpad sup_update.py. LEAD: Tyler gallon B002GDLUTE says Yes ($73.99, max $37.13). Owner added a "Local Distributors" tab and a
   Suppliers "Sign In Info" column (no passwords, only vault notes + business email; never put passwords there: repo is public).

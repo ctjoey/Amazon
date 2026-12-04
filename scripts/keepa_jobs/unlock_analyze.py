@@ -24,7 +24,8 @@ L['cap'] = (L.your_est_monthly_sales.fillna(0) * DAYS / 30).clip(upper=300).roun
 rows, lines = [], []
 for b, g in L.groupby('_brand'):
     need_raw = paper.loc[b, 'Min Units'] if b in paper.index else 'owner checks'
-    need = int(need_raw) if str(need_raw).isdigit() else 100
+    blocked = not str(need_raw).isdigit() and str(need_raw) != 'owner checks' and not str(need_raw).startswith('0')
+    need = int(need_raw) if str(need_raw).isdigit() else (1 if str(need_raw).startswith('0') else 100)
     s = g[g.strong].sort_values('cost')  # cheapest strong lines first = most units per dollar
     units = spend = prof = 0; picked = []
     for _, r in s.iterrows():
@@ -44,7 +45,7 @@ for b, g in L.groupby('_brand'):
         'Can Fill Min With Strong Lines': 'Yes' if units >= need else f'No ({units} of {need})',
         'Est Order (50% wholesale)': round(spend), 'Est Profit': round(prof),
         'Months To Sell': round(units / share, 1) if share else None,
-        'Fits $2,500': 'Yes' if units >= need and spend <= BUDGET else '',
+        'Fits $2,500': ('No: ' + str(need_raw)) if blocked else ('Yes' if units >= need and spend <= BUDGET else ''),
         'Lines Used': len(picked), 'Best Listing': f"{g.sort_values('monthly_sales', ascending=False).iloc[0].asin}"})
 R = pd.DataFrame(rows)
 R['_k'] = (R['Fits $2,500'] == 'Yes') * 1e6 + R['Est Profit']

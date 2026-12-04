@@ -14,6 +14,8 @@ TAB = pd.read_excel(M, sheet_name='Big Brands')  # owner's verified minimums (20
 for b, m in zip(TAB['Brand'], pd.to_numeric(TAB['Unit Minimum (Seller Central)'], errors='coerce')):
     if pd.notna(m): mins[norm(b)] = int(m)
 TABN = {norm(b): b for b in TAB['Brand']}
+TEXT = {norm(b): str(v) for b, v in zip(TAB['Brand'], TAB['Unit Minimum (Seller Central)'])
+        if pd.notna(v) and not str(v).replace('.0', '').isdigit()}
 P['_b'] = P['Brand'].map(norm); P = P[P['_b'] != '']
 P['big'] = P['Brand'].map(is_big_brand)
 cands = {b for b, m in mins.items() if 100 <= m <= 400} | set(P.loc[P.big, '_b']) | set(TABN)
@@ -23,7 +25,7 @@ rows = []
 for b in cands:
     g = P[P._b == b].copy()
     if g.empty:
-        rows.append({'Brand': TABN.get(b, b), 'Big Brand': 'Yes', 'Min Units': mins.get(b, 'owner checks'), 'Products In Master': 0,
+        rows.append({'Brand': TABN.get(b, b), 'Big Brand': 'Yes', 'Min Units': mins.get(b, TEXT.get(b, 'owner checks')), 'Products In Master': 0,
                      'Can Fill Minimum': 'unknown', 'Total Sales/Mo (brand)': 0})
         continue
     name = g['Brand'].mode()[0]
@@ -46,7 +48,7 @@ for b in cands:
         if take <= 0: continue
         units += take; spend += take * r.cost; prof += take * r.pu
         lines.append(f"{r.ASIN} x{take} (${r.price:.2f}, max ${r.maxpay:.2f})")
-    rows.append({'Brand': name, 'Big Brand': 'Yes' if g.big.any() else '', 'Min Units': m if m else 'owner checks',
+    rows.append({'Brand': name, 'Big Brand': 'Yes' if g.big.any() else '', 'Min Units': m if m else TEXT.get(b, 'owner checks'),
         'Products In Master': len(g), 'Strong Lines (max cost >=50%)': len(good),
         'Units Sellable In 120 Days (strong lines)': int(cap.sum()),
         'Can Fill Minimum': 'Yes' if units >= need else 'No',

@@ -10,12 +10,12 @@ for k in ('sell_price', 'max_unit_cost', 'monthly_sales', 'sellers', 'your_est_m
 L['ratio'] = L.max_unit_cost / L.sell_price
 L['rating'] = L.rating.where(L.rating <= 5, L.rating / 10)
 L['amz'] = L.buybox_amazon_pct_90d.fillna(0)
-L['flags'] = ''
-L.loc[L.amz >= 50, 'flags'] += 'Amazon wins buy box; '
-L.loc[L.rating < 4.0, 'flags'] += 'under 4 stars; '
-L.loc[L.hazmat.astype(str).isin(['True', '1']), 'flags'] += 'hazmat; '
-L.loc[L.category.astype(str).str.contains('Health|Beauty', case=False, na=False), 'flags'] += 'health/beauty; '
-L.loc[L.category.astype(str).str.contains('Grocery', case=False, na=False), 'flags'] += 'grocery; '
+L['flag_txt'] = ''
+L.loc[L.amz >= 50, 'flag_txt'] += 'Amazon wins buy box; '
+L.loc[L.rating < 4.0, 'flag_txt'] += 'under 4 stars; '
+L.loc[L.hazmat.astype(str).isin(['True', '1']), 'flag_txt'] += 'hazmat; '
+L.loc[L.category.astype(str).str.contains('Health|Beauty', case=False, na=False), 'flag_txt'] += 'health/beauty; '
+L.loc[L.category.astype(str).str.contains('Grocery', case=False, na=False), 'flag_txt'] += 'grocery; '
 L['strong'] = (L.ratio >= WH) & (L.amz < 50) & (L.rating.fillna(4.5) >= 4.0) & (L.sell_price >= 10) & (L.max_unit_cost > 0)
 L['cost'] = L.sell_price * WH
 m = L.max_unit_cost
@@ -38,7 +38,7 @@ for b, g in L.groupby('_brand'):
             'Max Cost': round(r.max_unit_cost, 2), 'Max Cost %': round(r.ratio, 2), 'Est Cost (50%)': round(r.cost, 2),
             'Est Profit/Unit': round(r.profit_u, 2), 'Sold/Mo': r.monthly_sales, 'Sellers': r.sellers,
             'Your Share/Mo': round(r.your_est_monthly_sales or 0, 1), 'Months To Sell': round(t / max(r.your_est_monthly_sales or 0.1, 0.1), 1),
-            'Amazon BB %': r.amz, 'Stars': r.rating, 'Flags': r.flags})
+            'Amazon BB %': r.amz, 'Stars': r.rating, 'Flags': r.flag_txt})
     share = sum((r.your_est_monthly_sales or 0) for r, t in picked)
     rows.append({'Brand': b, 'Big Brand': 'Yes' if is_big_brand(b) else '', 'Min Units': need_raw,
         'Listings Checked': len(g), 'Strong Listings': int(g.strong.sum()),

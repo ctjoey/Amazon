@@ -287,8 +287,8 @@
   with "Date Added" and "Search" columns plus Approved / Restricted / Contacted (Yes/No,
   filled in by the owner; Products has Approved / Restricted). Brands/ASINs already in it
   are not re-added.
-- Current Drive copy: "Master Brand Leads", file ID `10OhSxed0krppEb98m9t3gc3Ks_7sib7up6xyn-_Wr_M`,
-  synced from Drive (owner/Muse edits) at modifiedTime `2026-12-04T01:54:26.614Z` (Muse 2026-12-03 evening: Suppliers 86->110 rows, rounds 7-9 outreach; new rows lack price/max-cost columns). Owner added a "Local Distributors" tab and a
+- Current Drive copy: "Master Brand Leads", file ID `1JhDx8HN1eXmcHfhOCQKmsx0oUYEC8668hiW7gcXHXIw`,
+  uploaded 2026-12-04 at modifiedTime `2026-12-04T02:06:23.341Z` (Suppliers 120 rows: rows 87-110 got price/max-cost/can-sell; added Not now Bala, Pura, Whisker, iFixit, Art Clay (published bans; Muse's other ~24 not-now names not received), Morakniv (Liberty Mountain, Paul's dealer app), Partanna, BugMD, Veepeak, Sky Team; blank brands 77-86 filled; Outdoor Edge = No go (owner 2026-12-04: storefront + MAP). Priority now numeric. Script scratchpad sup_update.py. LEAD: Tyler gallon B002GDLUTE says Yes ($73.99, max $37.13). Owner added a "Local Distributors" tab and a
   Suppliers "Sign In Info" column (no passwords, only vault notes + business email; never put passwords there: repo is public).
   2026-12-01 03:57 UTC: owner's Apply To Sell edits (all 957 "No" + min-order units) and Suppliers
   notes merged; storefront-stalking + supplier cross-check results merged (master 5,575 products,

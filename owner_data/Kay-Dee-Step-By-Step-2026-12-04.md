@@ -1,7 +1,7 @@
 # Kay Dee Towels: Exactly What To Do (step by step)
 
 **Goal:** buy 50 Kay Dee 2027 calendar towels for $300 and sell them on Amazon before mid-January.
-**Expected profit:** about $220.
+**Expected profit:** about $220 (freight is $25, about 50¢ a towel, already counted).
 **Good news:** Amazon already says **Yes**: you can sell all 5 designs. No approval or invoice needed.
 
 | Design | Kay Dee SKU | Amazon ASIN | Qty |
@@ -79,13 +79,13 @@ For **each** of the 5 ASINs:
 
 | SKU | ASIN | Starting price | Never go below |
 |---|---|---|---|
-| KD-F3587 | B0H4433MXD | $21.99 | $17.50 |
-| KD-F3572 | B0H488BXTF | $22.99 | $17.50 |
-| KD-F3589 | B0H3WZ5W6J | $19.95 | $17.50 |
-| KD-F3574 | B0H48RRPBV | $17.99 | $17.50 |
-| KD-F3586 | B0H44BBWXZ | $18.50 | $17.50 |
+| KD-F3587 | B0H4433MXD | $21.99 | $17.25 |
+| KD-F3572 | B0H488BXTF | $22.99 | $17.25 |
+| KD-F3589 | B0H3WZ5W6J | $19.95 | $17.25 |
+| KD-F3574 | B0H48RRPBV | $17.99 | $17.25 |
+| KD-F3586 | B0H44BBWXZ | $18.50 | $17.25 |
 
-**"Never go below $17.50"** is the price where you still make $2.50 a towel after all costs.
+**"Never go below $17.25"** is the price where you still make $2.50 a towel after all costs.
 
 ---
 
@@ -103,7 +103,7 @@ For **each** of the 5 ASINs:
 2. **Turn on your listings:** Seller Central > **Inventory** > **Manage All Inventory**. Find each KD- SKU and change the **Quantity** from 0 to the number you have. Click **Save**.
 3. **Set your price:** look at the price in the "Featured Offer" (Buy Box) column.
    - Match it, or go **$0.10 below** it.
-   - Never go below $17.50.
+   - Never go below $17.25.
    - Check prices once a day.
 
 ---
@@ -126,7 +126,7 @@ If you still have **15 or more towels on Dec 15**, send them to Amazon so they g
 ---
 
 ## STEP 9: Mid-January check
-- **Towels left on Jan 15:** lower prices step by step to clear them, but never below $17.50. If some are still left on Feb 1, text me and we'll decide (discount further or keep them for next season).
+- **Towels left on Jan 15:** lower prices step by step to clear them, but never below $17.25. If some are still left on Feb 1, text me and we'll decide (discount further or keep them for next season).
 - **If they sold well:** ask Kay Dee about their **year-round towels** (not calendars) for a reorder. The reorder minimum is just $100.
 
 ---

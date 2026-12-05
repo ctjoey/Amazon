@@ -74,7 +74,7 @@
   KOLE FIRST ORDER PLACED 2026-12-01, order #2000383271: 7 items, 148 units, $501.90 + $168.15 freight
   = $670.05 (+ $58 packing supplies from Amazon); SHIPPED 2026-12-04, Kole Cash Sale CS210703 (all 148 pcs, FedEx 4 boxes, 112.5 lb,
   tracking 550107252101/112/123/134) = the invoice for brand applications (owner_data/orders/Kole-Invoice-CS210703-2026-12-04.pdf; owner OK, making repo private).
-  API 2026-12-05: all 7 ASINs need brand approval; Barocity SILVER size 4 B091V6GQT6 (48 balls) ALSO needs 'Insurance approval'; Kole SO355963 in Drive folder "Orders"
+  API 2026-12-05: all 7 ASINs need brand approval; Barocity SILVER size 4 B091V6GQT6 (48 balls) ALSO needs 'Insurance approval'. 2026-12-05: owner resubmitted all 4 brand apps WITH invoice CS210703 -> ALL 4 REJECTED again (reason not yet seen; asked owner for wording); Kole SO355963 in Drive folder "Orders"
   (1VU3pP7wlLk7YhgBJZKsVkd8lOMn2spXd; sales order only, LOA requested in notes; Bill To Paul Capozza =
   Seller Central legal name/address, OK). NEXT: invoice arrives at ship -> apply for 4 brands;
   Barocity 82, Leisure Arts 18, Sigalux 24, LitezAll 24; ~$940 profit after ALL costs.

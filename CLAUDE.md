@@ -219,6 +219,10 @@
   also KA-BAR direct 800-282-0130. KA-BAR USMC B001H53Q6M max cost $66.60 vs MSRP ~$140-147 (dealer ~50% = tight). md Deep-Dive-What-To-Fix-2026-12-05.
   KNIFE STATUS (owner 2026-12-05): Case = dealer application submitted, awaiting review; Spyderco = dealer packet requested, awaiting
   email; KA-BAR = no direct dealer route, owner emailed asking for their distributor list; Blue Ridge = still waiting on alternate application route.
+  AMAZON MINIMUMS (owner 2026-12-05): Case 10 units combined (maker/distributor invoice dated >= Jun 8 2026; 50 if Amazon invoice);
+  KA-BAR 100 units combined (distributor invoice, same date rule). Case starter idea: Yellow Trapper B000IXDRHM, Rough Black B01BOSHJ8W,
+  Small Texas Toothpick B004XVK8PE, Peanut Caribbean B07MVHRBY4 (~$250-290 at max cost). KA-BAR 100 needs cheap lines (Kaster kit, Last
+  Ditch, spork, sheath, attachment ~$8-13 max cost, 50-100/mo) + some USMC; ~$1.9-2.4k at max cost; decide with distributor prices.
 - NEVER WRITE OFF A SUPPLIER OR PRODUCT (owner, 2026-12-03: "We're never skipping or passing something and not going back.
   Things can change."): don't label suppliers/products Skip, Pass or Dead. Use "Not now" + why + what would make us
   re-evaluate (new price file, price change, new stock, approval change). Only scams (Royalmark, Nations Distributor) and

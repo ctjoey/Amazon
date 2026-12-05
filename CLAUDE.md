@@ -212,6 +212,11 @@
   Delphi Glass account active but Canfield solder $43.16 vs Amazon $36.99 (nothing to order); Liberty Mountain/Morakniv DECLINED (needs
   12+ months outdoor eCommerce); Speks at capacity (new year); Tyler Candle hostile; Studio M closed; Zebra cancelled. Blue Ridge Knives:
   website dealer form broken; application + resale cert emailed Dec 4. Muse runs an hourly supplier-reply inbox watch (not turn14/meyer).
+- DEEP DIVE 2026-12-05 (owner: "we have so much info, find a profitable product + reputable supplier"): diagnosis = missing
+  wholesale PRICES, not products. Brands carried by 3+ newer sellers -> brand-wide live check (scratchpad deep2/, scripts deep2_*.py in
+  scripts/keepa_jobs) -> KNIVES win: KA-BAR 16/20 strong, Case 13, Spyderco 18 (Amazon absent, 4.6-4.9 stars, 20-38 sellers/listing);
+  CRKT brand owns BB. Supplier = Blue Ridge Knives (pending; confirm it carries KA-BAR/Case/Spyderco + Amazon bans/MAP + Excel UPC list);
+  also KA-BAR direct 800-282-0130. KA-BAR USMC B001H53Q6M max cost $66.60 vs MSRP ~$140-147 (dealer ~50% = tight). md Deep-Dive-What-To-Fix-2026-12-05.
 - NEVER WRITE OFF A SUPPLIER OR PRODUCT (owner, 2026-12-03: "We're never skipping or passing something and not going back.
   Things can change."): don't label suppliers/products Skip, Pass or Dead. Use "Not now" + why + what would make us
   re-evaluate (new price file, price change, new stock, approval change). Only scams (Royalmark, Nations Distributor) and

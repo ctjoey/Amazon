@@ -217,6 +217,8 @@
   scripts/keepa_jobs) -> KNIVES win: KA-BAR 16/20 strong, Case 13, Spyderco 18 (Amazon absent, 4.6-4.9 stars, 20-38 sellers/listing);
   CRKT brand owns BB. Supplier = Blue Ridge Knives (pending; confirm it carries KA-BAR/Case/Spyderco + Amazon bans/MAP + Excel UPC list);
   also KA-BAR direct 800-282-0130. KA-BAR USMC B001H53Q6M max cost $66.60 vs MSRP ~$140-147 (dealer ~50% = tight). md Deep-Dive-What-To-Fix-2026-12-05.
+  KNIFE STATUS (owner 2026-12-05): Case = dealer application submitted, awaiting review; Spyderco = dealer packet requested, awaiting
+  email; KA-BAR = no direct dealer route, owner emailed asking for their distributor list; Blue Ridge = still waiting on alternate application route.
 - NEVER WRITE OFF A SUPPLIER OR PRODUCT (owner, 2026-12-03: "We're never skipping or passing something and not going back.
   Things can change."): don't label suppliers/products Skip, Pass or Dead. Use "Not now" + why + what would make us
   re-evaluate (new price file, price change, new stock, approval change). Only scams (Royalmark, Nations Distributor) and

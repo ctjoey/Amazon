@@ -71,3 +71,10 @@ with open(f'{N}/enriched.jsonl', 'a') as f:
 end = c.token_status()['tokensLeft']
 msg = f"{dt.datetime.utcnow():%Y-%m-%d %H:%M} UTC crawled {n} sellers (total {len(done)}), enriched {nb} brands ({len(cand)-nb} waiting), tokens {start}->{end}"
 open(f'{N}/hourly.log', 'a').write(msg + '\n'); print(msg)
+# refresh the owner-facing workbook (owner_data/Newer-Sellers-Research.xlsx)
+try:
+    import subprocess
+    subprocess.run(['python3', '/home/user/Amazon/scripts/keepa_jobs/make_research_xlsx.py', '/tmp/claude-0/-home-user-Amazon/1edf67c1-66c0-595e-a6d8-a4ac7c4cac71/scratchpad'],
+                   cwd='/home/user/Amazon', capture_output=True, timeout=300)
+except Exception as e:
+    print('research xlsx error', e)

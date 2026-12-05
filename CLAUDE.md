@@ -223,6 +223,8 @@
   KA-BAR 100 units combined (distributor invoice, same date rule). Case starter idea: Yellow Trapper B000IXDRHM, Rough Black B01BOSHJ8W,
   Small Texas Toothpick B004XVK8PE, Peanut Caribbean B07MVHRBY4 (~$250-290 at max cost). KA-BAR 100 needs cheap lines (Kaster kit, Last
   Ditch, spork, sheath, attachment ~$8-13 max cost, 50-100/mo) + some USMC; ~$1.9-2.4k at max cost; decide with distributor prices.
+  SPYDERCO (owner 2026-12-05): Amazon is NOT accepting Spyderco approval applications right now -> Not now (closed by Amazon, not us or
+  a supplier); re-check the Apply link in Seller Central every month or so; dealer packet can still come for later.
 - NEVER WRITE OFF A SUPPLIER OR PRODUCT (owner, 2026-12-03: "We're never skipping or passing something and not going back.
   Things can change."): don't label suppliers/products Skip, Pass or Dead. Use "Not now" + why + what would make us
   re-evaluate (new price file, price change, new stock, approval change). Only scams (Royalmark, Nations Distributor) and

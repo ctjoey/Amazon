@@ -78,3 +78,10 @@ try:
                    cwd='/home/user/Amazon', capture_output=True, timeout=300)
 except Exception as e:
     print('research xlsx error', e)
+# when the seller crawl has nothing left, use the hour's tokens for brand-wide checks (deep2: top 20 listings per brand)
+if n == 0:
+    import subprocess
+    r = subprocess.run(['timeout', '2700', 'python3', '-W', 'ignore', '/tmp/claude-0/-home-user-Amazon/1edf67c1-66c0-595e-a6d8-a4ac7c4cac71/scratchpad/deep2_live.py',
+                        '/tmp/claude-0/-home-user-Amazon/1edf67c1-66c0-595e-a6d8-a4ac7c4cac71/scratchpad/deep2'], cwd='/home/user/Amazon', capture_output=True, text=True)
+    done_b = len({__import__('json').loads(l)['_brand'] for l in open('/tmp/claude-0/-home-user-Amazon/1edf67c1-66c0-595e-a6d8-a4ac7c4cac71/scratchpad/deep2/live.jsonl')})
+    open(f'{N}/hourly.log', 'a').write(f"{dt.datetime.utcnow():%Y-%m-%d %H:%M} UTC brand-wide checks: {done_b} brands done\n"); print('brand-wide checks done', done_b)

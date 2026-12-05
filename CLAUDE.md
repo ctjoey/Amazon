@@ -66,6 +66,11 @@
   8. BUY FLOORS (owner adopted Muse's rules 2026-12-03): skip if Amazon wins >=50% of the buy box (90d); ROI >=30% after ALL
      costs (landed: freight in, supplies, ship to Amazon); first orders $0-2,500; never buy weak units just to reach a brand's
      approval minimum (each line must pass on its own). Supplier minimums: fill with strong lines, not weak ones.
+  10. APPROVAL SOURCE (owner 2026-12-05, after Kole rejection: "This should have been vetted before purchasing"): HARD RULE.
+     Before ANY purchase that depends on getting a brand approved, prove the supplier will pass Amazon: supplier IS the brand,
+     an authorized distributor the brand names (brand site/brand confirms), or a brand LOA is in hand BEFORE paying. Closeout/
+     liquidation wholesalers (Kole, DollarDays) do NOT count, even with a matching invoice. If unproven, label it "approval
+     not proven" and do not call it a buy. Kole 4 brands rejected 'valid supply chain' = what this rule prevents.
   9. RETURNS (B8, owner 2026-12-03): skip under 4.0 stars, flag 4.0-4.2; skip "Frequently returned item" badge (owner checks)
      and listings whose reviews complain of broken/not as described/wrong size. Profit subtracts return rate x (cost + FBA fee):
      grocery 2%, home/tools/pets/crafts/office etc 5%, electronics/car audio/sized items 10% (`scoring.RETURN_RATES`); must still

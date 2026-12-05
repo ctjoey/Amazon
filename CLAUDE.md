@@ -225,6 +225,8 @@
   KA-BAR 100 units combined (distributor invoice, same date rule). Case starter idea: Yellow Trapper B000IXDRHM, Rough Black B01BOSHJ8W,
   Small Texas Toothpick B004XVK8PE, Peanut Caribbean B07MVHRBY4 (~$250-290 at max cost). KA-BAR 100 needs cheap lines (Kaster kit, Last
   Ditch, spork, sheath, attachment ~$8-13 max cost, 50-100/mo) + some USMC; ~$1.9-2.4k at max cost; decide with distributor prices.
+  BRAND-WIDE CHECK FINISHED 2026-12-05 21 UTC (932 brands, deep2/live.jsonl): 59 brands with 8+ strong; new fits = PPE diesel
+  filters 19/20 (ask Turn 14 rep), Schluter 19, WAGO 14, Lansky 11 (Blue Ridge), Blum, Vessel; all need brand approval. md Brand-Wide-Check-Results-2026-12-05.
   SPYDERCO (owner 2026-12-05): Amazon is NOT accepting Spyderco approval applications right now -> Not now (closed by Amazon, not us or
   a supplier); re-check the Apply link in Seller Central every month or so; dealer packet can still come for later.
 - NEVER WRITE OFF A SUPPLIER OR PRODUCT (owner, 2026-12-03: "We're never skipping or passing something and not going back.

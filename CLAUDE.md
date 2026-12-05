@@ -72,7 +72,9 @@
      clear $2.50 and 30% ROI. After selling: Seller Central Reports > Fulfillment > Customer Returns monthly; over the category
      threshold (~grocery 3%, toys 5%, home 7%; fee only if >=25 units shipped that month) = don't reorder.
   KOLE FIRST ORDER PLACED 2026-12-01, order #2000383271: 7 items, 148 units, $501.90 + $168.15 freight
-  = $670.05 (+ $58 packing supplies from Amazon); Kole SO355963 in Drive folder "Orders"
+  = $670.05 (+ $58 packing supplies from Amazon); SHIPPED 2026-12-04, Kole Cash Sale CS210703 (all 148 pcs, FedEx 4 boxes, 112.5 lb,
+  tracking 550107252101/112/123/134) = the invoice for brand applications (owner has the PDF; not in repo: has addresses).
+  API 2026-12-05: all 7 ASINs need brand approval; Barocity SILVER size 4 B091V6GQT6 (48 balls) ALSO needs 'Insurance approval'; Kole SO355963 in Drive folder "Orders"
   (1VU3pP7wlLk7YhgBJZKsVkd8lOMn2spXd; sales order only, LOA requested in notes; Bill To Paul Capozza =
   Seller Central legal name/address, OK). NEXT: invoice arrives at ship -> apply for 4 brands;
   Barocity 82, Leisure Arts 18, Sigalux 24, LitezAll 24; ~$940 profit after ALL costs.
